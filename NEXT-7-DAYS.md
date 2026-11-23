@@ -9,9 +9,9 @@ The "Next 7 days" list is data-driven. Edit the data, run one script, and both p
 | `next-7-days.html` | The full-week page. **Generated, so don't hand-edit it.** |
 | `index.html` | The home page. Its short list sits between `<!-- next-7-days:start -->` and `<!-- next-7-days:end -->`, and its CSS between `/* next-7-days:css:start */` and `/* next-7-days:css:end */`. **Both blocks are generated. Edit everything outside the markers as normal.** |
 
-## Daily refresh (each weekday morning, Europe/London)
+## Edition refresh (Wednesday and Saturday mornings, Europe/London)
 
-1. Open today's edition at `/workspace/briefs/daily-YYYY-MM-DD/edition.md`. Note every dated event, meeting or deadline that falls between today and today + 6 days, counting both ends.
+1. Open today's edition at `/workspace/briefs/daily-YYYY-MM-DD/edition.md` (the folder keeps its old name). Note every dated event, meeting or deadline that falls between today and today + 6 days, counting both ends.
 2. Rewrite `next-7-days.json`. In `items`, add new entries, fix any changed details, and remove anything that was cancelled. Put deadlines more than 7 days away in `coming_soon`.
 3. Run:
    ```
