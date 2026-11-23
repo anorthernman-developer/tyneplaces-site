@@ -1,0 +1,298 @@
+{
+ "edition": "2026-11-10",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-arrests-rise-to-17-aged-12-to-66-fifteen-bailed-more-expected",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.9,
+    "reliability": 7.4,
+    "confidence": 0.76,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "independent.co.uk",
+     "itv.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.itv.com/news/tyne-tees/2026-11-09/arrests-over-bonfire-night-disorder-rise-to-17": "established",
+     "https://www.bbc.co.uk/news/articles/cqvg0gev0jxpo": "established",
+     "https://www.independent.co.uk/news/uk/crime/meadow-well-bonfire-night-disorder-b3081728.html": "established"
+    },
+    "directness_points": 8.2,
+    "overall_points": 12.3
+   }
+  },
+  {
+   "slug": "greens-call-for-binding-referendum-on-north-tyneside-elected-mayor-may-2027-full-council-26-november",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.47,
+    "reliability": 4.86,
+    "confidence": 0.38,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/green-party-calls-third-north-34887192": "established",
+     "https://democracy.northtyneside.gov.uk/mgListPlanItems.aspx?PlanId=209": "official"
+    },
+    "directness_points": 7.4,
+    "overall_points": 8.1
+   }
+  },
+  {
+   "slug": "kaiser-chiefs-headline-mouth-of-the-tyne-festival-saturday-10-july-2027-tickets-on-sale-friday",
+   "score": 81,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.92,
+    "reliability": 6.43,
+    "confidence": 0.55,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "ents24.com",
+     "facebook.com",
+     "mouthofthetynefestival.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.facebook.com/NTCouncilTeam/posts/a-big-one-for-mouth-of-the-tyne-festival-2027-kaiser-chiefs-will-headline-saturd/1629414099222671/": "social",
+     "https://www.facebook.com/mouthofthetynefestival/videos/our-saturday-night-headliner-kaiser-chiefsone-of-the-leading-bands-of-their-gene/1606493430792392/": "social",
+     "https://www.ents24.com/tynemouth-events/tynemouth-priory-and-castle/kaiser-chiefs/7559664": "secondary",
+     "https://www.mouthofthetynefestival.com/": "organisation",
+     "https://www.chroniclelive.co.uk/whats-on/music-nightlife-news/chart-topping-pop-icon-announced-34681140": "established"
+    },
+    "directness_points": 11.5,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "fishermans-bay-whitley-bay-wins-peta-vegan-food-award-best-vegan-fish-no-fish-and-chips",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.42,
+    "reliability": 6.96,
+    "confidence": 0.73,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "peta.org.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/popular-whitley-bay-chip-shop-34868928": "established",
+     "https://www.peta.org.uk/lifestyle/vegan-food-awards-2026/": "organisation"
+    },
+    "directness_points": 10.7,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "north-shields-burglar-claimed-squatters-rights-chirton-dene-quays-flat-suspended-sentence",
+   "score": 76,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.24,
+    "reliability": 4.32,
+    "confidence": 0.55,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/tyneside-burglar-tried-claim-squatters-34873047": "established",
+     "https://www.gov.uk/squatting-law": "official"
+    },
+    "directness_points": 7.1,
+    "overall_points": 7.2
+   }
+  },
+  {
+   "slug": "tonight-john-cooper-clarke-playhouse-whitley-bay-fc-v-blyth-town-senior-cup-quarter-final",
+   "score": 95,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.67,
+    "reliability": 7.1,
+    "confidence": 0.77,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northernfootballleague.org",
+     "northtyneside.gov.uk",
+     "playhousewhitleybay.co.uk",
+     "whitleybayfc.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 6,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.playhousewhitleybay.co.uk/events/dr-john-cooper-clarke-have-it/": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/event-timings": "organisation",
+     "https://www.northernfootballleague.org/event/whitley-bay-v-blyth-town-3/": "official",
+     "https://whitleybayfc.com/": "organisation",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=26/01445/FUL": "official",
+     "https://whitleybaynews.co.uk/whitley-bay-roadworks-travel": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/gcycp60td": "official"
+    },
+    "directness_points": 12.8,
+    "overall_points": 11.8
+   }
+  },
+  {
+   "slug": "this-week-armistice-day-wednesday-local-plan-tynemouth-station-comments-thursday-causeway-still-pending",
+   "score": 92,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.79,
+    "reliability": 6.44,
+    "confidence": 0.72,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "planningsignal.co.uk",
+     "publicnoticeportal.uk",
+     "whitleybay.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/remembrance-events-north-tyneside-2026": "official",
+     "https://whitleybay.live/events/wor-vera-remembrance-night-cullercoats-crescent-club-2026-11-11": "secondary",
+     "https://haveyoursay.northtyneside.gov.uk/publication-draft-local-plan/widgets/159410/key_dates": "official",
+     "https://whitleybaynews.co.uk/tynemouth-station-46-homes-plan/": "secondary",
+     "https://whitleybaynews.co.uk/st-marys-island-causeway-lower-rebuild-call": "secondary",
+     "https://www.planningsignal.co.uk/planning-application/north-tyneside/26-01282-ful": "secondary",
+     "https://publicnoticeportal.uk/notice/alcohol-and-licensing/6ae9abb7d25d0ec9591dab9f": "official",
+     "https://publicnoticeportal.uk/notice/alcohol-and-licensing/6aeae1eb9a39c2e4495d202f": "official"
+    },
+    "directness_points": 11.3,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "coast-and-weather-promenade-ramp-still-closed-colder-from-thursday-gusts-sunny-weekend",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.67,
+    "reliability": 6.31,
+    "confidence": 0.52,
+    "task": "task_U4bCl9iAxyq3gQi10nviHZyISLzsUS2Y"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northumberlandgazette.co.uk",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/news/politics/council/council-investigates-promenade-damage-in-whitley-bay-9332617": "established",
+     "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/fog-giving-way-to-colder-weather-and-frost-later-this-week": "official",
+     "https://weather.metoffice.gov.uk/forecast/gcycp60td": "official",
+     "https://whitleybay.live/blog/christmas-in-whitley-bay": "secondary"
+    },
+    "directness_points": 9.4,
+    "overall_points": 10.5
+   }
+  }
+ ]
+}

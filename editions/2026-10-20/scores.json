@@ -1,0 +1,263 @@
+{
+ "edition": "2026-10-20",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "tynemouth-station-46-homes-amethyst",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.76,
+    "reliability": 7.03,
+    "confidence": 0.74,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "insidermedia.com",
+     "placenortheast.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.placenortheast.co.uk/amethyst-proposes-homes-next-to-tynemouth-station/": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/plans-revealed-new-houses-next-34785409": "established",
+     "https://www.insidermedia.com/news/north-east/homes-planned-for-land-next-to-tynemouth-station": "established"
+    },
+    "directness_points": 7.9,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "mayors-events-fund-north-tyneside-bids",
+   "score": 46,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.63,
+    "reliability": 4.8,
+    "confidence": 0.34,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://whitleybaynews.co.uk/mayors-events-fund-2027-29-applications/": "secondary"
+    },
+    "directness_points": 6.0,
+    "overall_points": 8.0
+   }
+  },
+  {
+   "slug": "st-marys-island-road-crash-three-hospital",
+   "score": 60,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.42,
+    "reliability": 5.55,
+    "confidence": 0.63,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/major-emergency-response-near-st-34772666": "established"
+    },
+    "directness_points": 7.4,
+    "overall_points": 9.2
+   }
+  },
+  {
+   "slug": "north-tyneside-register-office-maritime-chambers-refurbished",
+   "score": 58,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.35,
+    "reliability": 5.83,
+    "confidence": 0.64,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/gallery/first-look-inside-gorgeous-wedding-34741577": "established"
+    },
+    "directness_points": 5.6,
+    "overall_points": 9.7
+   }
+  },
+  {
+   "slug": "nurdles-two-tonnes-still-in-tyne",
+   "score": 80,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.04,
+    "reliability": 7.67,
+    "confidence": 0.62,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "ncl.ac.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 8,
+    "recency_points": 6,
+    "source_types": {
+     "https://www.ncl.ac.uk/press/articles/latest/2026/10/nurdlespillmodelling/": "official",
+     "https://www.bbc.com/news/articles/cr1exn58w70yo": "established",
+     "https://www.bbc.com/news/articles/c5zjzr4rrl8lo": "established",
+     "https://whitleybaynews.co.uk/tyne-nurdle-spill-recovery-figures/": "secondary"
+    },
+    "directness_points": 10.1,
+    "overall_points": 12.8
+   }
+  },
+  {
+   "slug": "living-room-whitley-bay-best-new-business-finalist",
+   "score": 49,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.42,
+    "reliability": 5.58,
+    "confidence": 0.46,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 6,
+    "recency_points": 11,
+    "source_types": {
+     "https://whitleybaynews.co.uk/living-room-whitley-bay-best-new-business-finalist/": "secondary"
+    },
+    "directness_points": 7.4,
+    "overall_points": 9.3
+   }
+  },
+  {
+   "slug": "hamiedog-ten-years-park-view",
+   "score": 50,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.05,
+    "reliability": 5.73,
+    "confidence": 0.35,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 6,
+    "recency_points": 11,
+    "source_types": {
+     "https://whitleybaynews.co.uk/hamiedog-ten-years-park-view-whitley-bay/": "secondary"
+    },
+    "directness_points": 8.4,
+    "overall_points": 9.6
+   }
+  },
+  {
+   "slug": "north-shields-epilepsy-nurse-thanks",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.11,
+    "reliability": 6.12,
+    "confidence": 0.65,
+    "task": "task_X50IWVKfyi7YuFCrc3nhKQbcAae9yDgu"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-shields-teenager-thanks-nurse-34785743": "established"
+    },
+    "directness_points": 6.9,
+    "overall_points": 10.2
+   }
+  }
+ ]
+}

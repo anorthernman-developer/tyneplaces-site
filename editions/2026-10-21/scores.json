@@ -1,0 +1,331 @@
+{
+ "edition": "2026-10-21",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "st-marys-crash-drug-driving-arrest",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.06,
+    "reliability": 6.59,
+    "confidence": 0.73,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/drug-driving-arrest-after-serious-34791683": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/major-emergency-response-near-st-34772666": "established"
+    },
+    "directness_points": 6.8,
+    "overall_points": 11.0
+   }
+  },
+  {
+   "slug": "royal-quays-scare-wash-scare-fair",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.67,
+    "reliability": 6.64,
+    "confidence": 0.44,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "facebook.com",
+     "northshields.live",
+     "scarewashuk.com"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.scarewashuk.com/": "organisation",
+     "https://northshields.live/events/royal-quays-halloween-scare-wash-2026-10-23": "secondary",
+     "https://www.facebook.com/TurnersFunfairs/videos/-halloween-is-taking-over-royal-quays-something-spooky-is-coming-can-you-hear-th/1415446313344521/": "social"
+    },
+    "directness_points": 11.1,
+    "overall_points": 11.1
+   }
+  },
+  {
+   "slug": "port-of-tyne-harbour-revision-order",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.96,
+    "reliability": 7.99,
+    "confidence": 0.82,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "gov.uk",
+     "legislation.gov.uk",
+     "planninggeek.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.planninggeek.co.uk/2026/port-of-tyne-harbour-order": "secondary",
+     "https://www.legislation.gov.uk/uksi/2026/1088/contents/made": "official",
+     "https://www.gov.uk/government/publications/the-port-of-tyne-harbour-revision-order-2026": "official"
+    },
+    "directness_points": 11.6,
+    "overall_points": 13.3
+   }
+  },
+  {
+   "slug": "whitley-bay-ice-rink-skating-prices",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.46,
+    "reliability": 7.23,
+    "confidence": 0.62,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "whitleybayicerink.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/whitley-bay-ice-rink/": "secondary",
+     "https://whitleybayicerink.co.uk/ice-skating/": "organisation"
+    },
+    "directness_points": 10.8,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "hmrc-cost-of-living-album-launch-engine-room",
+   "score": 79,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.79,
+    "reliability": 6.79,
+    "confidence": 0.7,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "terns.co.uk",
+     "universe.com"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.terns.co.uk/tm-event/hmrc-vice-killer/": "organisation",
+     "https://www.universe.com/events/hmrc-vice-killer-tickets-ZMH5F1": "organisation"
+    },
+    "directness_points": 13.0,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "premier-crafts-cullercoats-showroom",
+   "score": 47,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.14,
+    "reliability": 2.44,
+    "confidence": 0.15,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "highlifenorth.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://highlifenorth.com/2026/10/20/premier-crafts-new-cullercoats-showroom": "secondary"
+    },
+    "directness_points": 6.9,
+    "overall_points": 4.1
+   }
+  },
+  {
+   "slug": "whitley-bay-rockcliff-alnwick-defeat",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.42,
+    "reliability": 6.6,
+    "confidence": 0.64,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/sport/whitley-bay-rugby-9299408": "established"
+    },
+    "directness_points": 5.7,
+    "overall_points": 11.0
+   }
+  },
+  {
+   "slug": "hazlewood-primary-closure-legal-challenge",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.82,
+    "reliability": 5.9,
+    "confidence": 0.69,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/campaigners-take-legal-action-against-34787986": "established"
+    },
+    "directness_points": 8.0,
+    "overall_points": 9.8
+   }
+  },
+  {
+   "slug": "northumbria-anti-slavery-network-strategy",
+   "score": 54,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.9,
+    "reliability": 5.98,
+    "confidence": 0.66,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/northumbria-anti-slavery-network-strategy/": "secondary"
+    },
+    "directness_points": 8.2,
+    "overall_points": 10.0
+   }
+  },
+  {
+   "slug": "nexus-metro-engineering-vacancies",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.27,
+    "reliability": 6.72,
+    "confidence": 0.69,
+    "task": "task_S2OwURAm0eV1wKAPmmybn2UoWwalYr4k"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "nexus.org.uk",
+     "railadvent.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.railadvent.co.uk/2026/10/nexus-recruiting-key-staff-for-tyne-and-wear-metro.html": "secondary",
+     "https://www.nexus.org.uk/engineering-vacancies": "official"
+    },
+    "directness_points": 10.4,
+    "overall_points": 11.2
+   }
+  }
+ ]
+}

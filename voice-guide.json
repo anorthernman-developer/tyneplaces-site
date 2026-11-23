@@ -1,0 +1,82 @@
+{
+  "name": "TynePlaces voice guide",
+  "version": "1.0 · 4 October 2026",
+  "language": "en-GB",
+  "summary": "Write like a careful local reporter who lives here. Be specific and dated, give a source, and do not hype.",
+  "rules": [
+    "British English: colour, neighbour, centre, metres, organise. Write “the Metro”, “the Fish Quay”, “North Tyneside Council”.",
+    "Name the street, the quay or the station. “Near the Fish Quay” beats “a vibrant waterfront area”.",
+    "Date every fact that can change: “Price Paid, checked 4 October 2026”, not “recently”.",
+    "Every number needs a source and a date, or it does not go in.",
+    "Say what we don’t know. “We haven’t walked this street yet” is a sentence we are allowed to publish.",
+    "No hype. Leave out superlatives and estate-agent adjectives.",
+    "People are not a selling point. Never describe an area by who lives there, and never call an area “rough” or “up-and-coming”.",
+    "Family details stay private. The family behind the site is the reason for it, never the content: no names, ages, schools or addresses in public copy."
+  ],
+  "banned_words": [
+    "vibrant",
+    "bustling",
+    "hidden gem",
+    "nestled",
+    "boasts",
+    "stunning",
+    "sought-after",
+    "up-and-coming",
+    "must-visit",
+    "charming",
+    "quaint",
+    "unleash",
+    "seamless",
+    "elevate"
+  ],
+  "style": {
+    "dates": "Sunday 4 October 2026 (day, date, month, year; no ordinals)",
+    "times": "7.40am, 6pm",
+    "money": "£2,500; £25 a year; never “k” for thousands",
+    "numbers": "one to nine in words, 10 and above in figures",
+    "quotes": "curly quotes, en dash for ranges (2024–2026), em dash for interruption"
+  },
+  "place_page": [
+    {
+      "section": "Title",
+      "rule": "The place name only: “North Shields”."
+    },
+    {
+      "section": "Opening line",
+      "rule": "A dated observation from standing there, in the pattern “[day, date], [time or tide]: [what we saw]”. It must be true and something we saw ourselves; never write one from a desk."
+    },
+    {
+      "section": "The river here",
+      "rule": "Which stretch the place faces, and how that stretch shaped the streets."
+    },
+    {
+      "section": "Streets and quays",
+      "rule": "The streets a household would actually choose between, each linked to its own page."
+    },
+    {
+      "section": "Live · Work · Eat · Move · Risk",
+      "rule": "One short section for each use, each ending with its source and the date we checked it."
+    },
+    {
+      "section": "What we don’t know yet",
+      "rule": "A list of open questions. This section is required."
+    },
+    {
+      "section": "Sources",
+      "rule": "Each public dataset named, with the date it was retrieved."
+    }
+  ],
+  "social_post": [
+    "One place, one fact, one source.",
+    "Use a photograph we took, credited, and say when it was taken.",
+    "No emoji as decoration. Use one hashtag at most, and only a place name (#NorthShields).",
+    "On X or Threads, stay under 280 characters. On Instagram, write a caption of 125 words or fewer.",
+    "Never put a price on a post unless it is a Price Paid record with its date, and never a listing price.",
+    "Sponsored posts carry the word “Sponsor” in the first line."
+  ],
+  "examples": {
+    "good_post": "Wallsend is named for the end of the wall. Segedunum, the fort at the eastern end of Hadrian’s Wall, is near Wallsend Metro station. Next: the streets around it, from the Price Paid records. Source: [our visit, day and date].",
+    "bad_post": "✨ Discover the hidden gem of Wallsend — a vibrant, up-and-coming area boasting stunning history! 🚀 #property #investment #Newcastle",
+    "why_bad": "Every adjective is banned, the emoji are decoration, it gives no source, uses three hashtags and files the post under Newcastle instead of the north bank."
+  }
+}

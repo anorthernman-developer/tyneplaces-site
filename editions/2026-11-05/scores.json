@@ -1,0 +1,296 @@
+{
+ "edition": "2026-11-05",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "high-borrans-council-preparing-to-sell-outdoor-centre-closure-30-november",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.47,
+    "reliability": 4.75,
+    "confidence": 0.67,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/high-borrans-north-tyneside-closure-34863861": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/campaigners-plead-emergency-action-over-34826197": "established"
+    },
+    "directness_points": 7.4,
+    "overall_points": 7.9
+   }
+  },
+  {
+   "slug": "bank-rate-decision-at-noon-today-pending-rise-to-4-expected",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.84,
+    "reliability": 5.62,
+    "confidence": 0.52,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bankofengland.co.uk",
+     "bbc.com",
+     "reuters.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/ck5ynw45jrgqo": "established",
+     "https://www.reuters.com/world/uk/bank-england-poised-hike-rates-first-time-3-years-2026-11-05": "established",
+     "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates": "official"
+    },
+    "directness_points": 8.1,
+    "overall_points": 9.4
+   }
+  },
+  {
+   "slug": "north-shields-christmas-market-5-6-december-council-visitor-page-confirms-date",
+   "score": 94,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.47,
+    "reliability": 7.03,
+    "confidence": 0.76,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "gonortheast.co.uk",
+     "northshields.live",
+     "northtyneside.gov.uk",
+     "visitnorthtyneside.com"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://visitnorthtyneside.com/events/event/north-shields-christmas-market/": "organisation",
+     "https://www.northtyneside.gov.uk/statutory-notices/north-shields-christmas-market-northumberland-square-north-shields": "official",
+     "https://www.gonortheast.co.uk/north-shields-christmas-market": "secondary",
+     "https://northshields.live/events/north-shields-christmas-market-dec-2026": "secondary"
+    },
+    "directness_points": 12.4,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "remembrance-sunday-8-november-north-shields-tynemouth-whitley-bay-parades-road-closures",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.02,
+    "reliability": 7.45,
+    "confidence": 0.78,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "facebook.com",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/remembrance-events-north-tyneside-2026": "official",
+     "https://www.facebook.com/TynemouthCllrs/posts/-remembrance-sunday-in-tynemouth-sunday-8-november-11am-war-memorial-village-gre/1753692820093302/": "social"
+    },
+    "directness_points": 13.4,
+    "overall_points": 12.4
+   }
+  },
+  {
+   "slug": "planning-notices-prudhoe-terrace-beverley-road-percy-gardens-howard-street-hmo-direction",
+   "score": 73,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.5,
+    "reliability": 7.15,
+    "confidence": 0.8,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 14,
+    "recency_points": 6,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/statutory-notices/20-prudhoe-terrace-tynemouth-tyne-and-wear": "official",
+     "https://www.northtyneside.gov.uk/statutory-notices/10-beverley-road-whitley-bay-tyne-and-wear": "official",
+     "https://www.northtyneside.gov.uk/statutory-notices/flat-c-26-percy-gardens-tynemouth": "official",
+     "https://www.northtyneside.gov.uk/statutory-notices/68-72-howard-street-north-shields-tyne-and-wear": "official",
+     "https://www.northtyneside.gov.uk/statutory-notices/town-and-country-planning-general-permitted-development-order-2015-amended-re": "official",
+     "https://www.northtyneside.gov.uk/statutory-notices": "official"
+    },
+    "directness_points": 14.2,
+    "overall_points": 11.9
+   }
+  },
+  {
+   "slug": "greek-on-the-beach-opens-56-58-south-parade-whitley-bay-same-address-as-ghost-licence-review",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.89,
+    "reliability": 4.48,
+    "confidence": 0.66,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "britbrief.co.uk",
+     "northtyneside.gov.uk",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybay.live/blog/greek-on-the-beach-opens-whitley-bay": "secondary",
+     "https://britbrief.co.uk/business/retail/ghost-bar-in-whitley-bay-closes-greek-restaurant-moves-in.html": "secondary",
+     "https://www.northtyneside.gov.uk/licensing/alcohol-and-entertainment/current-alcohol-and-entertainment-applications/ghost-nightclub": "official",
+     "https://www.northtyneside.gov.uk/sites/default/files/2026-10/Ghost%20Nightclub%20Public%20Notice.odt": "official"
+    },
+    "directness_points": 9.8,
+    "overall_points": 7.5
+   }
+  },
+  {
+   "slug": "north-shields-fc-beat-redcar-town-1-0-wilson-100th-goal-shildon-saturday-whitley-bay-postponed",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.47,
+    "reliability": 4.27,
+    "confidence": 0.61,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "facebook.com",
+     "footballwebpages.co.uk",
+     "instagram.com",
+     "northshieldsfc.co.uk",
+     "whitleybayfc.com",
+     "x.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://x.com/NorthShieldsFC/status/2118092076319416390": "social",
+     "https://www.instagram.com/p/DfVacNuN8zL/": "social",
+     "https://northshieldsfc.co.uk/match-preview-redcar-town-fc-gw21/": "organisation",
+     "https://www.footballwebpages.co.uk/north-shields": "secondary",
+     "https://www.facebook.com/ShildonAFC/posts/next-up-this-saturday-we-host-north-shields-football-club-for-a-fixture-in-the-e/1705718251547485": "social",
+     "https://whitleybayfc.com/": "organisation"
+    },
+    "directness_points": 12.4,
+    "overall_points": 7.1
+   }
+  },
+  {
+   "slug": "whats-on-thursday-to-wednesday-ukulele-festival-overtones-hunter-theatre-arts-station-market-bingo",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.95,
+    "reliability": 5.75,
+    "confidence": 0.15,
+    "task": "task_An2TzwTcx3vahTnwnYt8S6yMVo19bk3u"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "facebook.com",
+     "playhousewhitleybay.co.uk",
+     "tynemouth.live",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.playhousewhitleybay.co.uk/events": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/footsteps-through-time-a-20-year-celebration-of-hunter-theatre-arts": "organisation",
+     "https://tynemouth.live/events/north-tyneside-ukulele-festival-2026": "secondary",
+     "https://whitleybay.live/events/tynemouth-station-market-nov-7": "secondary",
+     "https://tynemouth.live/events/tvlb-family-bingo-tynemouth-social-club-2026-11-07": "secondary",
+     "https://tynemouth.live/events/tynemouth-cc-fireworks-display-2026": "secondary",
+     "https://www.facebook.com/Cath4Preston/posts/north-shields-fish-quay-stories-from-a-fishing-communitymonday-9th-november-1030/1760326932767609": "social"
+    },
+    "directness_points": 9.9,
+    "overall_points": 9.6
+   }
+  }
+ ]
+}

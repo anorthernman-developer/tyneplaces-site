@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TynePlaces — brand</title>
+<meta name="description" content="The brand system, place taxonomy and plan for TynePlaces.com, a gazette about the places north of the Tyne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="newspaper.css">
+<style>
+/* Hallmark · macrostructure: Long Document · theme: Tide Press (custom)
+ * vibe: "cool paper, condensed news, Tyne blue" · paper: oklch(97% 0.008 245) · accent: oklch(45% 0.13 250)
+ * display: Barlow Condensed · body: Source Serif 4 · axes: light / display-condensed / cool
+ * nav: N6 · footer: Ft4 · page-type: brand book (relocated from index)
+ * Hallmark · pre-emit critique: P5 H4 E4 S5 R5 V4
+ */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 */
+/* Hallmark · genre: editorial · theme: Tide Press · enrichment: none (typography only) · nav: N6 · footer: Ft4
+ * inferred: audience = Craig Stanley, then households weighing a move north of the Tyne · use = read the system and the taxonomy · tone = editorial gazette
+ * outlier (IBM Plex Mono) slots: masthead dateline + footer colophon only
+ * contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · icons: pass (30) · mobile: pass (34, 49, 50–57)
+ */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { background: var(--color-paper); color: var(--color-ink); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-inline: max(var(--page-gutter), env(safe-area-inset-left)) max(var(--page-gutter), env(safe-area-inset-right));
+  font-family: var(--font-body);
+  font-weight: var(--body-weight);
+  font-size: var(--text-base);
+  line-height: var(--lh-relaxed);
+  font-variant-numeric: oldstyle-nums;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-style: var(--display-style);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+  min-width: 0;
+  text-wrap: balance;
+  margin: 0;
+}
+h1 em, h2 em, h3 em { font-style: normal; }
+p, ul, ol, dl, table, blockquote, figure { margin: 0; }
+p + p { margin-block-start: var(--space-sm); }
+strong { font-weight: var(--strong-weight); }
+em { font-style: italic; }   /* body-copy emphasis only */
+
+/* Links: typographic, accent text, instant state change (motion-cut) */
+a { color: var(--color-accent); text-decoration-line: underline; text-decoration-thickness: var(--rule-hair); text-underline-offset: var(--space-3xs); }
+a:hover { color: var(--color-ink); text-decoration-thickness: var(--rule-fine); }
+a:focus-visible { outline: var(--rule-focus) solid var(--color-focus); outline-offset: var(--rule-fine); text-decoration: none; }
+a:active { color: var(--color-ink-2); }
+a[aria-disabled="true"] { color: var(--color-muted); opacity: 0.55; cursor: not-allowed; text-decoration: none; pointer-events: none; }
+a[aria-current="page"] { color: var(--color-ink); text-decoration-thickness: var(--rule-fine); }
+.cta { white-space: nowrap; }
+
+/* N6 · Newspaper masthead */
+.nav-mast { display: grid; gap: var(--space-2xs); max-width: var(--page-max); margin-inline: auto; padding-block: var(--space-md) 0; text-align: center; }
+.mast-line { font-family: var(--font-outlier); font-size: var(--text-sm); letter-spacing: var(--tracking-label); line-height: var(--lh-snug); color: var(--color-muted); }
+.mast-name { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-display-s); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; justify-self: center; }
+.mast-name:hover { color: var(--color-ink); }
+.mast-nav ul { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-2xs) var(--space-md); list-style: none; padding: 0; margin: var(--space-2xs) 0 0; }
+.mast-nav a { white-space: nowrap; line-height: 1; font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); font-size: var(--text-md); }
+.mast-rule { border: 0; border-block: var(--rule-hair) solid var(--color-rule-2); block-size: var(--space-3xs); margin: var(--space-sm) 0 0; }
+
+/* 02 · Long Document */
+.doc { max-width: var(--measure); margin-inline: auto; padding-block: var(--space-xl) var(--space-3xl); }
+.opening { padding-block: var(--space-md) var(--space-xl); }
+.opening h1 { font-size: var(--text-display); line-height: var(--lh-tight); }
+.lede { margin-block-start: var(--space-md); font-size: var(--text-md); line-height: var(--lh-normal); color: var(--color-ink-2); }
+.part { margin-block-start: var(--space-2xl); }
+.part h2 { font-size: var(--text-display-s); line-height: var(--lh-tight); margin-block-end: var(--space-md); }
+.part h3 { font-size: var(--text-md); line-height: var(--lh-snug); margin-block: var(--space-lg) var(--space-2xs); }
+.part > p, .part > ul, .part > ol, .part > dl, .part > table, .part > .note { margin-block-start: var(--space-sm); }
+.part ul, .part ol { padding-inline-start: var(--space-md); }
+.part li + li { margin-block-start: var(--space-2xs); }
+.small-caps { font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); }
+.muted { color: var(--color-muted); }
+.orn { text-align: center; margin-block: var(--space-2xl) 0; color: var(--color-rule-2); font-family: var(--font-display); font-size: var(--text-md); line-height: 1; }
+.note { border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block-start: var(--space-xs); color: var(--color-neutral); }
+
+/* Deadline stamp: the one accent fill, small */
+.stamp { display: inline-block; background: var(--color-accent); color: var(--color-accent-ink); padding: 0 var(--space-2xs); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); white-space: nowrap; }
+
+/* Definition lists: facets, levels, sources (mobile-first single column) */
+.facets { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs) var(--space-md); border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block-start: var(--space-xs); }
+.facets dt { font-weight: var(--strong-weight); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); color: var(--color-ink); margin-block-start: var(--space-2xs); }
+.facets dd { margin: 0; min-width: 0; }
+.place { margin-block-start: var(--space-xl); }
+.place h3 { margin-block-start: 0; }
+.place .stretch-of { color: var(--color-muted); margin-block-end: var(--space-xs); }
+
+/* Tables (revenue arithmetic): cards on mobile, table from 40rem */
+.sum { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums lining-nums; }
+.sum caption { text-align: start; color: var(--color-neutral); padding-block-end: var(--space-xs); }
+.sum thead { display: none; }
+.sum tr { display: block; border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block: var(--space-xs); }
+.sum td, .sum th[scope="row"] { display: block; text-align: start; font-weight: var(--body-weight); padding: 0; }
+.sum th[scope="row"] { font-weight: var(--strong-weight); }
+.sum td::before { content: attr(data-label) " · "; color: var(--color-muted); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); }
+.sum tfoot tr { border-block-start: var(--rule-fine) solid var(--color-ink); }
+.sum td:empty { display: none; }
+
+/* Swatches */
+.swatches { list-style: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+.swatches li { display: grid; grid-template-columns: var(--space-2xl) minmax(0, 1fr); gap: var(--space-sm); align-items: center; margin: 0; }
+.swatches .chip { block-size: var(--space-xl); border: var(--rule-hair) solid var(--color-rule-2); }
+.swatches code { font-family: var(--font-body); font-variant-numeric: tabular-nums lining-nums; color: var(--color-neutral); }
+.sw-paper { background: var(--color-paper); } .sw-paper-2 { background: var(--color-paper-2); } .sw-paper-3 { background: var(--color-paper-3); }
+.sw-rule { background: var(--color-rule); } .sw-rule-2 { background: var(--color-rule-2); } .sw-muted { background: var(--color-muted); }
+.sw-neutral { background: var(--color-neutral); } .sw-ink-2 { background: var(--color-ink-2); } .sw-ink { background: var(--color-ink); }
+.sw-accent { background: var(--color-accent); } .sw-accent-ink { background: var(--color-accent-ink); } .sw-focus { background: var(--color-focus); }
+
+/* Type specimens */
+.spec-display { font-family: var(--font-display); font-weight: var(--display-weight); font-style: var(--display-style); font-size: var(--text-display-s); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); overflow-wrap: anywhere; }
+.spec-body { font-size: var(--text-md); line-height: var(--lh-normal); }
+
+/* Example blocks (voice guide) */
+.example { border-inline-start: 0; border-block: var(--rule-hair) solid var(--color-rule-2); padding-block: var(--space-xs); margin-block-start: var(--space-sm); }
+.example.bad { color: var(--color-neutral); }
+.prompt-block { white-space: pre-wrap; font-family: var(--font-body); background: var(--color-paper-2); color: var(--color-ink); padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule-2); overflow-wrap: anywhere; }
+
+/* Ft4 · Dense typographic colophon */
+.foot-dense { max-width: var(--page-max); margin-inline: auto; padding-block: var(--space-lg) var(--space-xl); border-block-start: var(--rule-hair) solid var(--color-rule-2); font-family: var(--font-outlier); font-size: var(--text-sm); line-height: var(--lh-normal); color: var(--color-neutral); }
+.foot-dense a { white-space: nowrap; color: var(--color-accent); }
+.foot-dense a:hover { color: var(--color-ink); }
+
+/* next-7-days:css:start */
+/* Next 7 days · generated list, tokens only */
+.week { padding-block: var(--space-md) var(--space-lg); border-block-end: var(--rule-hair) solid var(--color-rule-2); }
+.week h2 { font-size: var(--text-display-s); line-height: var(--lh-tight); }
+.wk-window { margin-block-start: var(--space-2xs); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); }
+.wk-list { list-style: none; padding: 0; margin-block-start: var(--space-sm); }
+.wk-item { border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block: var(--space-xs); }
+.wk-meta { font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); color: var(--color-muted); font-variant-numeric: lining-nums; }
+.wk-title { font-weight: var(--strong-weight); line-height: var(--lh-snug); }
+.wk-sum { color: var(--color-neutral); }
+.wk-item p + p { margin-block-start: 0; }
+.wk-meta, .wk-window { line-height: var(--lh-snug); }
+.wk-empty, .wk-more, .wk-soon { margin-block-start: var(--space-sm); }
+.doc > .week:last-child { border-block-end: 0; }
+/* next-7-days:css:end */
+
+@media (min-width: 40rem) {
+  .facets { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); }
+  .facets dt { margin-block-start: 0; }
+  .sum thead { display: table-header-group; }
+  .sum tr { display: table-row; border: 0; padding: 0; }
+  .sum th, .sum td { display: table-cell; padding: var(--space-2xs) var(--space-xs) var(--space-2xs) 0; border-block-start: var(--rule-hair) solid var(--color-rule-2); vertical-align: top; text-align: start; }
+  .sum thead th { font-weight: var(--strong-weight); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); color: var(--color-ink); }
+  .sum td.num, .sum th.num { text-align: end; }
+  .sum td::before { content: none; }
+  .sum td:empty { display: table-cell; }
+  .sum tfoot th, .sum tfoot td { border-block-start: var(--rule-fine) solid var(--color-ink); font-weight: var(--strong-weight); }
+  .swatches { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none; transition: none; scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+<header class="nav-mast">
+  <p class="mast-line">Tuesday 6 October 2026 · Europe/London · North of the Tyne · Brand</p>
+  <a class="mast-name" href="index.html">TynePlaces</a>
+  <nav class="mast-nav" aria-label="Primary">
+    <ul><li><a href="index.html">Today</a></li><li><a href="next-7-days.html">Next 7 days</a></li><li><a href="index.html#places">Places</a></li><li><a href="brand.html" aria-current="page">Brand</a></li></ul>
+  </nav>
+  <hr class="mast-rule" aria-hidden="true">
+</header>
+<main class="doc">
+<!-- next-7-days:start -->
+<section class="week" id="next-7-days" aria-labelledby="next-7-days-h">
+  <h2 id="next-7-days-h">Next 7 days</h2>
+  <p class="wk-window muted">Tuesday 6 to Monday 12 October 2026 · updated Tue 6 Oct</p>
+  <ul class="wk-list"><li class="wk-item"><p class="wk-meta"><time datetime="2026-10-05/2026-10-11">Mon 5 – Sun 11 Oct</time> · Whitley Bay, North Shields, Tynemouth, Cullercoats</p><p class="wk-title"><a href="https://restaurantweeknorthtyneside.co.uk/">North Tyneside Restaurant Week</a></p><p class="wk-sum">Set-price offers of £15, £20 or £25 at venues across the beat; no voucher needed, booking recommended. <span class="muted">Source: North Tyneside Restaurant Week (official site).</span></p></li><li class="wk-item"><p class="wk-meta"><time datetime="2026-10-06/2026-10-15">Tue 6 – Thu 15 Oct</time> · Whitley Bay</p><p class="wk-title"><a href="https://whitleybaynews.co.uk/laura-bradley-addicted-to-love-whitley-bay-library/">Addicted to Love exhibition</a></p><p class="wk-sum">Oil paintings by Whitley Bay artist Laura Bradley on the first floor of Whitley Bay Library, York Road. <span class="muted">Source: Whitley Bay News.</span></p></li><li class="wk-item"><p class="wk-meta"><time datetime="2026-10-06/2026-10-11">Tue 6 – Sun 11 Oct</time> · Whitley Bay</p><p class="wk-title"><a href="https://www.playhousewhitleybay.co.uk/events">Five shows at Playhouse Whitley Bay</a></p><p class="wk-sum">Francis Rossi Songbook (Tue 6), Vox Lumiere (Thu 8), The Roy Orbison Story (Fri 9), Graham Gouldman and Heart Full of Songs (listed Sat 10; check the booking page) and Dom Joly (Sun 11), Marine Avenue. <span class="muted">Source: Playhouse Whitley Bay event calendar.</span></p></li></ul>
+  <p class="wk-more"><a class="cta" href="next-7-days.html">Full week</a></p>
+  <p class="note wk-soon"><span class="small-caps">Coming soon</span> · <a href="https://haveyoursay.northtyneside.gov.uk/july-2026/news_feed/30-september-2026-speak-with-us-about-the-draft-local-plan">Local Plan online webinar</a>, Wed 14 Oct; <a href="https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?keyVal=TL74K6BHI3Q00&amp;activeTab=summary">St Mary’s Island causeway comments close</a>, Thu 15 Oct; <a href="https://www.northtyneside.gov.uk/news/2026/have-your-say-local-plan">Local Plan drop-in, North Shields</a>, Fri 16 Oct.</p>
+</section>
+<!-- next-7-days:end -->
+<article>
+<section class="opening" aria-labelledby="t">
+  <h1 id="t">The river is the spine.</h1>
+  <p class="lede">TynePlaces is a gazette for the north bank of the Tyne, covering North Shields, Tynemouth, Cullercoats, Whitley Bay and the streets between. It sets out to answer one practical question: where should a family live next?</p>
+  <p>It starts as one family’s search: trading a four-bedroom house for something smaller and cheaper, and renting or buying for about two years in North Shields or Tynemouth. The site tells the story of the river and of each place well enough to make that decision, using public records instead of adjectives. <a class="cta" href="#places">Start with the taxonomy</a>.</p>
+</section>
+
+<section class="part" id="cover" aria-labelledby="cover-h">
+  <h2 id="cover-h">What we cover</h2>
+  <p>We cover North Tyneside, from the mouth of the Tyne up to Wallsend and along the coast to St Mary’s Island. We do not cover Newcastle city-centre lifestyle, except as somewhere people commute to. South of the river appears only where the Shields Ferry or the Tyne Tunnels connect the two banks.</p>
+  <p>Each page answers three questions in order. Where is this on the river? Which street would you actually choose? What is it like to live, work, eat, travel and take risks there? When we don’t know an answer, the page says so.</p>
+</section>
+
+<section class="part" id="river" aria-labelledby="river-h">
+  <h2 id="river-h">The river, in stretches</h2>
+  <p>Every place hangs off a stretch of water. The stretches run seaward to landward, followed by the coast and the inland places:</p>
+  <ul><li><strong>The mouth.</strong> The piers, the Priory headland, the Black Middens rocks and the Collingwood Monument.</li><li><strong>The lower harbour.</strong> The Fish Quay, the Low Lights and High Lights, the ferry landing and Smith’s Dock, all facing South Shields.</li><li><strong>The docks reach.</strong> Albert Edward Dock and Royal Quays, where the Tyne turns from harbour to working river.</li><li><strong>The tunnel reach.</strong> Howdon and Willington Quay, at the north end of the Tyne Tunnels.</li><li><strong>The Wallsend reach.</strong> The shipbuilding river, and the eastern end of Hadrian’s Wall.</li><li><strong>The coast north of the mouth.</strong> Not river but sea. Longsands, Cullercoats Bay, Whitley Bay and St Mary’s Island.</li><li><strong>Inland, off the river.</strong> Places a few miles from the water. We cover them as a group until readers ask for more.</li></ul>
+</section>
+
+<p class="orn" aria-hidden="true">⁂</p>
+
+<section class="part" id="places" aria-labelledby="places-h">
+  <h2 id="places-h">The place taxonomy</h2>
+  <p>The taxonomy has four levels. The same structure appears in <a href="brand-guide.json">brand-guide.json</a>, so the site, the newsletter and the assistant all file things in the same way.</p>
+  <dl class="facets"><dt>Place</dt><dd>A named settlement that people would put on an envelope, such as North Shields or Cullercoats.</dd><dt>Stretch of river</dt><dd>The part of the Tyne, or of the coast north of the mouth, that the place faces. The river is the organising spine.</dd><dt>Street or quay</dt><dd>The unit a household actually chooses. Price Paid records, planning applications and flood checks all resolve to this level.</dd><dt>Use</dt><dd>One of five lenses applied to every place and street: live, work, eat, move, risk.</dd></dl>
+  <h3>The five uses</h3>
+  <dl class="facets"><dt>Live</dt><dd>Housing, schools and the street itself. Sold prices from Price Paid; Ofsted reports; whether renting or buying suits a two-year stay.</dd><dt>Work</dt><dd>What the place did for a living and what it does now. The river trades, the commute and work done locally.</dd><dt>Eat</dt><dd>Where to eat and buy food. We only name a place after we have eaten there ourselves.</dd><dt>Move</dt><dd>Metro stations, the ferry, buses, bike routes and the Tyne Tunnels. Journey facts come from Nexus, not from memory.</dd><dt>Risk</dt><dd>Flood risk, coastal change, planning applications and the Local Plan. Each one says what to check and where to check it.</dd></dl>
+  <p class="note">The entries below are an index of what each page will cover and which source it will draw on. They are not findings: there are no prices, ratings or judgements here yet. North Shields and Tynemouth come first because they are the two places on the shortlist.</p>
+  <section class="place" id="north-shields" aria-labelledby="north-shields-h">
+  <h3 id="north-shields-h">North Shields</h3>
+  <p class="stretch-of">The Fish Quay, the Low Lights and High Lights, the ferry landing and Smith’s Dock, all facing South Shields.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The lower harbour</dd><dt>Streets and quays</dt><dd>Fish Quay, Union Quay, Clive Street, Bedford Street, Howard Street, Northumberland Square, Smith’s Dock</dd><dt>Live</dt><dd>Street-by-street sold prices from Price Paid. Old terraces and flats near the quay against the newer streets inland. A two-year rental against buying.</dd><dt>Work</dt><dd>The working fish quay and what replaced the yards. The Metro commute to Newcastle.</dd><dt>Eat</dt><dd>The Fish Quay. We name places only after visiting them.</dd><dt>Move</dt><dd>North Shields Metro station, and the Shields Ferry across to South Shields.</dd><dt>Risk</dt><dd>Riverside flood risk on GOV.UK. Planning applications on the quay. Local Plan sites, before 12 November 2026.</dd></dl>
+</section><section class="place" id="tynemouth" aria-labelledby="tynemouth-h">
+  <h3 id="tynemouth-h">Tynemouth</h3>
+  <p class="stretch-of">The piers, the Priory headland, the Black Middens rocks and the Collingwood Monument.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The mouth</dd><dt>Streets and quays</dt><dd>Front Street, Percy Gardens, Grand Parade, Pier Road, King Edward’s Bay, Longsands</dd><dt>Live</dt><dd>Sold prices on Front Street and the side streets from Price Paid. Whether a street is in a conservation area, which we check on the council’s planning pages.</dd><dt>Work</dt><dd>Visitor trade around the Priory and Castle, and people working from home by the sea.</dd><dt>Eat</dt><dd>Front Street and the station. We name places only after visiting them.</dd><dt>Move</dt><dd>Tynemouth Metro station, and the walk to the ferry at North Shields.</dd><dt>Risk</dt><dd>Coastal and sea flood risk on GOV.UK. Planning applications in conservation areas.</dd></dl>
+</section><section class="place" id="cullercoats" aria-labelledby="cullercoats-h">
+  <h3 id="cullercoats-h">Cullercoats</h3>
+  <p class="stretch-of">Not river but sea. Longsands, Cullercoats Bay, Whitley Bay and St Mary’s Island.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The coast north of the mouth</dd><dt>Streets and quays</dt><dd>Cullercoats Bay, John Street</dd><dt>Live</dt><dd>Sold prices on the streets behind the bay, from Price Paid.</dd><dt>Work</dt><dd>The Dove Marine Laboratory on the bay, and the old fishing community.</dd><dt>Eat</dt><dd>Named only after visiting.</dd><dt>Move</dt><dd>Cullercoats Metro station.</dd><dt>Risk</dt><dd>Coastal flood risk on GOV.UK. Planning applications near the front.</dd></dl>
+</section><section class="place" id="whitley-bay" aria-labelledby="whitley-bay-h">
+  <h3 id="whitley-bay-h">Whitley Bay</h3>
+  <p class="stretch-of">Not river but sea. Longsands, Cullercoats Bay, Whitley Bay and St Mary’s Island.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The coast north of the mouth</dd><dt>Streets and quays</dt><dd>The Promenade, Whitley Road, Park View, Spanish City, St Mary’s Island</dd><dt>Live</dt><dd>Sold prices from Price Paid, with family-sized houses set against the flats on the front. Ofsted reports for nearby schools.</dd><dt>Work</dt><dd>The seaside trade around Spanish City, and the Metro commute.</dd><dt>Eat</dt><dd>Park View and Whitley Road. Named only after visiting.</dd><dt>Move</dt><dd>Whitley Bay and Monkseaton Metro stations.</dd><dt>Risk</dt><dd>Coastal flood risk on GOV.UK. Regeneration and Local Plan sites.</dd></dl>
+</section><section class="place" id="monkseaton" aria-labelledby="monkseaton-h">
+  <h3 id="monkseaton-h">Monkseaton</h3>
+  <p class="stretch-of">Places a few miles from the water. We cover them as a group until readers ask for more.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>Inland, off the river</dd><dt>Streets and quays</dt><dd>Front Street, Monkseaton</dd><dt>Live</dt><dd>Sold prices from Price Paid. Ofsted reports for the schools.</dd><dt>Work</dt><dd>Mostly people commuting out.</dd><dt>Eat</dt><dd>Named only after visiting.</dd><dt>Move</dt><dd>Monkseaton and West Monkseaton Metro stations.</dd><dt>Risk</dt><dd>Surface-water flood risk on GOV.UK. Planning applications.</dd></dl>
+</section><section class="place" id="percy-main" aria-labelledby="percy-main-h">
+  <h3 id="percy-main-h">Percy Main and Royal Quays</h3>
+  <p class="stretch-of">Albert Edward Dock and Royal Quays, where the Tyne turns from harbour to working river.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The docks reach</dd><dt>Streets and quays</dt><dd>Royal Quays, Albert Edward Dock</dd><dt>Live</dt><dd>Sold prices for the newer housing, from Price Paid.</dd><dt>Work</dt><dd>The dock estate and the retail park.</dd><dt>Eat</dt><dd>Named only after visiting.</dd><dt>Move</dt><dd>Percy Main and Meadow Well Metro stations.</dd><dt>Risk</dt><dd>Riverside flood risk on GOV.UK. Dock and Local Plan sites.</dd></dl>
+</section><section class="place" id="howdon" aria-labelledby="howdon-h">
+  <h3 id="howdon-h">Howdon and Willington Quay</h3>
+  <p class="stretch-of">Howdon and Willington Quay, at the north end of the Tyne Tunnels.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The tunnel reach</dd><dt>Streets and quays</dt><dd>Tyne Tunnel approach</dd><dt>Live</dt><dd>Sold prices from Price Paid.</dd><dt>Work</dt><dd>The riverside industrial estates.</dd><dt>Eat</dt><dd>Named only after visiting.</dd><dt>Move</dt><dd>Howdon Metro station and the Tyne Tunnels.</dd><dt>Risk</dt><dd>Riverside flood risk on GOV.UK, and traffic at the tunnel. Planning applications.</dd></dl>
+</section><section class="place" id="wallsend" aria-labelledby="wallsend-h">
+  <h3 id="wallsend-h">Wallsend</h3>
+  <p class="stretch-of">The shipbuilding river, and the eastern end of Hadrian’s Wall.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>The Wallsend reach</dd><dt>Streets and quays</dt><dd>High Street West, Segedunum, Hadrian Road</dd><dt>Live</dt><dd>Sold prices from Price Paid. Ofsted reports.</dd><dt>Work</dt><dd>The shipyards and what replaced them. The Roman fort at Segedunum.</dd><dt>Eat</dt><dd>Named only after visiting.</dd><dt>Move</dt><dd>Wallsend and Hadrian Road Metro stations.</dd><dt>Risk</dt><dd>Riverside flood risk on GOV.UK. Former yard sites in the Local Plan.</dd></dl>
+</section><section class="place" id="inland-north-tyneside" aria-labelledby="inland-north-tyneside-h">
+  <h3 id="inland-north-tyneside-h">The rest of North Tyneside</h3>
+  <p class="stretch-of">Places a few miles from the water. We cover them as a group until readers ask for more.</p>
+  <dl class="facets"><dt>Stretch</dt><dd>Inland, off the river</dd><dt>Streets and quays</dt><dd>Killingworth, Longbenton, Forest Hall, Shiremoor, Backworth, Earsdon</dd><dt>Live</dt><dd>Sold prices from Price Paid, kept at place level until there is demand for streets.</dd><dt>Work</dt><dd>Business parks and commuting.</dd><dt>Eat</dt><dd>Named only after visiting.</dd><dt>Move</dt><dd>Shiremoor and Northumberland Park Metro stations, and bus routes from Nexus.</dd><dt>Risk</dt><dd>Surface-water flood risk on GOV.UK. Local Plan allocations.</dd></dl>
+</section>
+</section>
+
+<section class="part" id="sources" aria-labelledby="sources-h">
+  <h2 id="sources-h">Public sources</h2>
+  <p>We rely on seven sources. Each is named on every page that uses it, with the date we checked it.</p>
+  <dl class="facets"><dt>HM Land Registry Price Paid Data</dt><dd>What houses and flats on a street actually sold for, and when. Published monthly under the Open Government Licence, with attribution required. <span class='muted'>Use: live.</span></dd><dt>North Tyneside planning portal</dt><dd>Applications, decisions and appeals by address, with reference numbers and dates. <span class='muted'>Use: risk.</span></dd><dt>North Tyneside Local Plan consultation</dt><dd>What the council proposes to build and protect. The consultation closes on 12 November 2026. <span class='muted'>Use: risk.</span></dd><dt>GOV.UK long-term flood risk</dt><dd>Flood risk from rivers, the sea and surface water. It is an estimate for an area, not a survey of a house. <span class='muted'>Use: risk.</span></dd><dt>Ofsted</dt><dd>Inspection reports for schools and nurseries, quoted in Ofsted’s own words, with the inspection date. <span class='muted'>Use: live.</span></dd><dt>Census 2021 (ONS)</dt><dd>Who lives where, how homes are held and how people travel to work, at ward and small-area level. <span class='muted'>Use: live.</span></dd><dt>Metro and ferry timetables (Nexus)</dt><dd>Stations, lines, the Shields Ferry and current service changes. <span class='muted'>Use: move.</span></dd></dl>
+  <p>The Local Plan consultation closes on <span class="stamp">12 November 2026</span>. Until then, every Risk section that touches a Local Plan site links to the consultation.</p>
+</section>
+
+<p class="orn" aria-hidden="true">⁂</p>
+
+<section class="part" id="voice" aria-labelledby="voice-h">
+  <h2 id="voice-h">Voice</h2>
+  <p>Write like a careful local reporter who lives here. Be specific and dated, give a source, and do not hype.</p>
+  <ul><li>British English: colour, neighbour, centre, metres, organise. Write “the Metro”, “the Fish Quay”, “North Tyneside Council”.</li><li>Name the street, the quay or the station. “Near the Fish Quay” beats “a vibrant waterfront area”.</li><li>Date every fact that can change: “Price Paid, checked 4 October 2026”, not “recently”.</li><li>Every number needs a source and a date, or it does not go in.</li><li>Say what we don’t know. “We haven’t walked this street yet” is a sentence we are allowed to publish.</li></ul>
+  <p>The full rules, the place-page order and the social-post rules are in <a href="voice-guide.html">the voice guide</a>.</p>
+</section>
+
+<section class="part" id="colour" aria-labelledby="colour-h">
+  <h2 id="colour-h">Colour</h2>
+  <p>The palette is Tide Press, with broadsheet salmon paper and burgundy ink for links. The accent is a highlighter, never a fill, apart from the one small deadline stamp. All twelve colours are OKLCH tokens in <a href="tokens.css">tokens.css</a>, and nothing on the page uses a raw value.</p>
+  <ul class="swatches"><li><span class="chip sw-paper" aria-hidden="true"></span><span><strong>--color-paper</strong><br><code>oklch(92% 0.045 50)</code> · Page surface: broadsheet salmon</span></li><li><span class="chip sw-paper-2" aria-hidden="true"></span><span><strong>--color-paper-2</strong><br><code>oklch(89% 0.050 50)</code> · Raised surface, swatch wells</span></li><li><span class="chip sw-paper-3" aria-hidden="true"></span><span><strong>--color-paper-3</strong><br><code>oklch(84% 0.054 45)</code> · Deepest surface; never carries muted text</span></li><li><span class="chip sw-rule" aria-hidden="true"></span><span><strong>--color-rule</strong><br><code>oklch(68% 0.030 40)</code> · Decorative hairlines only (not a UI boundary)</span></li><li><span class="chip sw-rule-2" aria-hidden="true"></span><span><strong>--color-rule-2</strong><br><code>oklch(35% 0.020 35)</code> · Masthead double rule, swatch edges, table rules</span></li><li><span class="chip sw-muted" aria-hidden="true"></span><span><strong>--color-muted</strong><br><code>oklch(46% 0.022 35)</code> · Datelines, captions (5.6:1 on paper)</span></li><li><span class="chip sw-neutral" aria-hidden="true"></span><span><strong>--color-neutral</strong><br><code>oklch(30% 0.025 30)</code> · Secondary text</span></li><li><span class="chip sw-ink-2" aria-hidden="true"></span><span><strong>--color-ink-2</strong><br><code>oklch(20% 0.030 28)</code> · Lede text</span></li><li><span class="chip sw-ink" aria-hidden="true"></span><span><strong>--color-ink</strong><br><code>oklch(15% 0.030 25)</code> · Primary text (15.4:1 on paper)</span></li><li><span class="chip sw-accent" aria-hidden="true"></span><span><strong>--color-accent</strong><br><code>oklch(32% 0.10 28)</code> · Burgundy: links, the deadline stamp. Under 3% of any view</span></li><li><span class="chip sw-accent-ink" aria-hidden="true"></span><span><strong>--color-accent-ink</strong><br><code>oklch(95% 0.030 50)</code> · Text on an accent fill (11.3:1 on accent)</span></li><li><span class="chip sw-focus" aria-hidden="true"></span><span><strong>--color-focus</strong><br><code>oklch(48% 0.18 30)</code> · Focus ring (5.6:1 on paper)</span></li></ul>
+</section>
+
+<section class="part" id="type" aria-labelledby="type-h">
+  <h2 id="type-h">Type</h2>
+  <p class="spec-display">Fish Quay, low water</p>
+  <p class="muted">Barlow Condensed 700, roman. Used for headlines and the wordmark, never in italic.</p>
+  <p class="spec-body">The ferry leaves from the landing below the Low Lights and crosses to South Shields. Readers should check the current Nexus timetable before setting out.</p>
+  <p class="muted">Source Serif 4 400 for body text, with italic reserved for <em>emphasis inside a paragraph</em>. IBM Plex Sans carries kickers, datelines and nav labels.</p>
+  <p>The third face is IBM Plex Sans for labels. Three families is the ceiling. The site uses no Inter, no rounded card seas, and no gradient mesh backgrounds.</p>
+</section>
+
+<p class="orn" aria-hidden="true">⁂</p>
+
+<section class="part" id="revenue" aria-labelledby="revenue-h">
+  <h2 id="revenue-h">Paying for it: a plan, not a result</h2>
+  <p class="note">Plan only. Nothing has been sold, there are no subscribers and no sponsor has agreed. Every price and volume below is a proposal to test, not a market fact.</p>
+  <p>The goal is £2,500 a year from public data and local knowledge. We would get there with three small products rather than advertising.</p>
+  <h3>Place dossier, annual</h3><p>A dossier for one place, such as North Shields, refreshed every quarter for a year. It covers the history and the stretch of river, street-level sold prices from Price Paid (attributed), schools in Ofsted’s own wording, Metro and ferry links, flood-risk categories, live planning applications, and our own notes from walking the streets.</p><p><span class="small-caps">Sold to</span> Households weighing a move to north of the Tyne, including people relocating from outside the North East. <span class="small-caps">Proposed price</span> £25 per dossier per year.</p><h3>Planning watch for one postcode</h3><p>A weekly email listing new applications and decisions in one postcode area, taken from the North Tyneside planning portal and written in plain English, with links to the official record.</p><p><span class="small-caps">Sold to</span> Residents and would-be buyers who want to know what is proposed on their street. <span class="small-caps">Proposed price</span> £30 per postcode per year (or £3 a month).</p><h3>Local sponsors (labelled)</h3><p>Up to three annual sponsors, one per category. Each gets a line marked “Sponsor” on social posts and the newsletter. A sponsor never buys coverage and never appears on a place page about its own business.</p><p><span class="small-caps">Sold to</span> Independent businesses north of the Tyne. No estate agents, letting agents, mortgage brokers or developers. <span class="small-caps">Proposed price</span> £250 per sponsor per year.</p>
+  <table class="sum">
+    <caption>The arithmetic. These are assumptions to test, not forecasts.</caption>
+    <thead><tr><th scope="col">Product</th><th scope="col" class="num">Proposed price</th><th scope="col" class="num">Assumed volume</th><th scope="col" class="num">Gross</th></tr></thead>
+    <tbody><tr><th scope="row">Place dossier, annual</th><td data-label="Proposed price" class="num">£25</td><td data-label="Assumed volume" class="num">40</td><td data-label="Gross" class="num">£1,000</td></tr><tr><th scope="row">Planning watch for one postcode</th><td data-label="Proposed price" class="num">£30</td><td data-label="Assumed volume" class="num">25</td><td data-label="Gross" class="num">£750</td></tr><tr><th scope="row">Local sponsors (labelled)</th><td data-label="Proposed price" class="num">£250</td><td data-label="Assumed volume" class="num">3</td><td data-label="Gross" class="num">£750</td></tr></tbody>
+    <tfoot><tr><th scope="row">Target</th><td data-label="" class="num"></td><td data-label="" class="num"></td><td data-label="Total" class="num">£2,500</td></tr></tfoot>
+  </table>
+  <p>Written out: 40 × £25 = £1,000; 25 × £30 = £750; 3 × £250 = £750. That makes £2,500 a year gross. The £2,500 is gross. Domain, hosting, email delivery, card fees and time are not costed yet and come out of it.</p>
+</section>
+
+<section class="part" id="fail" aria-labelledby="fail-h">
+  <h2 id="fail-h">What would make it fail</h2>
+  <ul><li>Fewer than about 40 people will pay for a dossier when portals already show sold prices for free. The dossier has to be clearly better than free.</li><li>The council’s own portal already offers free alerts that are good enough. We check this before building planning watch.</li><li>Readers believe a sponsor bought coverage. Trust is the product, and a sponsor scandal would end all three lines at once.</li><li>The data is used outside its licence. We read the Price Paid and Open Government Licence terms, including the address-data conditions, before selling anything built on them.</li><li>There is no audience. The site and channels start at zero, and none of these sales happen without readers.</li><li>The time runs out. It is one person’s project, and once the family has moved the reason to keep going weakens.</li><li>Planning watch republishes applicants’ personal details. It links to the official record instead.</li></ul>
+</section>
+
+<section class="part" id="assistant" aria-labelledby="assistant-h">
+  <h2 id="assistant-h">The assistant</h2>
+  <p>A standing system prompt defines a TynePlaces research assistant. It covers north of the Tyne through the same taxonomy, cites every public source with a date, and refuses to invent prices, listings, statistics or reviews. It never describes a neighbourhood by who lives there.</p>
+</section>
+</article>
+</main>
+<footer class="foot-dense">
+  <p>TynePlaces brand book (relocated from the homepage). Tide Press tokens. <a href="index.html">Today</a> · <a href="next-7-days.html">Next 7 days</a> · <a href="voice-guide.html">Voice</a>.</p>
+</footer>
+</body>
+</html>

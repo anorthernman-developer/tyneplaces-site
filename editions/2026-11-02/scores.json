@@ -1,0 +1,212 @@
+{
+ "edition": "2026-11-02",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "metro-back-whitley-bay-tynemouth-north-shields-shut-until-thursday",
+   "score": 92,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.33,
+    "reliability": 7.13,
+    "confidence": 0.72,
+    "task": "task_C6gXoVf1OtHzLmmjerBqhnyDt3QfDueo"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "newcastle.gov.uk",
+     "newcastlejournal.com",
+     "nexus.org.uk",
+     "travelnortheast.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 6,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/metro-line-closure-to-be-extended-due-to-damaged-footbridge-in-north-shields/": "official",
+     "https://www.travelnortheast.uk/travel-updates": "organisation",
+     "https://whitleybaynews.co.uk/metro-tynemouth-wallsend-closed-bridge-repairs/": "secondary",
+     "https://www.chroniclelive.co.uk/news/north-east-news/further-metro-disruption-services-remain-34842306": "established",
+     "https://new.newcastle.gov.uk/news/2026/people-advised-plan-ahead-10-day-tyne-bridge-full-closure": "official",
+     "https://newcastlejournal.com/community/tyne-bridge-closed-until-2-november-for-protection-deck-with-overnight-closures-to-follow-in-november": "established"
+    },
+    "directness_points": 10.6,
+    "overall_points": 11.9
+   }
+  },
+  {
+   "slug": "cullercoats-metro-tree-felling-night-percy-avenue",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.66,
+    "reliability": 5.74,
+    "confidence": 0.74,
+    "task": "task_C6gXoVf1OtHzLmmjerBqhnyDt3QfDueo"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/cullercoats-metro-tree-works-anger-34841153": "established",
+     "https://www.northumberlandgazette.co.uk/news/people/cullercoats-residents-up-in-arms-over-early-hours-tree-works-by-nexus-9321072": "established"
+    },
+    "directness_points": 7.8,
+    "overall_points": 9.6
+   }
+  },
+  {
+   "slug": "beaumont-park-surgery-401000-newsteads-drive-no-opening-date",
+   "score": 61,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.93,
+    "reliability": 4.68,
+    "confidence": 0.41,
+    "task": "task_C6gXoVf1OtHzLmmjerBqhnyDt3QfDueo"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-council-earmarks-400000-34841248": "established"
+    },
+    "directness_points": 6.6,
+    "overall_points": 7.8
+   }
+  },
+  {
+   "slug": "john-cooper-clarke-playhouse-moved-to-10-november",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.25,
+    "reliability": 7.41,
+    "confidence": 0.76,
+    "task": "task_C6gXoVf1OtHzLmmjerBqhnyDt3QfDueo"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "playhousewhitleybay.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.playhousewhitleybay.co.uk/events/dr-john-cooper-clarke-have-it/": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/rescheduled-date-dr-john-copper-clarke-have-it/": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events": "organisation"
+    },
+    "directness_points": 13.8,
+    "overall_points": 12.3
+   }
+  },
+  {
+   "slug": "tynemouth-choral-society-harmonious-haydn-7-november",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.11,
+    "reliability": 6.32,
+    "confidence": 0.48,
+    "task": "task_C6gXoVf1OtHzLmmjerBqhnyDt3QfDueo"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "ticketsource.co.uk",
+     "wordpress.com"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://tynemouthchoralsociety.wordpress.com/": "organisation",
+     "https://www.ticketsource.co.uk/tynemouth-choral-society": "organisation"
+    },
+    "directness_points": 11.9,
+    "overall_points": 10.5
+   }
+  },
+  {
+   "slug": "bonfire-week-forecast-high-pressure-frost-fireworks",
+   "score": 91,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.7,
+    "reliability": 7.54,
+    "confidence": 0.68,
+    "task": "task_C6gXoVf1OtHzLmmjerBqhnyDt3QfDueo"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "twfire.gov.uk",
+     "tynemouthcricketclub.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official",
+     "https://www.twfire.gov.uk/news/event-calendar-of-fireworks-and-bonfire-nights-across-tyne-and-wear/": "official",
+     "https://www.tynemouthcricketclub.co.uk/news/tynemouth-fireworks-display-saturday-7th-november-2999036.html": "organisation"
+    },
+    "directness_points": 12.8,
+    "overall_points": 12.6
+   }
+  }
+ ]
+}

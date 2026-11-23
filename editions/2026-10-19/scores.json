@@ -1,0 +1,308 @@
+{
+ "edition": "2026-10-19",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "metro-yellow-line-closure-half-term",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 7.42,
+    "reliability": 7.38,
+    "confidence": 0.66,
+    "input_tokens": 1117,
+    "task": "task_hNrLUuIBgkrfIOfE93NUtJtEk5Qnxac3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "facebook.com",
+     "nexus.org.uk",
+     "travelnortheast.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 19,
+    "recency_points": 6,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/metros-yellow-line-to-undergo-major-renewal-work/": "official",
+     "https://travelnortheast.uk/news/metros-yellow-line-to-undergo-major-renewal-work": "organisation",
+     "https://www.facebook.com/mymetrotw/videos/metro-improvement-works-are-coming-to-the-yellow-linefrom-saturday-24-october-to/1432876615052819/": "social"
+    },
+    "directness_points": 12.4,
+    "overall_points": 12.3
+   }
+  },
+  {
+   "slug": "north-tyneside-cpo-derelict-sites",
+   "score": 69,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.47,
+    "reliability": 6.31,
+    "confidence": 0.66,
+    "input_tokens": 1077,
+    "task": "task_QRndWvhwYMzzFbdUAiQJw5i0HU5WZCFW"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "sparksunderland.com"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 7,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/derelict-sites-north-tyneside-purchase-34755095": "established",
+     "https://www.sparksunderland.com/2026/10/14/council-may-use-new-powers-to-take-over-eyesore-property/": "organisation"
+    },
+    "directness_points": 7.4,
+    "overall_points": 10.5
+   }
+  },
+  {
+   "slug": "stack-drops-empress-ballroom-whitley-bay",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.1,
+    "reliability": 7.26,
+    "confidence": 0.8,
+    "input_tokens": 1178,
+    "task": "task_ijnGLsYcBnYMKbkMyUbFLsKJu072KyOv"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 7,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.bbc.com/news/articles/c3n04j7j5rg1o": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/stack-whitley-bay-disappointment-councillors-34757542": "established",
+     "https://www.northumberlandgazette.co.uk/news/politics/councillors-express-disappointment-after-plans-for-whitley-bay-stack-dropped-9285618": "established"
+    },
+    "directness_points": 8.5,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "st-marys-island-causeway-lower",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.3,
+    "reliability": 6.67,
+    "confidence": 0.71,
+    "input_tokens": 1067,
+    "task": "task_bA8wja4sYig4UBWyCVcb0wywwDFBATkN"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/st-marys-island-causeway-lower-rebuild-call/": "secondary",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?keyVal=TL74K6BHI3Q00&activeTab=documents": "official"
+    },
+    "directness_points": 10.5,
+    "overall_points": 11.1
+   }
+  },
+  {
+   "slug": "plaza-bar-eatflix-palace-buildings-tynemouth",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.22,
+    "reliability": 6.37,
+    "confidence": 0.73,
+    "input_tokens": 879,
+    "task": "task_tSQcglWCgBqEVuGpYEMYjFjo44NzRm1M"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/big-plans-tynemouth-new-bar-34775464": "established"
+    },
+    "directness_points": 8.7,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "common-ground-indoor-market-north-shields",
+   "score": 60,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.07,
+    "reliability": 6.06,
+    "confidence": 0.58,
+    "input_tokens": 856,
+    "task": "task_EGYUutTsocaf2rZ4NYw1yeKuITlxFai4"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 7,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/former-wilko-store-north-shields-34749115": "established"
+    },
+    "directness_points": 6.8,
+    "overall_points": 10.1
+   }
+  },
+  {
+   "slug": "north-tyneside-schools-deficit",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 3.58,
+    "reliability": 6.22,
+    "confidence": 0.7,
+    "input_tokens": 852,
+    "task": "task_4KEvZU0cxlEz8yfboosFcI9XH3ElPscJ"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.bbc.com/news/articles/cm8xzgq20pxxo": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-school-education-council-34775173": "established"
+    },
+    "directness_points": 6.0,
+    "overall_points": 10.4
+   }
+  },
+  {
+   "slug": "chirton-dene-park-funding",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 3.95,
+    "reliability": 6.42,
+    "confidence": 0.69,
+    "input_tokens": 734,
+    "task": "task_1cqaiHfjXkXUzqre0AyLUb9IW7qt5lbB"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.com/news/articles/c6wyd7p3lxxwo": "established"
+    },
+    "directness_points": 6.6,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "half-term-week-whitley-bay-tynemouth-north-shields",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.98,
+    "reliability": 6.7,
+    "confidence": 0.61,
+    "task": "task_meRa7VIezOrH50IbuJsrB0QpZm5ADQ23"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "ilovenorthshields.com",
+     "playhousewhitleybay.co.uk",
+     "tynemouth.live",
+     "tynemouthpark.com",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.playhousewhitleybay.co.uk/events/event-timings": "organisation",
+     "https://tynemouth.live/events/halloween-maze-and-pumpkin-trail-2026-10-24": "secondary",
+     "https://www.tynemouthpark.com/product/halloween-maze-pumpkin-trail-2026/": "organisation",
+     "https://whitleybay.live/events/king-of-swing-spanish-city-oct": "secondary",
+     "https://whitleybay.live/events/spanish-city-1910-byob-night-2026-10": "secondary",
+     "https://ilovenorthshields.com/autumn-vintage-market-north-shields-october-2026/": "secondary"
+    },
+    "directness_points": 10.0,
+    "overall_points": 11.2
+   }
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+/* Hallmark · tokens · TynePlaces.com · theme: Tide Press (custom)
+ * vibe: "cool paper, condensed news, Tyne blue"
+ * paper: oklch(97% 0.008 245) · accent: oklch(45% 0.13 250)
+ * display: Barlow Condensed · body: Source Serif 4 · label: IBM Plex Sans
+ * axes: light / display-condensed / cool
+ * why accent: deep Tyne blue — place identity for the river/coast gazette;
+ * differs from prior Newsprint warm burgundy (hue 28) on accent-hue (cool vs warm).
+ * Hallmark · pre-emit critique: P5 H5 E4 S5 R5 V4
+ * Every page CSS references these by name. Never inline raw colour or font values. */
+
+@font-face {
+  font-family: "Source Serif 4 Fallback";
+  src: local("Georgia");
+  size-adjust: 105%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+:root {
+  /* Colour: cool paper, near-black ink, one Tyne-blue accent */
+  --color-paper:       oklch(97% 0.008 245);
+  --color-paper-2:     oklch(94% 0.010 245);
+  --color-paper-3:     oklch(90% 0.012 245);
+  --color-rule:        oklch(82% 0.010 245);
+  --color-rule-2:      oklch(38% 0.014 250);
+  --color-muted:       oklch(48% 0.016 250);
+  --color-neutral:     oklch(32% 0.014 250);
+  --color-ink-2:       oklch(24% 0.014 250);
+  --color-ink:         oklch(18% 0.012 250);
+  --color-accent:      oklch(45% 0.13 250);
+  --color-accent-ink:  oklch(97% 0.008 245);
+  --color-focus:       oklch(50% 0.18 250);
+
+  /* Type: condensed news display + readable serif body + label sans */
+  --font-display:  "Barlow Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-body:     "Source Serif 4", "Source Serif 4 Fallback", ui-serif, Georgia, serif;
+  --font-label:    "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier:  "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --display-weight: 700;
+  --body-weight: 400;
+  --strong-weight: 700;
+  --display-style: normal;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 1.0625rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.5rem;
+  --text-display-s: clamp(1.75rem, 2.5vw + 0.75rem, 2.5rem);
+  --text-display: clamp(2.25rem, 4vw + 0.75rem, 3.75rem);
+  --text-lead: clamp(2rem, 3.2vw + 0.85rem, 3.25rem);
+  --lh-tight: 1.05;
+  --lh-snug: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.62;
+  --tracking-display: -0.01em;
+  --tracking-tight: -0.005em;
+  --tracking-label: 0.08em;
+
+  /* Space: 4-pt scale */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4.5rem;
+  --space-3xl: 7rem;
+  --space-4xl: 11rem;
+
+  /* Layout — wider for newspaper packing */
+  --page-max: 72rem;
+  --measure: 62ch;
+  --page-gutter: clamp(var(--space-sm), 3.5vw, var(--space-xl));
+  --bento-gap: clamp(0.75rem, 1.5vw, 1.25rem);
+
+  /* Rules and shape: square, hairline, no shadow, no rounded card seas */
+  --rule-hair: 1px;
+  --rule-fine: 2px;
+  --rule-focus: 2px;
+  --radius-card: 0;
+  --radius-pill: 0;
+  --radius-input: 0;
+  --shadow-card: none;
+
+  /* Motion: motion-cut newspaper */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --z-base: 1;
+  --z-sticky-nav: 300;
+}

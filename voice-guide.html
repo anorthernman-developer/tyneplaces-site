@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TynePlaces — voice guide</title>
+<meta name="description" content="How TynePlaces writes: British English, specific, sourced, no hype.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="newspaper.css">
+<style>
+/* Hallmark · macrostructure: Long Document · tone: editorial (coastal gazette, plain-spoken) · anchor hue: 28 burgundy on 50 salmon */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 */
+/* Hallmark · genre: editorial · theme: Newsprint · enrichment: none (typography only) · nav: N6 · footer: Ft4
+ * inferred: audience = Craig Stanley, then households weighing a move north of the Tyne · use = read the system and the taxonomy · tone = editorial gazette
+ * outlier (IBM Plex Mono) slots: masthead dateline + footer colophon only
+ * contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · icons: pass (30) · mobile: pass (34, 49, 50–57)
+ */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { background: var(--color-paper); color: var(--color-ink); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-inline: max(var(--page-gutter), env(safe-area-inset-left)) max(var(--page-gutter), env(safe-area-inset-right));
+  font-family: var(--font-body);
+  font-weight: var(--body-weight);
+  font-size: var(--text-base);
+  line-height: var(--lh-relaxed);
+  font-variant-numeric: oldstyle-nums;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-style: var(--display-style);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+  min-width: 0;
+  text-wrap: balance;
+  margin: 0;
+}
+h1 em, h2 em, h3 em { font-style: normal; }
+p, ul, ol, dl, table, blockquote, figure { margin: 0; }
+p + p { margin-block-start: var(--space-sm); }
+strong { font-weight: var(--strong-weight); }
+em { font-style: italic; }   /* body-copy emphasis only */
+
+/* Links: typographic, accent text, instant state change (motion-cut) */
+a { color: var(--color-accent); text-decoration-line: underline; text-decoration-thickness: var(--rule-hair); text-underline-offset: var(--space-3xs); }
+a:hover { color: var(--color-ink); text-decoration-thickness: var(--rule-fine); }
+a:focus-visible { outline: var(--rule-focus) solid var(--color-focus); outline-offset: var(--rule-fine); text-decoration: none; }
+a:active { color: var(--color-ink-2); }
+a[aria-disabled="true"] { color: var(--color-muted); opacity: 0.55; cursor: not-allowed; text-decoration: none; pointer-events: none; }
+a[aria-current="page"] { color: var(--color-ink); text-decoration-thickness: var(--rule-fine); }
+.cta { white-space: nowrap; }
+
+/* N6 · Newspaper masthead */
+.nav-mast { display: grid; gap: var(--space-2xs); max-width: var(--page-max); margin-inline: auto; padding-block: var(--space-md) 0; text-align: center; }
+.mast-line { font-family: var(--font-outlier); font-size: var(--text-sm); letter-spacing: var(--tracking-label); line-height: var(--lh-snug); color: var(--color-muted); }
+.mast-name { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-display-s); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; justify-self: center; }
+.mast-name:hover { color: var(--color-ink); }
+.mast-nav ul { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-2xs) var(--space-md); list-style: none; padding: 0; margin: var(--space-2xs) 0 0; }
+.mast-nav a { white-space: nowrap; line-height: 1; font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); font-size: var(--text-md); }
+.mast-rule { border: 0; border-block: var(--rule-hair) solid var(--color-rule-2); block-size: var(--space-3xs); margin: var(--space-sm) 0 0; }
+
+/* 02 · Long Document */
+.doc { max-width: var(--measure); margin-inline: auto; padding-block: var(--space-xl) var(--space-3xl); }
+.opening { padding-block: var(--space-md) var(--space-xl); }
+.opening h1 { font-size: var(--text-display); line-height: var(--lh-tight); }
+.lede { margin-block-start: var(--space-md); font-size: var(--text-md); line-height: var(--lh-normal); color: var(--color-ink-2); }
+.part { margin-block-start: var(--space-2xl); }
+.part h2 { font-size: var(--text-display-s); line-height: var(--lh-tight); margin-block-end: var(--space-md); }
+.part h3 { font-size: var(--text-md); line-height: var(--lh-snug); margin-block: var(--space-lg) var(--space-2xs); }
+.part > p, .part > ul, .part > ol, .part > dl, .part > table, .part > .note { margin-block-start: var(--space-sm); }
+.part ul, .part ol { padding-inline-start: var(--space-md); }
+.part li + li { margin-block-start: var(--space-2xs); }
+.small-caps { font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); }
+.muted { color: var(--color-muted); }
+.orn { text-align: center; margin-block: var(--space-2xl) 0; color: var(--color-rule-2); font-family: var(--font-display); font-size: var(--text-md); line-height: 1; }
+.note { border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block-start: var(--space-xs); color: var(--color-neutral); }
+
+/* Deadline stamp: the one accent fill, small */
+.stamp { display: inline-block; background: var(--color-accent); color: var(--color-accent-ink); padding: 0 var(--space-2xs); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); white-space: nowrap; }
+
+/* Definition lists: facets, levels, sources (mobile-first single column) */
+.facets { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs) var(--space-md); border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block-start: var(--space-xs); }
+.facets dt { font-weight: var(--strong-weight); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); color: var(--color-ink); margin-block-start: var(--space-2xs); }
+.facets dd { margin: 0; min-width: 0; }
+.place { margin-block-start: var(--space-xl); }
+.place h3 { margin-block-start: 0; }
+.place .stretch-of { color: var(--color-muted); margin-block-end: var(--space-xs); }
+
+/* Tables (revenue arithmetic): cards on mobile, table from 40rem */
+.sum { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums lining-nums; }
+.sum caption { text-align: start; color: var(--color-neutral); padding-block-end: var(--space-xs); }
+.sum thead { display: none; }
+.sum tr { display: block; border-block-start: var(--rule-hair) solid var(--color-rule-2); padding-block: var(--space-xs); }
+.sum td, .sum th[scope="row"] { display: block; text-align: start; font-weight: var(--body-weight); padding: 0; }
+.sum th[scope="row"] { font-weight: var(--strong-weight); }
+.sum td::before { content: attr(data-label) " · "; color: var(--color-muted); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); }
+.sum tfoot tr { border-block-start: var(--rule-fine) solid var(--color-ink); }
+.sum td:empty { display: none; }
+
+/* Swatches */
+.swatches { list-style: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+.swatches li { display: grid; grid-template-columns: var(--space-2xl) minmax(0, 1fr); gap: var(--space-sm); align-items: center; margin: 0; }
+.swatches .chip { block-size: var(--space-xl); border: var(--rule-hair) solid var(--color-rule-2); }
+.swatches code { font-family: var(--font-body); font-variant-numeric: tabular-nums lining-nums; color: var(--color-neutral); }
+.sw-paper { background: var(--color-paper); } .sw-paper-2 { background: var(--color-paper-2); } .sw-paper-3 { background: var(--color-paper-3); }
+.sw-rule { background: var(--color-rule); } .sw-rule-2 { background: var(--color-rule-2); } .sw-muted { background: var(--color-muted); }
+.sw-neutral { background: var(--color-neutral); } .sw-ink-2 { background: var(--color-ink-2); } .sw-ink { background: var(--color-ink); }
+.sw-accent { background: var(--color-accent); } .sw-accent-ink { background: var(--color-accent-ink); } .sw-focus { background: var(--color-focus); }
+
+/* Type specimens */
+.spec-display { font-family: var(--font-display); font-weight: var(--display-weight); font-style: var(--display-style); font-size: var(--text-display-s); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); overflow-wrap: anywhere; }
+.spec-body { font-size: var(--text-md); line-height: var(--lh-normal); }
+
+/* Example blocks (voice guide) */
+.example { border-inline-start: 0; border-block: var(--rule-hair) solid var(--color-rule-2); padding-block: var(--space-xs); margin-block-start: var(--space-sm); }
+.example.bad { color: var(--color-neutral); }
+.prompt-block { white-space: pre-wrap; font-family: var(--font-body); background: var(--color-paper-2); color: var(--color-ink); padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule-2); overflow-wrap: anywhere; }
+
+/* Ft4 · Dense typographic colophon */
+.foot-dense { max-width: var(--page-max); margin-inline: auto; padding-block: var(--space-lg) var(--space-xl); border-block-start: var(--rule-hair) solid var(--color-rule-2); font-family: var(--font-outlier); font-size: var(--text-sm); line-height: var(--lh-normal); color: var(--color-neutral); }
+.foot-dense a { white-space: nowrap; color: var(--color-accent); }
+.foot-dense a:hover { color: var(--color-ink); }
+
+@media (min-width: 40rem) {
+  .facets { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); }
+  .facets dt { margin-block-start: 0; }
+  .sum thead { display: table-header-group; }
+  .sum tr { display: table-row; border: 0; padding: 0; }
+  .sum th, .sum td { display: table-cell; padding: var(--space-2xs) var(--space-xs) var(--space-2xs) 0; border-block-start: var(--rule-hair) solid var(--color-rule-2); vertical-align: top; text-align: start; }
+  .sum thead th { font-weight: var(--strong-weight); font-variant-caps: all-small-caps; letter-spacing: var(--tracking-label); color: var(--color-ink); }
+  .sum td.num, .sum th.num { text-align: end; }
+  .sum td::before { content: none; }
+  .sum td:empty { display: table-cell; }
+  .sum tfoot th, .sum tfoot td { border-block-start: var(--rule-fine) solid var(--color-ink); font-weight: var(--strong-weight); }
+  .swatches { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none; transition: none; scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+<header class="nav-mast">
+  <p class="mast-line">Vol. 1 · Brand book · Sunday 4 October 2026 · North of the Tyne</p>
+  <a class="mast-name" href="index.html">TynePlaces</a>
+  <nav class="mast-nav" aria-label="Primary">
+    <ul><li><a href="index.html">Today</a></li><li><a href="next-7-days.html">Next 7 days</a></li><li><a href="index.html#places">Places</a></li><li><a href="brand.html">Brand</a></li></ul>
+  </nav>
+  <hr class="mast-rule" aria-hidden="true">
+</header>
+<main class="doc">
+<article>
+<section class="opening" aria-labelledby="t">
+  <h1 id="t">Say the street name.</h1>
+  <p class="lede">Write like a careful local reporter who lives here. Be specific and dated, give a source, and do not hype.</p>
+  <p>This guide is for anyone writing for TynePlaces: the site, the newsletter, the social channels and the assistant. The machine-readable version is <a href="voice-guide.json">voice-guide.json</a>.</p>
+</section>
+<section class="part" aria-labelledby="r-h">
+  <h2 id="r-h">The rules</h2>
+  <ol><li>British English: colour, neighbour, centre, metres, organise. Write “the Metro”, “the Fish Quay”, “North Tyneside Council”.</li><li>Name the street, the quay or the station. “Near the Fish Quay” beats “a vibrant waterfront area”.</li><li>Date every fact that can change: “Price Paid, checked 4 October 2026”, not “recently”.</li><li>Every number needs a source and a date, or it does not go in.</li><li>Say what we don’t know. “We haven’t walked this street yet” is a sentence we are allowed to publish.</li><li>No hype. Leave out superlatives and estate-agent adjectives.</li><li>People are not a selling point. Never describe an area by who lives there, and never call an area “rough” or “up-and-coming”.</li><li>Family details stay private. The family behind the site is the reason for it, never the content: no names, ages, schools or addresses in public copy.</li></ol>
+  <p>Words we do not use: “vibrant”, “bustling”, “hidden gem”, “nestled”, “boasts”, “stunning”, “sought-after”, “up-and-coming”, “must-visit”, “charming”, “quaint”, “unleash”, “seamless”, “elevate”.</p>
+</section>
+<section class="part" aria-labelledby="s-h">
+  <h2 id="s-h">House style</h2>
+  <dl class="facets"><dt>Dates</dt><dd>Sunday 4 October 2026 (day, date, month, year; no ordinals)</dd><dt>Times</dt><dd>7.40am, 6pm</dd><dt>Money</dt><dd>£2,500; £25 a year; never “k” for thousands</dd><dt>Numbers</dt><dd>one to nine in words, 10 and above in figures; ages of 10 and above</dd><dt>Quotes</dt><dd>curly quotes, en dash for ranges (2024–2026), em dash for interruption</dd></dl>
+</section>
+<p class="orn" aria-hidden="true">⁂</p>
+<section class="part" aria-labelledby="p-h">
+  <h2 id="p-h">How to write a place page</h2>
+  <p>Every place page follows the same order, so a reader comparing North Shields with Tynemouth finds the same thing in the same place on both.</p>
+  <ol><li><strong>Title.</strong> The place name only: “North Shields”.</li><li><strong>Opening line.</strong> A dated observation from standing there, in the pattern “[day, date], [time or tide]: [what we saw]”. It must be true and something we saw ourselves; never write one from a desk.</li><li><strong>The river here.</strong> Which stretch the place faces, and how that stretch shaped the streets.</li><li><strong>Streets and quays.</strong> The streets a household would actually choose between, each linked to its own page.</li><li><strong>Live · Work · Eat · Move · Risk.</strong> One short section for each use, each ending with its source and the date we checked it.</li><li><strong>What we don’t know yet.</strong> A list of open questions. This section is required.</li><li><strong>Sources.</strong> Each public dataset named, with the date it was retrieved.</li></ol>
+</section>
+<section class="part" aria-labelledby="sp-h">
+  <h2 id="sp-h">How to write a social post</h2>
+  <ul><li>One place, one fact, one source.</li><li>Use a photograph we took, credited, and say when it was taken.</li><li>No emoji as decoration. Use one hashtag at most, and only a place name (#NorthShields).</li><li>On X or Threads, stay under 280 characters. On Instagram, write a caption of 125 words or fewer.</li><li>Never put a price on a post unless it is a Price Paid record with its date, and never a listing price.</li><li>Sponsored posts carry the word “Sponsor” in the first line.</li></ul>
+  <h3>Write this</h3>
+  <p class="example">Wallsend is named for the end of the wall. Segedunum, the fort at the eastern end of Hadrian’s Wall, is near Wallsend Metro station. Next: the streets around it, from the Price Paid records. Source: [our visit, day and date].</p>
+  <h3>Not this</h3>
+  <p class="example bad">✨ Discover the hidden gem of Wallsend — a vibrant, up-and-coming area boasting stunning history! 🚀 #property #investment #Newcastle</p>
+  <p>Every adjective is banned, the emoji are decoration, it gives no source, uses three hashtags and files the post under Newcastle instead of the north bank.</p>
+</section>
+</article>
+</main>
+<footer class="foot-dense">
+  <p>TynePlaces.com brand book, volume 1, set in Playfair Display, Crimson Pro and IBM Plex Mono from Google Fonts. The public data named here belongs to its publishers: HM Land Registry, North Tyneside Council, the Environment Agency (through GOV.UK), Ofsted, the Office for National Statistics and Nexus. Nothing in this book is a forecast or a result. System files: <a href="tokens.css">tokens.css</a> · <a href="tokens.json">tokens.json</a> · <a href="design.md">design.md</a> · <a href="brand-guide.json">brand-guide.json</a> · <a href="voice-guide.json">voice-guide.json</a>.</p>
+</footer>
+</body>
+</html>

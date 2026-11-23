@@ -1,0 +1,333 @@
+{
+ "edition": "2026-10-22",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "cpo-seaton-court-nile-street-cabinet-agrees",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.21,
+    "reliability": 7.86,
+    "confidence": 0.76,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-council-launches-last-34797559": "established",
+     "https://democracy.northtyneside.gov.uk/documents/s38736/03%20-%20CABINET%20REPORT%20Proposed%20use%20of%20Statutory%20Compulsory%20Purchase%20Powers%20to%20Acquire%20Problematic%20Site.pdf": "official",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?CId=174&MID=1891": "official"
+    },
+    "directness_points": 12.0,
+    "overall_points": 13.1
+   }
+  },
+  {
+   "slug": "north-tyneside-budget-pressure-11-6m",
+   "score": 79,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.5,
+    "reliability": 7.79,
+    "confidence": 0.82,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/documents/s38730/02%20-%202026-27%20Performance%20and%20Financial%20Management%20Forecast%20Report%20to%2030%20Sept%202026%201.pdf": "official",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?CId=174&MID=1891": "official"
+    },
+    "directness_points": 14.2,
+    "overall_points": 13.0
+   }
+  },
+  {
+   "slug": "all-46-new-metro-trains-handed-over",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.41,
+    "reliability": 7.07,
+    "confidence": 0.35,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "aol.com",
+     "nexus.org.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/all-46-new-metro-trains-now-officially-handed-over-for-service/": "official",
+     "https://www.aol.com/articles/final-testing-complete-metro-fleet-192537000.html": "secondary"
+    },
+    "directness_points": 9.0,
+    "overall_points": 11.8
+   }
+  },
+  {
+   "slug": "sam-fender-2027-stadium-tour-presale",
+   "score": 72,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.32,
+    "reliability": 6.95,
+    "confidence": 0.72,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "pollstar.com"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/music-nightlife-news/sam-fender-play-two-nights-34794631": "established",
+     "https://news.pollstar.com/2026/10/21/sam-fender-announces-the-proper-massive-stadium-tour-2027/": "established"
+    },
+    "directness_points": 7.2,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "north-tyneside-fireworks-links-tynemouth-cricket-club",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.76,
+    "reliability": 7.06,
+    "confidence": 0.59,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northshields.live",
+     "northtyneside.gov.uk",
+     "visitnorthtyneside.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 7,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.visitnorthtyneside.com/events/event/north-tyneside-fireworks-display/": "organisation",
+     "https://www.northtyneside.gov.uk/statutory-notices/tynemouth-firework-display-0": "official",
+     "https://www.visitnorthtyneside.com/events/event/tynemouth-cricket-club-fireworks/": "organisation",
+     "https://northshields.live/events/tynemouth-cc-fireworks-display-2026": "secondary"
+    },
+    "directness_points": 11.3,
+    "overall_points": 11.8
+   }
+  },
+  {
+   "slug": "matty-cragg-100km-bamburgh-tynemouth-priory",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.09,
+    "reliability": 6.5,
+    "confidence": 0.42,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "dkms.org.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/i-greatest-gift-ill-ever-34792159": "established",
+     "https://www.dkms.org.uk/mattydonate": "organisation"
+    },
+    "directness_points": 8.5,
+    "overall_points": 10.8
+   }
+  },
+  {
+   "slug": "bay-view-house-care-home-first-year",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.53,
+    "reliability": 5.6,
+    "confidence": 0.67,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/community/care-home-celebrates-first-year-in-landmark-whitley-bay-building-9301829": "established"
+    },
+    "directness_points": 7.6,
+    "overall_points": 9.3
+   }
+  },
+  {
+   "slug": "ayres-vets-whitley-bay-refurbishment",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.67,
+    "reliability": 5.35,
+    "confidence": 0.61,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/business/a-ps100k-new-look-for-veterinary-practice-in-whitley-bay-9302444": "established"
+    },
+    "directness_points": 6.1,
+    "overall_points": 8.9
+   }
+  },
+  {
+   "slug": "geology-at-cullercoats-field-day",
+   "score": 70,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.27,
+    "reliability": 5.39,
+    "confidence": 0.33,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "eventbrite.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.eventbrite.co.uk/e/geology-at-cullercoats-tickets-2003276788802": "organisation"
+    },
+    "directness_points": 12.1,
+    "overall_points": 9.0
+   }
+  },
+  {
+   "slug": "action-for-children-exploitation-service-north-tyneside",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.72,
+    "reliability": 7.3,
+    "confidence": 0.45,
+    "task": "task_lvdkFGPoWhWy25txtFxkUJ9z3pkXB0Uy"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "actionforchildren.org.uk",
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.actionforchildren.org.uk/media-centre/action-for-children-launches-new-criminal-exploitation-services-across-leeds-north-tyneside-gateshead-and-london/": "organisation",
+     "https://www.chroniclelive.co.uk/news/north-east-news/action-children-expanding-support-children-34788233": "established"
+    },
+    "directness_points": 11.2,
+    "overall_points": 12.2
+   }
+  }
+ ]
+}

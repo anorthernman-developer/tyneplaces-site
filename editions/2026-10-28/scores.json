@@ -1,0 +1,327 @@
+{
+ "edition": "2026-10-28",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "coastal-flood-warning-cullercoats-tynemouth-whitley-bay-lifted",
+   "score": 95,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.14,
+    "reliability": 7.8,
+    "confidence": 0.76,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "metoffice.gov.uk",
+     "riverlevels.uk",
+     "service.gov.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://check-for-flooding.service.gov.uk/target-area/121FWC540": "official",
+     "https://riverlevels.uk/flood-warning-north-sea-at-whitley-bay-cullercoats-and-tynemouth/192538": "secondary",
+     "https://riverlevels.uk/flood-warning-tyne-and-wear-coast/192500": "secondary",
+     "https://www.chroniclelive.co.uk/news/north-east-news/flood-warning-issued-whitley-bay-34826692": "established",
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings/gcybzn3us": "official"
+    },
+    "directness_points": 11.9,
+    "overall_points": 13.0
+   }
+  },
+  {
+   "slug": "six-barrels-taproom-north-shields-fish-quay",
+   "score": 71,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.22,
+    "reliability": 6.38,
+    "confidence": 0.72,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "newcastletimes.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/new-tap-room-launches-north-34823678": "established",
+     "https://newcastletimes.co.uk/local/independent-beer-distributor-6-barrels-opens-taproom-in-north-shields-2026/": "secondary"
+    },
+    "directness_points": 7.0,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "loading-bay-fish-quay-launch-weekend",
+   "score": 47,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.81,
+    "reliability": 4.17,
+    "confidence": 0.48,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "social",
+    "type_label": "social media only",
+    "type_points": 6,
+    "publishers": [
+     "facebook.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.facebook.com/saltmarketsocial/posts/the-loading-bay-official-launch-weekendfriday-30th-october-sunday-1st-novemberth/1577944871031055/": "social"
+    },
+    "directness_points": 13.0,
+    "overall_points": 7.0
+   }
+  },
+  {
+   "slug": "metro-pop-card-google-pay-top-up-glitch",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.85,
+    "reliability": 6.79,
+    "confidence": 0.76,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "nexus.org.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/c35ynqrn0lwxo": "established",
+     "https://nexus.org.uk/news-media-hub/news/metros-yellow-line-to-undergo-major-renewal-work/": "official",
+     "https://whitleybaynews.co.uk/whitley-bay-metro-closure-24-october-1-november/": "secondary"
+    },
+    "directness_points": 9.7,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "havana-nightclub-south-parade-strip-out",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.31,
+    "reliability": 4.69,
+    "confidence": 0.34,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "facebook.com",
+     "northtyneside.gov.uk",
+     "x.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://x.com/TyneSnapper/status/2115127707218415991": "social",
+     "https://www.facebook.com/groups/1303896491270708/posts/1653541092972911/": "social",
+     "https://www.northtyneside.gov.uk/residents/planning/search-and-comment-planning-applications": "official"
+    },
+    "directness_points": 10.5,
+    "overall_points": 7.8
+   }
+  },
+  {
+   "slug": "womens-intensive-supervision-court-north-tyneside-magistrates",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.21,
+    "reliability": 7.1,
+    "confidence": 0.74,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumbria-pcc.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://northumbria-pcc.gov.uk/new-courts-in-northumbria-to-help-women-break-the-cycle-of-reoffending/": "official",
+     "https://whitleybaynews.co.uk/northumbria-womens-intensive-supervision-courts/": "secondary",
+     "https://www.chroniclelive.co.uk/news/north-east-news/new-womens-courts-low-level-34821441": "established"
+    },
+    "directness_points": 10.3,
+    "overall_points": 11.8
+   }
+  },
+  {
+   "slug": "halloween-weekend-phantom-flyer-and-coast-events",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.44,
+    "reliability": 6.69,
+    "confidence": 0.53,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northshields.live",
+     "scarewashuk.com",
+     "ticketsource.com",
+     "tynemouth.live",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 6,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://tynemouth.live/events/the-phantom-flyer-ghost-train-rides-and-entertai-2026-10-31": "secondary",
+     "https://www.ticketsource.com/north-east-museums/the-phantom-flyer-ghost-train-rides-and-entertainment-with-free-museum-entrance/e-xmebae": "organisation",
+     "https://tynemouth.live/events/tynemouth-station-market-oct-31": "secondary",
+     "https://www.scarewashuk.com/": "organisation",
+     "https://whitleybay.live/events/whitley-bay-ice-rink-polar-halloween-party-2026": "secondary",
+     "https://whitleybay.live/events/adult-spooky-skatecation-whitley-bay-2026": "secondary",
+     "https://northshields.live/events/exchange-1856-halloween-party-2026": "secondary",
+     "https://www.chroniclelive.co.uk/whats-on/family-kids-news/massive-kids-halloween-event-north-34824129": "established"
+    },
+    "directness_points": 10.7,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "bonfire-week-fireworks-displays-coast-2026",
+   "score": 94,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.96,
+    "reliability": 7.31,
+    "confidence": 0.55,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "twfire.gov.uk",
+     "tynemouth.live",
+     "tynemouthcricketclub.co.uk",
+     "visitnorthtyneside.com"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.twfire.gov.uk/news/event-calendar-of-fireworks-and-bonfire-nights-across-tyne-and-wear/": "official",
+     "http://www.visitnorthtyneside.com/events/event/north-tyneside-fireworks-display/": "organisation",
+     "https://tynemouth.live/events/tynemouth-cc-fireworks-display-2026": "secondary",
+     "https://www.tynemouthcricketclub.co.uk/news/tynemouth-fireworks-display-saturday-7th-november-2999036.html": "organisation"
+    },
+    "directness_points": 11.6,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "planning-145-grey-street-north-shields-shop-to-flat",
+   "score": 73,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.78,
+    "reliability": 5.32,
+    "confidence": 0,
+    "task": "task_hYRaNhelFRK1yugCNi9rrTQ9QkOe63ui"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "towncrierapp.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://share.towncrierapp.uk/a/north-tyneside/NorthTyneside/26/01485/FUL": "social",
+     "https://towncrierapp.uk/planning/north-tyneside/whitley-bay": "social",
+     "https://www.northtyneside.gov.uk/residents/planning/search-and-comment-planning-applications": "official"
+    },
+    "directness_points": 8.0,
+    "overall_points": 8.9
+   }
+  }
+ ]
+}

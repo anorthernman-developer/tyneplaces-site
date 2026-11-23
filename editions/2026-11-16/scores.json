@@ -1,0 +1,310 @@
+{
+ "edition": "2026-11-16",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-22-arrests-aged-12-to-66-residents-say-it-has-got-to-stop-council-sub-committee-tuesday",
+   "score": 70,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.13,
+    "reliability": 6.35,
+    "confidence": 0.74,
+    "input_tokens": 1210,
+    "task": "task_6nC6wG1ztp2m1HYKRFAWzpC8VKWQzZzu"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/its-stop-meadow-well-residents-34900735": "established",
+     "https://www.bbc.com/news/articles/cq5y133rn9p4o": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-council-34892629": "established"
+    },
+    "directness_points": 6.9,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "north-tyneside-brown-bin-garden-waste-charge-rises-to-42-for-2027-call-in-deadline-20-november",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.89,
+    "reliability": 7.29,
+    "confidence": 0.72,
+    "task": "task_m5rzqwsLnFMCS1Z6qbLzqYYT0AGOX3yL"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/north-tyneside-garden-waste-charge-42-2027/": "secondary",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?ID=636": "official",
+     "https://democracy.northtyneside.gov.uk/documents/s39351/Delegated%20Approval%20report-%20Garden%20Waste%20Terms%20and%20Conditions%20Oct%202026.pdf": "official"
+    },
+    "directness_points": 11.5,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "tynemouth-huntingdon-place-junction-safety-scheme-dropped-councillor-says-children-let-down",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.88,
+    "reliability": 6.4,
+    "confidence": 0.69,
+    "input_tokens": 1008,
+    "task": "task_x8XCK8ezjP5RcM4fzyfHcvUK4fh0LdNP"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/children-tynemouth-let-down-dropped-34910200": "established"
+    },
+    "directness_points": 8.1,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "cullercoats-watch-house-charity-wins-kings-award-for-voluntary-service-reopening-2027",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.41,
+    "reliability": 6.35,
+    "confidence": 0.69,
+    "input_tokens": 910,
+    "task": "task_8z96u084UuSF2tA8rCd0wpGDKSIRsRHw"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/charity-breathing-new-life-cullercoats-34896742": "established"
+    },
+    "directness_points": 7.3,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "magnesia-bank-north-shields-reopens-as-live-music-pub-after-overhaul-camden-street",
+   "score": 61,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.52,
+    "reliability": 6.4,
+    "confidence": 0.61,
+    "input_tokens": 985,
+    "task": "task_WcPSDLX9dRVw2ljXfh864tMaysvSJLPL"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/music-nightlife-news/return-beloved-north-shields-music-34903958": "established"
+    },
+    "directness_points": 7.5,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "whitley-bay-south-beach-ramp-residents-fear-months-of-closure-council-awaits-temporary-measures",
+   "score": 68,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.35,
+    "reliability": 6.89,
+    "confidence": 0.76,
+    "input_tokens": 1067,
+    "task": "task_HC01navF4wRLp4ywZzWCqPs5OxzgOwPG"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/ckpqrjq88llro": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-promenade-collpase-council-34904393": "established"
+    },
+    "directness_points": 7.2,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "north-shields-woman-spared-jail-for-supplying-amphetamine-162000-unexplained-bank-transactions",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.23,
+    "reliability": 6.26,
+    "confidence": 0.74,
+    "input_tokens": 1033,
+    "task": "task_DzwnTzsfTO4Won2mI1MVuERKKV5HSVG9"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/damning-messages-exposed-drug-dealer-34903959": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-drug-dealer-162000-34913114": "established"
+    },
+    "directness_points": 7.1,
+    "overall_points": 10.4
+   }
+  },
+  {
+   "slug": "weekend-sport-north-shields-4-0-marske-move-fourth-warriors-teddy-toss-sunday-22-november",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 7.51,
+    "reliability": 6.38,
+    "confidence": 0.68,
+    "input_tokens": 1085,
+    "task": "task_QaEgUv9Y1dOAn51gaoe6FwGDdUjVxw1j"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "northshieldsfc.co.uk",
+     "whitleybayfc.com",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://northshieldsfc.co.uk/shields-put-four-past-marske-united/": "organisation",
+     "https://whitleybayfc.com/": "organisation",
+     "https://www.whitleywarriors.net/fanzone/teddytoss": "organisation"
+    },
+    "directness_points": 12.5,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "week-ahead-spanish-city-christmas-market-20-22-november-my-cousin-rachel-tynemouth-heavy-rain-tuesday",
+   "score": 91,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.08,
+    "reliability": 6.35,
+    "confidence": 0.6,
+    "input_tokens": 1395,
+    "task": "task_i8cCVSyaWJOfBdJf9mmgz0rwgwvKrQql"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northshields.live",
+     "northtyneside.gov.uk",
+     "playhousewhitleybay.co.uk",
+     "spanishcity.co.uk",
+     "whitleybay.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 7,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/forecast/gcybzn3us": "official",
+     "https://northshields.live/events/my-cousin-rachel-tynemouth-priory-theatre-2026-11-16": "secondary",
+     "https://whitleybaynews.co.uk/christmas-in-whitley-bay/": "secondary",
+     "https://spanishcity.co.uk/christmas-fair/": "organisation",
+     "https://whitleybay.live/events?date=next-7-days": "secondary",
+     "https://www.playhousewhitleybay.co.uk/events/all": "organisation",
+     "https://www.northtyneside.gov.uk/news/2026/enterprise-week-returns-north-tyneside": "official"
+    },
+    "directness_points": 10.1,
+    "overall_points": 10.6
+   }
+  }
+ ]
+}

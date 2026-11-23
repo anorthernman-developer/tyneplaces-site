@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How we score source reliability — TynePlaces</title>
+<meta name="description" content="The TynePlaces 0 to 100 source reliability rubric, its bands, and how the JEV model is used.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../newspaper.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "How we score source reliability",
+  "description": "The TynePlaces 0 to 100 source reliability rubric, its bands, and how the JEV model is used.",
+  "url": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+  "inLanguage": "en-GB",
+  "dateModified": "2026-11-23",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "TynePlaces",
+    "url": "https://anorthernman-developer.github.io/tyneplaces-site/"
+  }
+}
+</script>
+</head>
+<body>
+<header class="nav-mast">
+  <p class="mast-line">About TynePlaces · Out Wednesday and Saturday mornings · North of the Tyne</p>
+  <a class="mast-name" href="../index.html">TynePlaces</a>
+  <nav class="mast-nav" aria-label="Primary">
+    <ul><li><a href="../index.html">Latest</a></li><li><a href="../next-7-days.html">Next 7 days</a></li><li><a href="../fanzine/">Fanzine</a></li><li><a href="../archive.html">Archive</a></li><li><a href="./">About</a></li></ul>
+  </nav>
+  <hr class="mast-rule" aria-hidden="true">
+</header>
+<main class="doc about-doc">
+<p class="crumb"><a href="index.html">About</a> · <a href="approach.html">Approach</a> · <a href="cadence.html">Cadence</a> · <a href="sources.html">Sources</a> · <a href="pipeline.html">Pipeline</a> · <strong>Scoring</strong> · <a href="fanzine.html">Fanzine</a> · <a href="ideas.html">Ideas</a> · <a href="editions.html">Edition log</a></p>
+<h1>How we score source reliability</h1>
+
+<p class="standfirst">Every story gets a score out of 100 for how well its sources hold it up. It measures the sourcing, not how important or how welcome the news is.</p>
+<h2>The rubric</h2>
+<table><thead><tr><th>Part</th><th>Points</th><th>How it is worked out</th></tr></thead><tbody>
+<tr><td>Source type</td><td>35</td><td>The strongest source cited: official or primary record (council, police, courts, Parliament, Met Office, Nexus, public notices) 35 · an organisation speaking for itself (club, venue, charity, business) 28 · established news outlet 26 · secondary or listing site (aggregators, hyperlocal round-up sites, event listings) 15 · social media only 6.</td></tr>
+<tr><td>Corroboration</td><td>20</td><td>Independent publishers, not counting social media: 1 = 6 · 2 = 12 · 3 = 16 · 4 or more = 20. Two pages from the same publisher (say bbc.co.uk and bbc.com) count once.</td></tr>
+<tr><td>Recency</td><td>15</td><td>Days from the source date to the edition: 0 to 2 = 15 · 3 to 7 = 11 · 8 to 30 = 6 · older = 3. History and place features score lower here by design.</td></tr>
+<tr><td>Directness (JEV)</td><td>15</td><td>The JEV model reads the story and its source list and places it on a ten-step scale from "claims unsupported or rumour" to "every claim directly from primary documents or on-record statements".</td></tr>
+<tr><td>Overall reliability (JEV)</td><td>15</td><td>A second JEV judgement, on a ten-step scale from "very poor" to "exemplary", of the sourcing as a whole.</td></tr>
+</tbody></table>
+<h2>Bands</h2>
+<ul>
+<li><strong>A · Strong (80 to 100):</strong> primary records, several independent publishers, fresh.</li>
+<li><strong>B · Good (65 to 79):</strong> solid, but leaning on one outlet or an organisation's own word.</li>
+<li><strong>C · Fair (50 to 64):</strong> thin or older sourcing; read the sources.</li>
+<li><strong>D · Thin (under 50):</strong> rests on social media or a single secondary source; treat with care.</li>
+</ul>
+<h2>What JEV is</h2>
+<p>We were asked to score stories "using Jev". JEV 1.14 is a decision model available through BeatAPI (catalogue reference <code>model:jev-1.14</code>). It does not write text: you give it a state (here, the story and its sources) and typed questions, and it returns calibrated answers with probabilities. We ask it two "score" questions, directness and overall reliability, each on a ten-label scale, and convert its continuous answer (0 to 9) into points out of 15. The other 70 points come from fixed rules, so the score is explainable and repeatable, and JEV adds a judgement the rules cannot make: whether the copy actually says what the sources say.</p>
+<p>If JEV cannot be reached after three tries, both JEV parts get half marks (7.5 each) and the story's data says so (<code>"jev": null</code>). The full breakdown for every story is in <code>editions/DATE/scores.json</code>, and each article's JSON-LD carries the score as a schema.org <code>Rating</code> in <code>contentRating</code>.</p>
+<h2>Limits</h2>
+<ul>
+<li>The score rewards sourcing, so a well-sourced minor story can outscore an important story that rests on one report.</li>
+<li>Domain classes are a maintained list in <code>scripts/score_sources.py</code>; a new site defaults to "organisation speaking for itself" until it is classified.</li>
+<li>JEV answers vary slightly between runs; we keep the first answer for each story so scores do not drift.</li>
+</ul>
+<h2>Example: the latest edition</h2>
+<table><thead><tr><th>Story</th><th>Type /35</th><th>Corr. /20</th><th>Recency /15</th><th>Direct. /15</th><th>Overall /15</th><th>Score</th></tr></thead><tbody>
+<tr><td><a href="../editions/2026-11-17/meadow-well-arrests-reach-24-two-face-no-further-action-secure-sub-committee-meets-tonight.html">Meadow Well: 24 people now arrested over the Bonfire Night disorder, two told they face no further action</a></td><td>35</td><td>16</td><td>15</td><td>9.6</td><td>11.5</td><td><strong>87</strong> A</td></tr><tr><td><a href="../editions/2026-11-17/wet-wintry-tuesday-heavy-rain-on-the-coast-snow-warning-inland-hills-road-safety-week.html">Heavy rain all day on the coast, with snow over the hills inland, in Road Safety Week</a></td><td>35</td><td>16</td><td>15</td><td>11.5</td><td>12.2</td><td><strong>90</strong> A</td></tr><tr><td><a href="../editions/2026-11-17/tynemouth-priory-monks-stone-pigs-head-legend-headless-monk-christmas-eve.html">The Monk’s Stone: the early medieval cross at Tynemouth Priory and the pig’s head legend that grew up around it</a></td><td>35</td><td>20</td><td>11</td><td>10.7</td><td>11.6</td><td><strong>88</strong> A</td></tr><tr><td><a href="../editions/2026-11-17/weekend-sport-whitley-bay-1-2-penrith-warriors-edge-aberdeen-2-1-kirkcaldy-saturday.html">Whitley Bay lose 2-1 to Penrith after another slow start; Whitley Warriors win 2-1 in Aberdeen</a></td><td>28</td><td>12</td><td>11</td><td>12.9</td><td>10.5</td><td><strong>74</strong> B</td></tr><tr><td><a href="../editions/2026-11-17/north-tyneside-has-45-percent-of-council-art-collection-on-display-bbc-figures-show.html">North Tyneside shows 45% of its council art collection, one of only two North East councils near half</a></td><td>26</td><td>6</td><td>15</td><td>8.2</td><td>11.3</td><td><strong>66</strong> B</td></tr><tr><td><a href="../editions/2026-11-17/real-christmas-trees-for-the-coast-2026-prices-delivery-broomhall-opens-26-november.html">Real Christmas trees for the coast: who delivers to NE25, NE26, NE29 and NE30, and what a 6ft tree costs</a></td><td>28</td><td>16</td><td>15</td><td>9.5</td><td>9.5</td><td><strong>78</strong> B</td></tr><tr><td><a href="../editions/2026-11-17/this-week-ghost-nightclub-comments-close-today-keegans-entertainers-business-awards-caffreys-at-the-greenhouse.html">This week: Ghost Nightclub licence comments close today, Keegan’s Entertainers on Wednesday and the Business Awards on Thursday</a></td><td>35</td><td>20</td><td>15</td><td>10.3</td><td>10.1</td><td><strong>90</strong> A</td></tr>
+</tbody></table>
+<p class="note muted">Page updated Monday 23 November 2026.</p>
+</main>
+<footer class="foot-dense">
+  <p>TynePlaces · twice-weekly local gazette for North Shields, Tynemouth, Cullercoats and Whitley Bay, out Wednesday and Saturday mornings. British English. Sourced and scored. <a href="../index.html">Latest</a> · <a href="../archive.html">Archive</a> · <a href="./">About</a> · <a href="scoring.html">How we score</a> · <a href="../brand.html">Brand</a>.</p>
+</footer>
+</body>
+</html>

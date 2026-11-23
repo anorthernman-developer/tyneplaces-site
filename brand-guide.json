@@ -1,0 +1,490 @@
+{
+  "brand": {
+    "name": "TynePlaces",
+    "domain": "TynePlaces.com",
+    "what": "A website and set of social channels about the places of Tyneside, with the editorial focus north of the Tyne.",
+    "purpose": "Tell the story of the Tyne and of each place well enough for a household to decide where to live.",
+    "first_reader": "Private. Not for public copy.",
+    "spine": "The river is the spine, not Newcastle city-centre lifestyle.",
+    "line": "The river is the spine."
+  },
+  "system": {
+    "skill": "Hallmark v1.1.0",
+    "genre": "editorial",
+    "macrostructure": "Long Document",
+    "theme": "Tide Press (catalog)",
+    "axes": "light / roman-serif / warm (hue 28)",
+    "nav": "N6 Newspaper masthead",
+    "footer": "Ft4 Dense typographic",
+    "enrichment": "none",
+    "motion": "none"
+  },
+  "taxonomy": {
+    "levels": [
+      {
+        "level": "Place",
+        "definition": "A named settlement that people would put on an envelope, such as North Shields or Cullercoats."
+      },
+      {
+        "level": "Stretch of river",
+        "definition": "The part of the Tyne, or of the coast north of the mouth, that the place faces. The river is the organising spine."
+      },
+      {
+        "level": "Street or quay",
+        "definition": "The unit a household actually chooses. Price Paid records, planning applications and flood checks all resolve to this level."
+      },
+      {
+        "level": "Use",
+        "definition": "One of five lenses applied to every place and street: live, work, eat, move, risk."
+      }
+    ],
+    "uses": [
+      {
+        "id": "live",
+        "definition": "Housing, schools and the street itself. Sold prices from Price Paid; Ofsted reports; whether renting or buying suits a two-year stay."
+      },
+      {
+        "id": "work",
+        "definition": "What the place did for a living and what it does now. The river trades, the commute and work done locally."
+      },
+      {
+        "id": "eat",
+        "definition": "Where to eat and buy food. We only name a place after we have eaten there ourselves."
+      },
+      {
+        "id": "move",
+        "definition": "Metro stations, the ferry, buses, bike routes and the Tyne Tunnels. Journey facts come from Nexus, not from memory."
+      },
+      {
+        "id": "risk",
+        "definition": "Flood risk, coastal change, planning applications and the Local Plan. Each one says what to check and where to check it."
+      }
+    ],
+    "stretches": [
+      {
+        "id": "mouth",
+        "name": "The mouth",
+        "description": "The piers, the Priory headland, the Black Middens rocks and the Collingwood Monument."
+      },
+      {
+        "id": "lower-harbour",
+        "name": "The lower harbour",
+        "description": "The Fish Quay, the Low Lights and High Lights, the ferry landing and Smith’s Dock, all facing South Shields."
+      },
+      {
+        "id": "docks-reach",
+        "name": "The docks reach",
+        "description": "Albert Edward Dock and Royal Quays, where the Tyne turns from harbour to working river."
+      },
+      {
+        "id": "tunnel-reach",
+        "name": "The tunnel reach",
+        "description": "Howdon and Willington Quay, at the north end of the Tyne Tunnels."
+      },
+      {
+        "id": "wallsend-reach",
+        "name": "The Wallsend reach",
+        "description": "The shipbuilding river, and the eastern end of Hadrian’s Wall."
+      },
+      {
+        "id": "coast-north",
+        "name": "The coast north of the mouth",
+        "description": "Not river but sea. Longsands, Cullercoats Bay, Whitley Bay and St Mary’s Island."
+      },
+      {
+        "id": "inland",
+        "name": "Inland, off the river",
+        "description": "Places a few miles from the water. We cover them as a group until readers ask for more."
+      }
+    ],
+    "places": [
+      {
+        "id": "north-shields",
+        "name": "North Shields",
+        "stretch": "lower-harbour",
+        "priority": "primary",
+        "streets_and_quays": [
+          "Fish Quay",
+          "Union Quay",
+          "Clive Street",
+          "Bedford Street",
+          "Howard Street",
+          "Northumberland Square",
+          "Smith’s Dock"
+        ],
+        "uses": {
+          "live": "Street-by-street sold prices from Price Paid. Old terraces and flats near the quay against the newer streets inland. A two-year rental against buying.",
+          "work": "The working fish quay and what replaced the yards. The Metro commute to Newcastle.",
+          "eat": "The Fish Quay. We name places only after visiting them.",
+          "move": "North Shields Metro station, and the Shields Ferry across to South Shields.",
+          "risk": "Riverside flood risk on GOV.UK. Planning applications on the quay. Local Plan sites, before 12 November 2026."
+        }
+      },
+      {
+        "id": "tynemouth",
+        "name": "Tynemouth",
+        "stretch": "mouth",
+        "priority": "primary",
+        "streets_and_quays": [
+          "Front Street",
+          "Percy Gardens",
+          "Grand Parade",
+          "Pier Road",
+          "King Edward’s Bay",
+          "Longsands"
+        ],
+        "uses": {
+          "live": "Sold prices on Front Street and the side streets from Price Paid. Whether a street is in a conservation area, which we check on the council’s planning pages.",
+          "work": "Visitor trade around the Priory and Castle, and people working from home by the sea.",
+          "eat": "Front Street and the station. We name places only after visiting them.",
+          "move": "Tynemouth Metro station, and the walk to the ferry at North Shields.",
+          "risk": "Coastal and sea flood risk on GOV.UK. Planning applications in conservation areas."
+        }
+      },
+      {
+        "id": "cullercoats",
+        "name": "Cullercoats",
+        "stretch": "coast-north",
+        "priority": "secondary",
+        "streets_and_quays": [
+          "Cullercoats Bay",
+          "John Street"
+        ],
+        "uses": {
+          "live": "Sold prices on the streets behind the bay, from Price Paid.",
+          "work": "The Dove Marine Laboratory on the bay, and the old fishing community.",
+          "eat": "Named only after visiting.",
+          "move": "Cullercoats Metro station.",
+          "risk": "Coastal flood risk on GOV.UK. Planning applications near the front."
+        }
+      },
+      {
+        "id": "whitley-bay",
+        "name": "Whitley Bay",
+        "stretch": "coast-north",
+        "priority": "secondary",
+        "streets_and_quays": [
+          "The Promenade",
+          "Whitley Road",
+          "Park View",
+          "Spanish City",
+          "St Mary’s Island"
+        ],
+        "uses": {
+          "live": "Sold prices from Price Paid, with family-sized houses set against the flats on the front. Ofsted reports for nearby schools.",
+          "work": "The seaside trade around Spanish City, and the Metro commute.",
+          "eat": "Park View and Whitley Road. Named only after visiting.",
+          "move": "Whitley Bay and Monkseaton Metro stations.",
+          "risk": "Coastal flood risk on GOV.UK. Regeneration and Local Plan sites."
+        }
+      },
+      {
+        "id": "monkseaton",
+        "name": "Monkseaton",
+        "stretch": "inland",
+        "priority": "secondary",
+        "streets_and_quays": [
+          "Front Street, Monkseaton"
+        ],
+        "uses": {
+          "live": "Sold prices from Price Paid. Ofsted reports for the schools.",
+          "work": "Mostly people commuting out.",
+          "eat": "Named only after visiting.",
+          "move": "Monkseaton and West Monkseaton Metro stations.",
+          "risk": "Surface-water flood risk on GOV.UK. Planning applications."
+        }
+      },
+      {
+        "id": "percy-main",
+        "name": "Percy Main and Royal Quays",
+        "stretch": "docks-reach",
+        "priority": "secondary",
+        "streets_and_quays": [
+          "Royal Quays",
+          "Albert Edward Dock"
+        ],
+        "uses": {
+          "live": "Sold prices for the newer housing, from Price Paid.",
+          "work": "The dock estate and the retail park.",
+          "eat": "Named only after visiting.",
+          "move": "Percy Main and Meadow Well Metro stations.",
+          "risk": "Riverside flood risk on GOV.UK. Dock and Local Plan sites."
+        }
+      },
+      {
+        "id": "howdon",
+        "name": "Howdon and Willington Quay",
+        "stretch": "tunnel-reach",
+        "priority": "secondary",
+        "streets_and_quays": [
+          "Tyne Tunnel approach"
+        ],
+        "uses": {
+          "live": "Sold prices from Price Paid.",
+          "work": "The riverside industrial estates.",
+          "eat": "Named only after visiting.",
+          "move": "Howdon Metro station and the Tyne Tunnels.",
+          "risk": "Riverside flood risk on GOV.UK, and traffic at the tunnel. Planning applications."
+        }
+      },
+      {
+        "id": "wallsend",
+        "name": "Wallsend",
+        "stretch": "wallsend-reach",
+        "priority": "secondary",
+        "streets_and_quays": [
+          "High Street West",
+          "Segedunum",
+          "Hadrian Road"
+        ],
+        "uses": {
+          "live": "Sold prices from Price Paid. Ofsted reports.",
+          "work": "The shipyards and what replaced them. The Roman fort at Segedunum.",
+          "eat": "Named only after visiting.",
+          "move": "Wallsend and Hadrian Road Metro stations.",
+          "risk": "Riverside flood risk on GOV.UK. Former yard sites in the Local Plan."
+        }
+      },
+      {
+        "id": "inland-north-tyneside",
+        "name": "The rest of North Tyneside",
+        "stretch": "inland",
+        "priority": "grouped",
+        "streets_and_quays": [
+          "Killingworth",
+          "Longbenton",
+          "Forest Hall",
+          "Shiremoor",
+          "Backworth",
+          "Earsdon"
+        ],
+        "uses": {
+          "live": "Sold prices from Price Paid, kept at place level until there is demand for streets.",
+          "work": "Business parks and commuting.",
+          "eat": "Named only after visiting.",
+          "move": "Shiremoor and Northumberland Park Metro stations, and bus routes from Nexus.",
+          "risk": "Surface-water flood risk on GOV.UK. Local Plan allocations."
+        }
+      }
+    ],
+    "note": "Use entries describe what each page will cover and its source. They are not findings."
+  },
+  "sources": [
+    {
+      "name": "HM Land Registry Price Paid Data",
+      "answers": "What houses and flats on a street actually sold for, and when. Published monthly under the Open Government Licence, with attribution required.",
+      "primary_use": "live"
+    },
+    {
+      "name": "North Tyneside planning portal",
+      "answers": "Applications, decisions and appeals by address, with reference numbers and dates.",
+      "primary_use": "risk"
+    },
+    {
+      "name": "North Tyneside Local Plan consultation",
+      "answers": "What the council proposes to build and protect. The consultation closes on 12 November 2026.",
+      "primary_use": "risk"
+    },
+    {
+      "name": "GOV.UK long-term flood risk",
+      "answers": "Flood risk from rivers, the sea and surface water. It is an estimate for an area, not a survey of a house.",
+      "primary_use": "risk"
+    },
+    {
+      "name": "Ofsted",
+      "answers": "Inspection reports for schools and nurseries, quoted in Ofsted’s own words, with the inspection date.",
+      "primary_use": "live"
+    },
+    {
+      "name": "Census 2021 (ONS)",
+      "answers": "Who lives where, how homes are held and how people travel to work, at ward and small-area level.",
+      "primary_use": "live"
+    },
+    {
+      "name": "Metro and ferry timetables (Nexus)",
+      "answers": "Stations, lines, the Shields Ferry and current service changes.",
+      "primary_use": "move"
+    }
+  ],
+  "dates": {
+    "local_plan_consultation_closes": "2026-11-12"
+  },
+  "voice": {
+    "summary": "Write like a careful local reporter who lives here. Be specific and dated, give a source, and do not hype.",
+    "rules": [
+      "British English: colour, neighbour, centre, metres, organise. Write “the Metro”, “the Fish Quay”, “North Tyneside Council”.",
+      "Name the street, the quay or the station. “Near the Fish Quay” beats “a vibrant waterfront area”.",
+      "Date every fact that can change: “Price Paid, checked 4 October 2026”, not “recently”.",
+      "Every number needs a source and a date, or it does not go in.",
+      "Say what we don’t know. “We haven’t walked this street yet” is a sentence we are allowed to publish.",
+      "No hype. Leave out superlatives and estate-agent adjectives.",
+      "People are not a selling point. Never describe an area by who lives there, and never call an area “rough” or “up-and-coming”.",
+      "Family details stay private. The family behind the site is the reason for it, never the content: no names, ages, schools or addresses in public copy."
+    ],
+    "banned_words": [
+      "vibrant",
+      "bustling",
+      "hidden gem",
+      "nestled",
+      "boasts",
+      "stunning",
+      "sought-after",
+      "up-and-coming",
+      "must-visit",
+      "charming",
+      "quaint",
+      "unleash",
+      "seamless",
+      "elevate"
+    ],
+    "detail": "voice-guide.json"
+  },
+  "tokens": {
+    "source": "tokens.css",
+    "dtcg": "tokens.json",
+    "colour": {
+      "--color-paper": {
+        "value": "oklch(92% 0.045 50)",
+        "role": "Page surface: broadsheet salmon"
+      },
+      "--color-paper-2": {
+        "value": "oklch(89% 0.050 50)",
+        "role": "Raised surface, swatch wells"
+      },
+      "--color-paper-3": {
+        "value": "oklch(84% 0.054 45)",
+        "role": "Deepest surface; never carries muted text"
+      },
+      "--color-rule": {
+        "value": "oklch(68% 0.030 40)",
+        "role": "Decorative hairlines only (not a UI boundary)"
+      },
+      "--color-rule-2": {
+        "value": "oklch(35% 0.020 35)",
+        "role": "Masthead double rule, swatch edges, table rules"
+      },
+      "--color-muted": {
+        "value": "oklch(46% 0.022 35)",
+        "role": "Datelines, captions (5.6:1 on paper)"
+      },
+      "--color-neutral": {
+        "value": "oklch(30% 0.025 30)",
+        "role": "Secondary text"
+      },
+      "--color-ink-2": {
+        "value": "oklch(20% 0.030 28)",
+        "role": "Lede text"
+      },
+      "--color-ink": {
+        "value": "oklch(15% 0.030 25)",
+        "role": "Primary text (15.4:1 on paper)"
+      },
+      "--color-accent": {
+        "value": "oklch(32% 0.10 28)",
+        "role": "Burgundy: links, the deadline stamp. Under 3% of any view"
+      },
+      "--color-accent-ink": {
+        "value": "oklch(95% 0.030 50)",
+        "role": "Text on an accent fill (11.3:1 on accent)"
+      },
+      "--color-focus": {
+        "value": "oklch(48% 0.18 30)",
+        "role": "Focus ring (5.6:1 on paper)"
+      }
+    },
+    "type": {
+      "--font-display": {
+        "value": "\"Playfair Display\", \"Source Serif 4\", ui-serif, Georgia, serif",
+        "role": "Headings and wordmark. 700, roman only"
+      },
+      "--font-body": {
+        "value": "\"Source Serif 4\", \"Source Serif 4 Fallback\", ui-serif, Georgia, serif",
+        "role": "Prose, labels in small caps, UI"
+      },
+      "--font-outlier": {
+        "value": "\"IBM Plex Mono\", ui-monospace, monospace",
+        "role": "Two slots only: masthead dateline and footer colophon"
+      },
+      "--text-sm": "0.875rem",
+      "--text-base": "1.0625rem",
+      "--text-md": "1.375rem",
+      "--text-display-s": "clamp(2rem, 3vw + 1rem, 2.875rem)",
+      "--text-display": "clamp(2.75rem, 5vw + 1rem, 5rem)"
+    },
+    "fonts_source": "Google Fonts: Playfair Display 700; Source Serif 4 400, 700, italic 400; IBM Plex Mono 400",
+    "banned_fonts": [
+      "Inter",
+      "Roboto",
+      "Open Sans",
+      "system-ui as only stack"
+    ]
+  },
+  "revenue_plan": {
+    "status": "Plan only. Nothing has been sold, there are no subscribers and no sponsor has agreed. Every price and volume below is a proposal to test, not a market fact.",
+    "target_gbp_per_year": 2500,
+    "products": [
+      {
+        "id": "dossier",
+        "name": "Place dossier, annual",
+        "what": "A dossier for one place, such as North Shields, refreshed every quarter for a year. It covers the history and the stretch of river, street-level sold prices from Price Paid (attributed), schools in Ofsted’s own wording, Metro and ferry links, flood-risk categories, live planning applications, and our own notes from walking the streets.",
+        "to_whom": "Households weighing a move to north of the Tyne, including people relocating from outside the North East.",
+        "price_gbp": 25,
+        "unit": "per dossier per year",
+        "volume": 40
+      },
+      {
+        "id": "planning-watch",
+        "name": "Planning watch for one postcode",
+        "what": "A weekly email listing new applications and decisions in one postcode area, taken from the North Tyneside planning portal and written in plain English, with links to the official record.",
+        "to_whom": "Residents and would-be buyers who want to know what is proposed on their street.",
+        "price_gbp": 30,
+        "unit": "per postcode per year (or £3 a month)",
+        "volume": 25
+      },
+      {
+        "id": "sponsors",
+        "name": "Local sponsors (labelled)",
+        "what": "Up to three annual sponsors, one per category. Each gets a line marked “Sponsor” on social posts and the newsletter. A sponsor never buys coverage and never appears on a place page about its own business.",
+        "to_whom": "Independent businesses north of the Tyne. No estate agents, letting agents, mortgage brokers or developers.",
+        "price_gbp": 250,
+        "unit": "per sponsor per year",
+        "volume": 3
+      }
+    ],
+    "costs_note": "The £2,500 is gross. Domain, hosting, email delivery, card fees and time are not costed yet and come out of it.",
+    "fails_if": [
+      "Fewer than about 40 people will pay for a dossier when portals already show sold prices for free. The dossier has to be clearly better than free.",
+      "The council’s own portal already offers free alerts that are good enough. We check this before building planning watch.",
+      "Readers believe a sponsor bought coverage. Trust is the product, and a sponsor scandal would end all three lines at once.",
+      "The data is used outside its licence. We read the Price Paid and Open Government Licence terms, including the address-data conditions, before selling anything built on them.",
+      "There is no audience. The site and channels start at zero, and none of these sales happen without readers.",
+      "The time runs out. It is one person’s project, and once the family has moved the reason to keep going weakens.",
+      "Planning watch republishes applicants’ personal details. It links to the official record instead."
+    ],
+    "arithmetic": [
+      {
+        "product": "dossier",
+        "price_gbp": 25,
+        "assumed_volume": 40,
+        "gross_gbp": 1000,
+        "expression": "40 × £25 = £1,000"
+      },
+      {
+        "product": "planning-watch",
+        "price_gbp": 30,
+        "assumed_volume": 25,
+        "gross_gbp": 750,
+        "expression": "25 × £30 = £750"
+      },
+      {
+        "product": "sponsors",
+        "price_gbp": 250,
+        "assumed_volume": 3,
+        "gross_gbp": 750,
+        "expression": "3 × £250 = £750"
+      }
+    ],
+    "total_gross_gbp": 2500,
+    "label": "PLAN — assumptions, not results or market facts"
+  }
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The pipeline — TynePlaces</title>
+<meta name="description" content="How a TynePlaces edition is researched, written, scored, built and published.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../newspaper.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "The pipeline",
+  "description": "How a TynePlaces edition is researched, written, scored, built and published.",
+  "url": "https://anorthernman-developer.github.io/tyneplaces-site/about/pipeline.html",
+  "inLanguage": "en-GB",
+  "dateModified": "2026-11-23",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "TynePlaces",
+    "url": "https://anorthernman-developer.github.io/tyneplaces-site/"
+  }
+}
+</script>
+</head>
+<body>
+<header class="nav-mast">
+  <p class="mast-line">About TynePlaces · Out Wednesday and Saturday mornings · North of the Tyne</p>
+  <a class="mast-name" href="../index.html">TynePlaces</a>
+  <nav class="mast-nav" aria-label="Primary">
+    <ul><li><a href="../index.html">Latest</a></li><li><a href="../next-7-days.html">Next 7 days</a></li><li><a href="../fanzine/">Fanzine</a></li><li><a href="../archive.html">Archive</a></li><li><a href="./">About</a></li></ul>
+  </nav>
+  <hr class="mast-rule" aria-hidden="true">
+</header>
+<main class="doc about-doc">
+<p class="crumb"><a href="index.html">About</a> · <a href="approach.html">Approach</a> · <a href="cadence.html">Cadence</a> · <a href="sources.html">Sources</a> · <strong>Pipeline</strong> · <a href="scoring.html">Scoring</a> · <a href="fanzine.html">Fanzine</a> · <a href="ideas.html">Ideas</a> · <a href="editions.html">Edition log</a></p>
+<h1>The pipeline</h1>
+
+<p class="standfirst">An assistant does the legwork on edition mornings. Every step leaves a file behind so it can be checked.</p>
+<ol>
+<li><strong>Work out the window.</strong> The days since the previous Wednesday or Saturday edition (see <a href="cadence.html">Cadence</a>).</li>
+<li><strong>Research sweep.</strong> <code>scripts/research.py DATE</code> runs Parallel (11 topics) and BeatAPI (web, Reddit and X) searches and saves the raw results under <code>research/DATE/</code> with a manifest. The assistant also runs the free Monid news search and opens the primary records listed on <a href="sources.html">Sources</a>.</li>
+<li><strong>Verify.</strong> Each candidate story is checked against its primary source. Conflicts are noted in the copy. Anything resting on one social post is labelled as such or dropped.</li>
+<li><strong>Write.</strong> Stories go into <code>editions/DATE/stories.json</code>: slug, category, place, source date, headline, one-sentence summary, body, sources, keywords, hashtags, image prompt and alt text.</li>
+<li><strong>Images.</strong> <code>scripts/gen_story_images.py</code> makes an illustrative image for each story.</li>
+<li><strong>Score.</strong> <code>scripts/score_sources.py DATE</code> works out each story's <a href="scoring.html">reliability score</a> and writes <code>scores.json</code>.</li>
+<li><strong>Next 7 days.</strong> <code>next-7-days.json</code> is refreshed: past items out, new dated items in, every link checked.</li>
+<li><strong>Build.</strong> <code>scripts/build_edition.py DATE</code> writes the story pages, the edition index, the front page, Next 7 days and the archive. <code>scripts/build_about.py</code> refreshes these pages and the edition log.</li>
+<li><strong>Fanzine (Saturdays).</strong> <code>scripts/build_fanzine.py START END</code> compiles The Fold as print-ready HTML and PDF.</li>
+<li><strong>Publish.</strong> A normal <code>git push</code> to the public site repository; GitHub Pages serves it within a minute or two. The assistant then checks that the front page and a new story return HTTP 200.</li>
+<li><strong>Report.</strong> A short summary goes to the editor: the stories, anything flagged for a decision, and links.</li>
+</ol>
+<h2>Where things live</h2>
+<ul>
+<li>Public site: <a href="https://github.com/anorthernman-developer/tyneplaces-site">github.com/anorthernman-developer/tyneplaces-site</a>, served at <a href="https://anorthernman-developer.github.io/tyneplaces-site/">anorthernman-developer.github.io/tyneplaces-site</a>.</li>
+<li>Working repository (private): github.com/anorthernman-developer/tyneplaces.</li>
+<li>Keys for Parallel and BeatAPI are held as environment secrets on the assistant's machine. They are never printed, committed or put in a URL.</li>
+</ul>
+<p class="note muted">Page updated Monday 23 November 2026.</p>
+</main>
+<footer class="foot-dense">
+  <p>TynePlaces · twice-weekly local gazette for North Shields, Tynemouth, Cullercoats and Whitley Bay, out Wednesday and Saturday mornings. British English. Sourced and scored. <a href="../index.html">Latest</a> · <a href="../archive.html">Archive</a> · <a href="./">About</a> · <a href="scoring.html">How we score</a> · <a href="../brand.html">Brand</a>.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,382 @@
+{
+ "edition": "2026-11-09",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-six-arrested-fire-engines-damaged-heron-foods-nine-flats-reform-councillor-row",
+   "score": 79,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.05,
+    "reliability": 7.18,
+    "confidence": 0.8,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "tideradio.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/c61wvv8w9wevo": "established",
+     "https://tideradio.co.uk/news/six-arrested-after-shocking-bonfire-night-violence-leaves-officers-injured": "organisation",
+     "https://www.chroniclelive.co.uk/news/north-east-news/inside-northumbria-police-press-conference-34875411": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-reform-north-tyneside-34873037": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/owner-meadow-well-building-targeted-34876589": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-clean-up-bonfire-34875938": "established"
+    },
+    "directness_points": 8.4,
+    "overall_points": 12.0
+   }
+  },
+  {
+   "slug": "local-plan-final-consultation-closes-thursday-12-november-tynemouth-station-46-homes-comments",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.26,
+    "reliability": 6.2,
+    "confidence": 0.72,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "placenortheast.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 19,
+    "recency_points": 6,
+    "source_types": {
+     "https://haveyoursay.northtyneside.gov.uk/publication-draft-local-plan/widgets/159410/key_dates": "official",
+     "https://www.northtyneside.gov.uk/news/2026/have-your-say-local-plan": "official",
+     "https://whitleybaynews.co.uk/tynemouth-station-46-homes-plan": "secondary",
+     "https://www.placenortheast.co.uk/amethyst-proposes-homes-next-to-tynemouth-station/": "established",
+     "https://www.northtyneside.gov.uk/statutory-notices": "official"
+    },
+    "directness_points": 10.4,
+    "overall_points": 10.3
+   }
+  },
+  {
+   "slug": "new-national-planning-delegation-rules-in-force-north-tyneside-guidance-approved-5-november",
+   "score": 89,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.04,
+    "reliability": 6.7,
+    "confidence": 0.6,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "e-lindsey.gov.uk",
+     "legislation.gov.uk",
+     "moderngov.co.uk",
+     "opencouncil.network"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://opencouncil.network/councils/north-tyneside/decisions/531795": "secondary",
+     "https://www.legislation.gov.uk/uksi/2026/854/made": "official",
+     "https://preston.moderngov.co.uk/documents/s62393/-%20FINAL%20Report%20to%20Council%20-%20National%20Scheme%20of%20Delegation%20-%20Final%20-%20Copy%202.pdf": "organisation",
+     "https://www.e-lindsey.gov.uk/article/31125/National-Scheme-of-Delegation": "official"
+    },
+    "directness_points": 11.7,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "house-prices-north-east-up-2-per-cent-as-uk-falls-lloyds-what-two-bed-rents-cost-in-north-shields",
+   "score": 79,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.91,
+    "reliability": 5.94,
+    "confidence": 0.62,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "independent.co.uk",
+     "modernlender.co.uk",
+     "primelocation.com",
+     "rightmove.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://modernlender.co.uk/lloyds-house-price-index-october-2026-house-prices-fall-in-october-as-market-remains-subdued.html": "secondary",
+     "https://www.the-independent.com/money/uk-house-prices-property-market-interest-rates-b3080292.html": "organisation",
+     "https://www.primelocation.com/to-rent/details/74254010/": "secondary",
+     "https://www.rightmove.co.uk/properties/95122134": "secondary",
+     "https://www.primelocation.com/to-rent/details/74673764/": "secondary",
+     "https://www.primelocation.com/to-rent/details/74589986/": "secondary"
+    },
+    "directness_points": 9.9,
+    "overall_points": 9.9
+   }
+  },
+  {
+   "slug": "visitor-levy-bill-north-east-mayor-backs-overnight-stay-charge-coast-hotels-guest-houses",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.9,
+    "reliability": 6.88,
+    "confidence": 0.58,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "gov.uk",
+     "parliament.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.gov.uk/government/news/new-visitor-levy-powers-to-put-money-back-into-local-communities": "official",
+     "https://whitleybaynews.co.uk/north-east-overnight-visitor-levy-mcguinness": "secondary",
+     "https://bills.parliament.uk/bills/4320": "official"
+    },
+    "directness_points": 11.5,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "priory-press-tynemouth-for-sale-150000-geordie-buoy-fish-quay-opening-early-december",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.21,
+    "reliability": 4.57,
+    "confidence": 0.6,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "facebook.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/successful-tynemouth-cafe-excellent-reputation-34872137": "established",
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/geordie-buoy-pub-north-shields-34877677": "established",
+     "https://www.facebook.com/Cath4Preston/posts/the-geordie-buoy-has-an-opening-date-a-new-addition-to-the-fish-quay-is-coming-s/1747973260669643/": "social"
+    },
+    "directness_points": 7.0,
+    "overall_points": 7.6
+   }
+  },
+  {
+   "slug": "weekend-sport-shildon-2-north-shields-1-forster-400-horden-2-whitley-bay-4-warriors-beat-paisley-4-1",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.39,
+    "reliability": 6.69,
+    "confidence": 0.71,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "footballwebpages.co.uk",
+     "instagram.com",
+     "northshieldsfc.co.uk",
+     "whitleybayfc.com",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://northshieldsfc.co.uk/shildon-afc-2-1-north-shields-fc-10-minute-double-seals-the-robins-defeat/": "organisation",
+     "https://northshieldsfc.co.uk/400-not-out-adam-forster-reaches-historic-robins-milestone/": "organisation",
+     "https://www.footballwebpages.co.uk/north-shields": "secondary",
+     "https://whitleybayfc.com/hall-marks-debut-with-crucial-goals-in-bay-victory/": "organisation",
+     "https://whitleybayfc.com/": "organisation",
+     "https://www.instagram.com/p/Dffh24jM4Lh/": "social",
+     "https://whitleywarriors.net/fixtures/": "organisation"
+    },
+    "directness_points": 12.3,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "armistice-day-wednesday-11am-silence-wor-vera-free-night-cullercoats-crescent-club-free-buses-veterans",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.91,
+    "reliability": 6.72,
+    "confidence": 0.5,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "gonortheast.co.uk",
+     "northtyneside.gov.uk",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 5,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/remembrance-events-north-tyneside-2026": "official",
+     "https://whitleybay.live/events/wor-vera-remembrance-night-cullercoats-crescent-club-2026-11-11": "secondary",
+     "https://www.gonortheast.co.uk/remembrance-free-travel": "secondary"
+    },
+    "directness_points": 11.5,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "whats-on-this-week-john-cooper-clarke-tuesday-madonna-show-spanish-city-tree-switch-on-sunday-christmas-market",
+   "score": 94,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.28,
+    "reliability": 7.14,
+    "confidence": 0.67,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "playhousewhitleybay.co.uk",
+     "spanishcity.co.uk",
+     "whitleybay.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.playhousewhitleybay.co.uk/events/dr-john-cooper-clarke-have-it/": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/event-timings": "organisation",
+     "https://www.spanishcity.co.uk/whats-on/": "organisation",
+     "https://whitleybay.live/events/christmas-tree-switch-on-spanish-city-2026-11-15": "secondary",
+     "https://whitleybaynews.co.uk/whitley-bay-christmas-market": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/gcycp60td": "official"
+    },
+    "directness_points": 12.1,
+    "overall_points": 11.9
+   }
+  },
+  {
+   "slug": "promenade-ramp-still-closed-causeway-decision-due-thursday-coast-road-slips-weather-week",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.92,
+    "reliability": 6.35,
+    "confidence": 0.73,
+    "task": "task_mtE1eDul5Ib9UoKZl22YU8xLNyj5W6y5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "metoffice.gov.uk",
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/news/politics/council/council-investigates-promenade-damage-in-whitley-bay-9332617": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-st-marys-island-34831302": "established",
+     "https://www.northtyneside.gov.uk/statutory-notices": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/full-list-north-east-roadworks-34882181": "established",
+     "https://whitleybaynews.co.uk/whitley-bay-roadworks-travel": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/gcycp60td": "official"
+    },
+    "directness_points": 9.9,
+    "overall_points": 10.6
+   }
+  }
+ ]
+}

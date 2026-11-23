@@ -1,0 +1,257 @@
+{
+ "edition": "2026-10-29",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "st-marys-island-causeway-1-7m-earmarked",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.42,
+    "reliability": 7.27,
+    "confidence": 0.77,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "planning.org.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-st-marys-island-34831302": "established",
+     "https://docs.planning.org.uk/20260918/222/TL74K6BHI3Q00/uxztvsypwnn892uv.pdf": "secondary",
+     "https://whitleybaynews.co.uk/st-marys-island-causeway-lower-rebuild-call/": "secondary",
+     "https://www.bbc.co.uk/news/articles/cvgv3lezgneo": "established"
+    },
+    "directness_points": 10.7,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "budget-100-household-energy-payment-north-tyneside",
+   "score": 93,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.98,
+    "reliability": 8.05,
+    "confidence": 0.86,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "gov.uk",
+     "nea.org.uk",
+     "northeast-ca.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.gov.uk/government/news/what-the-autumn-budget-2026-means-for-your-energy-bills": "official",
+     "https://www.gov.uk/government/news/budget-2026-fact-sheet-delivering-for-every-region": "official",
+     "https://www.gov.uk/government/statistics/council-tax-stock-of-properties-2026": "official",
+     "https://www.northeast-ca.gov.uk/news/economy/north-east-mayor-kim-mcguinness-responds-to-the-budget": "official",
+     "https://www.nea.org.uk/news-insights/budget-26-response/": "organisation",
+     "https://www.gov.uk/council-tax-bands": "official"
+    },
+    "directness_points": 13.3,
+    "overall_points": 13.4
+   }
+  },
+  {
+   "slug": "smiths-dock-phase-5-43-homes-bullring-docks",
+   "score": 81,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.69,
+    "reliability": 6.94,
+    "confidence": 0.75,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "planning.org.uk",
+     "planningsignal.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 21,
+    "recency_points": 6,
+    "source_types": {
+     "https://www.planningsignal.co.uk/planning-application/north-tyneside/26-01383-fulm": "secondary",
+     "https://docs.planning.org.uk/20261009/222/TMH33DBHIUB00/1gwu5zh9zz05sc2x.pdf": "secondary",
+     "https://docs.planning.org.uk/20261009/222/TMH33DBHIUB00/zvrbaiq3c9c35dlc.pdf": "secondary",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/": "official"
+    },
+    "directness_points": 12.8,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "plaza-tynemouth-november-eatflix-home-alone-tickets",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.8,
+    "reliability": 4.77,
+    "confidence": 0.44,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "highlifenorth.com",
+     "montizumo.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://highlifenorth.com/2026/10/28/15-new-openings-north-east": "secondary",
+     "https://montizumo.com/promoters/eatflixtynemouth": "organisation",
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/big-plans-tynemouth-new-bar-34775464": "established"
+    },
+    "directness_points": 8.0,
+    "overall_points": 7.9
+   }
+  },
+  {
+   "slug": "high-borrans-campaigners-ask-mayors-cabinet-for-pause",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.86,
+    "reliability": 6.49,
+    "confidence": 0.74,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/campaigners-plead-emergency-action-over-34826197": "established",
+     "https://www.northtyneside.gov.uk/news/2026/high-borrans-outdoor-education-centre-close": "official",
+     "https://www.bbc.co.uk/news/articles/cm5yew11xe76o": "established"
+    },
+    "directness_points": 9.8,
+    "overall_points": 10.8
+   }
+  },
+  {
+   "slug": "childhood-lottery-north-tyneside-14th-exclusions-injuries",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.94,
+    "reliability": 6.94,
+    "confidence": 0.68,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "childrenscommissioner.gov.uk",
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/north-tyneside-ranked-among-englands-best-places-children-grow": "official",
+     "https://whitleybaynews.co.uk/north-tyneside-childhood-lottery-14th/": "secondary",
+     "https://www.childrenscommissioner.gov.uk/news-and-blogs/the-childhood-lottery-ensuring-every-child-has-the-chance-to-thrive-wherever-they-grow-up": "official"
+    },
+    "directness_points": 9.9,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "howard-street-double-yellows-coast-road-slips-overnight",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.39,
+    "reliability": 7.65,
+    "confidence": 0.76,
+    "task": "task_S68mPoXYzMQ1Q6jGUn22Wp5GTMi5TMjY"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 6,
+    "recency_points": 11,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/documents/s38568/Delegated%20Decision%20Traffic%20Report%20-%20Experimental%20TRO%20-%20Howard%20Street.pdf": "official",
+     "https://democracy.northtyneside.gov.uk/documents/s38567/Decision%20Record%20form%20-%20ETRO%20Howard%20Street.pdf": "official",
+     "https://www.northtyneside.gov.uk/statutory-notices/coast-road-slip-roads": "official",
+     "https://whitleybaynews.co.uk/north-shields-roadworks/": "secondary"
+    },
+    "directness_points": 12.3,
+    "overall_points": 12.8
+   }
+  }
+ ]
+}

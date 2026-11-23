@@ -1,0 +1,355 @@
+{
+ "edition": "2026-10-27",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "storm-boelo-clean-up-tuesday-wind-warning-moved-north",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.88,
+    "reliability": 7.27,
+    "confidence": 0.78,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "facebook.com",
+     "metoffice.gov.uk",
+     "nexus.org.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings": "official",
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings/gcybzn3us": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/another-yellow-wind-warning-issued-34811554": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/hundreds-north-east-homes-still-34817748": "established",
+     "https://nexus.org.uk/news-media-hub/news/shields-ferry-services-cancelled-on-sunday-due-to-storm-boelo/": "official",
+     "https://www.facebook.com/ShoutAboutLocalTynemouthWhitleyBay/posts/storm-boelo-left-its-mark-on-tynemouth-whitley-bay-preston-grange-councillor-joh/1427516659565324/": "social"
+    },
+    "directness_points": 11.5,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "whitley-bay-pizza-cottage-boss-jailed-bounce-back-loans",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.7,
+    "reliability": 7.79,
+    "confidence": 0.54,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "gov.uk",
+     "thenorthernecho.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.gov.uk/government/news/tyneside-pizza-boss-jailed-after-gambling-with-money-from-150000-covid-loan-fraud": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/tyneside-pizza-company-boss-fraudulently-34817125": "established",
+     "https://www.thenorthernecho.co.uk/news/26669398.whitley-bay-pizza-boss-jailed-150-000-covid-loan-fraud/": "established"
+    },
+    "directness_points": 9.5,
+    "overall_points": 13.0
+   }
+  },
+  {
+   "slug": "sam-fender-scraps-front-standing-tickets-presale-wednesday",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.38,
+    "reliability": 6.5,
+    "confidence": 0.72,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "musicweek.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/c6p3g9kle8pgo": "established",
+     "https://www.musicweek.com/live/read/sam-fender-removes-premium-front-standing-tickets-for-tour-after-calling-out-inflated-prices/095329": "established",
+     "https://www.chroniclelive.co.uk/whats-on/music-nightlife-news/sam-fender-play-two-nights-34794631": "established"
+    },
+    "directness_points": 7.3,
+    "overall_points": 10.8
+   }
+  },
+  {
+   "slug": "coast-metro-tyne-bridge-closures-halfway",
+   "score": 92,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.12,
+    "reliability": 6.78,
+    "confidence": 0.74,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "newcastle.gov.uk",
+     "nexus.org.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/metros-yellow-line-to-undergo-major-renewal-work/": "official",
+     "https://whitleybaynews.co.uk/whitley-bay-metro-closure-24-october-1-november": "secondary",
+     "https://www.chroniclelive.co.uk/news/north-east-news/gallery/photos-show-traffic-chaos-newcastle-34816810": "established",
+     "https://new.newcastle.gov.uk/news/2026/people-advised-plan-ahead-10-day-tyne-bridge-full-closure": "official"
+    },
+    "directness_points": 10.2,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "tyne-nurdles-confirmed-in-denmark",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.3,
+    "reliability": 5.65,
+    "confidence": 0.63,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/nurdles-spilled-port-tyne-crash-34818721": "established",
+     "https://www.bbc.co.uk/news/articles/c34g1e81e9jeo": "established",
+     "https://www.northtyneside.gov.uk/plastic-pellets-beaches-nurdles": "official"
+    },
+    "directness_points": 7.2,
+    "overall_points": 9.4
+   }
+  },
+  {
+   "slug": "murton-gap-comments-close-saturday",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.22,
+    "reliability": 6.8,
+    "confidence": 0.74,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/murton-gap-amended-plans-2700-homes/": "secondary",
+     "https://www.northtyneside.gov.uk/statutory-notices/land-murton-extending-earsdon-a186-new-york-roadrake-lane-a191-and-shiremoor-0": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=RQFTCUBHKB600": "official"
+    },
+    "directness_points": 10.4,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "rockcliffe-arms-whitley-bay-130-years",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.48,
+    "reliability": 5.76,
+    "confidence": 0.62,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/hidden-gem-whitley-bay-pub-34811837": "established"
+    },
+    "directness_points": 7.5,
+    "overall_points": 9.6
+   }
+  },
+  {
+   "slug": "tynemouth-seal-hospital-releases-xana-and-sprite",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.97,
+    "reliability": 6.2,
+    "confidence": 0.73,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "facebook.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/gallery/see-moment-two-harbour-seals-34812374": "established",
+     "https://www.facebook.com/TynemouthAquarium/posts/1559500122869756/": "social"
+    },
+    "directness_points": 8.3,
+    "overall_points": 10.3
+   }
+  },
+  {
+   "slug": "sandpiper-cullercoats-what-comes-next",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.47,
+    "reliability": 5.41,
+    "confidence": 0.65,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk",
+     "placenortheast.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/whats-on-news/the-time-come-sadness-north-34728174": "established",
+     "https://www.northumberlandgazette.co.uk/news/politics/council/alcohol-licence-granted-for-tesco-yet-to-be-built-on-site-of-cullercoats-pub-7946399": "established",
+     "https://www.placenortheast.co.uk/sandpiper-replacement-wins-through": "established"
+    },
+    "directness_points": 9.1,
+    "overall_points": 9.0
+   }
+  },
+  {
+   "slug": "north-shields-fc-brigg-town-fa-vase-saturday",
+   "score": 57,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.45,
+    "reliability": 6.17,
+    "confidence": 0.56,
+    "task": "task_oTzRuKaGJwByICawWJdFDcyHHUTa8C0g"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "facebook.com",
+     "lincolnshireworld.com",
+     "x.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.lincolnshireworld.com/sport/football/brigg-town-ready-for-long-fa-vase-haul-to-north-shields-in-good-spirits-despite-draw-9310624": "secondary",
+     "https://x.com/NorthShieldsFC/status/2114021426860626192": "social",
+     "https://www.facebook.com/NorthShieldsFC/posts/-next-up-fa-vase-2nd-round-proper-halloween-party-huge-cup-action-comes-to-the-d/2239469276768227/": "social"
+    },
+    "directness_points": 10.8,
+    "overall_points": 10.3
+   }
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "edition": "2026-11-06",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-bonfire-night-disorder-waterville-road-riot-police-supermarket-site",
+   "score": 76,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.77,
+    "reliability": 6.4,
+    "confidence": 0.7,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "itv.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/riot-police-deployed-meadow-well-34870385": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-violence-34870397": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-chaos-live-updates-34870258": "established",
+     "https://www.itv.com/news/tyne-tees/2026-11-05/emergency-services-targeted-in-meadow-well-disorder": "established",
+     "https://www.bbc.com/news/articles/cv3699pj714do": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-shields-meadow-well-bonfire-34860489": "established"
+    },
+    "directness_points": 7.9,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "bank-rate-rises-to-4-per-cent-first-increase-since-2023-8-1-vote-what-it-means-for-coast-borrowers",
+   "score": 94,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.02,
+    "reliability": 7.16,
+    "confidence": 0.68,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bankofengland.co.uk",
+     "bbc.com",
+     "moneysavingexpert.com",
+     "parliament.uk",
+     "theguardian.com"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026": "official",
+     "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026": "official",
+     "https://www.bbc.com/news/articles/ck5ynw45jrgqo": "established",
+     "https://www.theguardian.com/business/2026/nov/05/bank-of-england-raises-interest-rates-first-increase-for-more-than-three-years": "established",
+     "https://www.moneysavingexpert.com/news/2026/11/base-rate-rise": "established",
+     "https://commonslibrary.parliament.uk/research-briefings/sn02802/": "official"
+    },
+    "directness_points": 11.7,
+    "overall_points": 11.9
+   }
+  },
+  {
+   "slug": "high-borrans-closes-30-november-review-ended-friends-seek-community-value-listing",
+   "score": 89,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.12,
+    "reliability": 5.52,
+    "confidence": 0.7,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "facebook.com",
+     "outdoor-learning.org",
+     "parliament.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/high-borrans-north-tyneside-closure-34863861": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/high-borrans-north-tyneside-council-34636151": "established",
+     "https://www.bbc.com/news/articles/c6wyzxz37vzjo": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/high-borrans-review-questioned-outdoor-34662304": "established",
+     "https://www.outdoor-learning.org/resource/update-on-the-high-borrans-story.html": "organisation",
+     "https://edm.parliament.uk/early-day-motion/66354/closure-of-high-borrans-outdoor-education-centre": "official",
+     "https://www.facebook.com/FriendsOfHighBorrans/posts/dear-followersan-update-from-our-silence-recently-high-borrans-oec-is-set-to-clo/1597087519130496/": "social"
+    },
+    "directness_points": 10.2,
+    "overall_points": 9.2
+   }
+  },
+  {
+   "slug": "whitley-bay-lower-promenade-ramp-still-closed-no-timescale-or-cost-watts-slope-access",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.81,
+    "reliability": 5.17,
+    "confidence": 0.57,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "britbrief.co.uk",
+     "chroniclelive.co.uk",
+     "facebook.com",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/news/politics/council/council-investigates-promenade-damage-in-whitley-bay-9332617": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-promenade-council-damage-34858313": "established",
+     "https://britbrief.co.uk/politics/councils/whitley-bay-promenade-damage-investigated-as-ramp-closed.html": "secondary",
+     "https://www.facebook.com/NTCouncilTeam/posts/were-aware-of-the-damage-to-the-ramp-on-the-lower-prom-opposite-ocean-view-in-wh/1616571717173576": "social"
+    },
+    "directness_points": 9.7,
+    "overall_points": 8.6
+   }
+  },
+  {
+   "slug": "remembrance-sunday-8-november-parades-whitley-bay-3pm-north-shields-tynemouth-11am-metro-silence",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.61,
+    "reliability": 5.93,
+    "confidence": 0.61,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "facebook.com",
+     "metoffice.gov.uk",
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/remembrance-events-north-tyneside-2026": "official",
+     "https://www.facebook.com/TynemouthCllrs/posts/-remembrance-sunday-in-tynemouth-sunday-8-november-11am-war-memorial-village-gre/1753692820093302": "social",
+     "https://whitleybaynews.co.uk/whitley-bay-roadworks-travel": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official",
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings": "official"
+    },
+    "directness_points": 11.0,
+    "overall_points": 9.9
+   }
+  },
+  {
+   "slug": "metro-normal-since-tuesday-meadow-well-station-shut-thursday-night-coast-road-slips-norham-road-weather",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.41,
+    "reliability": 4.99,
+    "confidence": 0.44,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "itv.com",
+     "metoffice.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/whitley-bay-roadworks-travel": "secondary",
+     "https://www.bbc.com/news/articles/ckd7qleg2lzwo": "established",
+     "https://www.itv.com/news/tyne-tees/2026-11-05/emergency-services-targeted-in-meadow-well-disorder": "established",
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official",
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings": "official"
+    },
+    "directness_points": 7.3,
+    "overall_points": 8.3
+   }
+  },
+  {
+   "slug": "whats-on-friday-to-wednesday-bryan-adams-tribute-stones-story-cullercoats-ukulele-festival-warriors-parkrun",
+   "score": 81,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.43,
+    "reliability": 5.41,
+    "confidence": 0.37,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "facebook.com",
+     "northshields.live",
+     "playhousewhitleybay.co.uk",
+     "whitleybay.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/whats-on/": "secondary",
+     "https://www.playhousewhitleybay.co.uk/events": "organisation",
+     "https://whitleybay.live/events/the-stones-story-cullercoats-crescent-club-2026-11-07": "secondary",
+     "https://northshields.live/events/north-tyneside-ukulele-festival-2026": "secondary",
+     "https://northshields.live/events": "secondary",
+     "https://www.facebook.com/myspanishcity/posts/afternoon-tea-for-two-for-just-50-make-time-for-a-little-treat-at-spanish-city-o/1134599282551690/": "social"
+    },
+    "directness_points": 9.0,
+    "overall_points": 9.0
+   }
+  },
+  {
+   "slug": "north-shields-fc-at-shildon-saturday-3pm-whitley-bay-shildon-postponed-warriors-sunday",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.21,
+    "reliability": 6,
+    "confidence": 0.77,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "express.co.uk",
+     "footballwebpages.co.uk",
+     "mirror.co.uk",
+     "whitleybayfc.com",
+     "whitleybaynews.co.uk",
+     "x.com"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://x.com/NorthShieldsFC/status/2118420589014634724": "social",
+     "https://www.footballwebpages.co.uk/north-shields": "secondary",
+     "https://www.express.co.uk/sport/football/2263162/Covid-cancel-football-match-Whitley-Bay": "established",
+     "https://www.mirror.co.uk/sport/football/news/whitley-bay-covid-shildon-afc-37841475": "established",
+     "https://whitleybayfc.com/": "organisation",
+     "https://whitleybaynews.co.uk/whats-on/": "secondary"
+    },
+    "directness_points": 10.3,
+    "overall_points": 10.0
+   }
+  },
+  {
+   "slug": "north-shields-pupils-sam-fender-john-lewis-christmas-advert-tutti-jewellery-opening-scene",
+   "score": 69,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.19,
+    "reliability": 5.24,
+    "confidence": 0.65,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/music-nightlife-news/john-spence-john-lewis-advert-34854430": "established",
+     "https://www.northumberlandgazette.co.uk/news/people/sam-fender-and-north-shields-pupils-provide-soundtrack-for-john-lewis-christmas-advert-9329490": "established"
+    },
+    "directness_points": 7.0,
+    "overall_points": 8.7
+   }
+  },
+  {
+   "slug": "dates-to-watch-st-marys-island-causeway-decision-12-november-ghost-nightclub-17-november-christmas-market",
+   "score": 91,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.37,
+    "reliability": 6.05,
+    "confidence": 0.74,
+    "task": "task_VrTjkuoVcbCLgWTgrKz2Wv4lAfbkaCS6"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northshields.live",
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk",
+     "placenortheast.co.uk",
+     "planning.org.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 6,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/st-marys-island-causeway-lower-rebuild-call/": "secondary",
+     "https://www.northtyneside.gov.uk/statutory-notices": "official",
+     "https://www.northumberlandgazette.co.uk/news/politics/council/council-investigates-promenade-damage-in-whitley-bay-9332617": "established",
+     "https://www.northtyneside.gov.uk/licensing/alcohol-and-entertainment/current-alcohol-and-entertainment-applications/ghost-nightclub": "official",
+     "https://whitleybaynews.co.uk/news": "secondary",
+     "https://docs.planning.org.uk/20260918/222/TL74K6BHI3Q00/uxztvsypwnn892uv.pdf": "secondary",
+     "https://www.placenortheast.co.uk/amethyst-proposes-homes-next-to-tynemouth-station": "established",
+     "https://www.northtyneside.gov.uk/statutory-notices/north-shields-christmas-market-northumberland-square-north-shields": "official",
+     "https://northshields.live/events/north-shields-christmas-market-dec-2026": "secondary"
+    },
+    "directness_points": 10.6,
+    "overall_points": 10.1
+   }
+  }
+ ]
+}

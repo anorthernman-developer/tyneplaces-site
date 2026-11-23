@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.netlify/
+.hallmark/
+*.log
+newsletter/
+research/
+system-prompt.*

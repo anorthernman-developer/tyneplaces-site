@@ -1,0 +1,262 @@
+{
+ "edition": "2026-10-30",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "coast-metro-back-monday-tyne-bridge-reopens-5am",
+   "score": 91,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.77,
+    "reliability": 6.96,
+    "confidence": 0.58,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "newcastle.gov.uk",
+     "nexus.org.uk",
+     "travelnortheast.uk",
+     "tynemouth.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/metros-yellow-line-to-undergo-major-renewal-work/": "official",
+     "https://whitleybaynews.co.uk/whitley-bay-metro-closure-24-october-1-november/": "secondary",
+     "https://new.newcastle.gov.uk/news/2026/people-advised-plan-ahead-10-day-tyne-bridge-full-closure": "official",
+     "https://tynemouth.live/events/tynemouth-station-market-oct-31": "secondary",
+     "https://www.travelnortheast.uk/": "organisation"
+    },
+    "directness_points": 9.6,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "common-ground-beacon-centre-30-traders-november",
+   "score": 73,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.93,
+    "reliability": 6.09,
+    "confidence": 0.7,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "ilovenorthshields.com",
+     "instagram.com"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/former-wilko-store-north-shields-34749115": "established",
+     "https://ilovenorthshields.com/beacon-centre-indoor-market-north-shields/": "secondary",
+     "https://www.instagram.com/p/DesAD2WOAlx": "social",
+     "https://www.instagram.com/commongroundns/p/DfEb2bHNqBo/": "social",
+     "https://www.instagram.com/commongroundns/p/DfAfGxlDbEa/": "social"
+    },
+    "directness_points": 9.9,
+    "overall_points": 10.2
+   }
+  },
+  {
+   "slug": "dolphin-tynemouth-relaunch-king-edward-road",
+   "score": 79,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.88,
+    "reliability": 6.3,
+    "confidence": 0.68,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "hospitalityandcateringnews.com",
+     "thedolphintynemouth.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/historic-tynemouth-pub-heart-community-34836683": "established",
+     "https://www.hospitalityandcateringnews.com/2026/08/tynemouth-community-pub-reopens-following-168877-refurbishment/": "secondary",
+     "https://thedolphintynemouth.co.uk/": "organisation"
+    },
+    "directness_points": 9.8,
+    "overall_points": 10.5
+   }
+  },
+  {
+   "slug": "6-nile-street-taxi-office-cafe-restaurant-plan",
+   "score": 80,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.08,
+    "reliability": 6.69,
+    "confidence": 0.74,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "facebook.com",
+     "northtyneside.gov.uk",
+     "planningsignal.co.uk",
+     "towncrierapp.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 14,
+    "recency_points": 6,
+    "source_types": {
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?keyVal=TN022HBHJ8900&activeTab=documents": "official",
+     "https://www.planningsignal.co.uk/planning-application/north-tyneside/26-01445-ful": "secondary",
+     "https://towncrierapp.uk/planning/north-tyneside/tynemouth": "social",
+     "https://www.facebook.com/rookmatthewssayercommercial/posts/6-nile-street-north-shields-north-tyneside-ne29-0be-double-fronted-three-storey-/1220400880078124/": "social",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-council-launches-last-34797559": "established"
+    },
+    "directness_points": 11.8,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "school-keep-clear-ballast-hill-road-double-yellows-north-shields",
+   "score": 73,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.01,
+    "reliability": 7.58,
+    "confidence": 0.8,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 8,
+    "recency_points": 6,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?ID=631": "official",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?ID=629": "official",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?ID=630": "official",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?ID=622": "official"
+    },
+    "directness_points": 13.3,
+    "overall_points": 12.6
+   }
+  },
+  {
+   "slug": "halloween-weekend-forecast-fine-saturday-links-fireworks",
+   "score": 94,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.28,
+    "reliability": 7.34,
+    "confidence": 0.55,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "tynemouth.live",
+     "visitnorthtyneside.com",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official",
+     "https://www.visitnorthtyneside.com/events/event/north-tyneside-fireworks-display/": "organisation",
+     "https://tynemouth.live/events/halloween-maze-and-pumpkin-trail-2026-10-24": "secondary",
+     "https://whitleybay.live/events/wbmtc-we-will-rock-you-2026": "secondary"
+    },
+    "directness_points": 12.1,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "mayors-opportunity-fund-7500-grants-9-november",
+   "score": 80,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.89,
+    "reliability": 7,
+    "confidence": 0.59,
+    "task": "task_VLGf3lmEmTHp1QB1yJWFbdVcYtTOcDjn"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "communityfoundation.org.uk",
+     "northeast-ca.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 14,
+    "recency_points": 6,
+    "source_types": {
+     "https://www.northeast-ca.gov.uk/mayors-opportunity-fund": "official",
+     "https://www.communityfoundation.org.uk/grants/the-mayors-opportunity-fund/": "organisation",
+     "https://whitleybaynews.co.uk/mayors-opportunity-fund-cost-of-living-grants/": "secondary"
+    },
+    "directness_points": 11.5,
+    "overall_points": 11.7
+   }
+  }
+ ]
+}

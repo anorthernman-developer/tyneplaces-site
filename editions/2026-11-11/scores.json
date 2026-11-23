@@ -1,0 +1,320 @@
+{
+ "edition": "2026-11-11",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-arrests-reach-21-councillors-call-for-urgent-update-security-sub-committee-17-november",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.23,
+    "reliability": 7.34,
+    "confidence": 0.73,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumbria.police.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/four-more-suspects-held-over-34890313": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-council-34892629": "established",
+     "https://www.northumbria.police.uk/news/northumbria/news/north-and-south-tyneside/investigation-into-disorder-on-bonfire-night-in-the-meadow-well": "official"
+    },
+    "directness_points": 10.4,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "armistice-day-today-11am-silence-wor-vera-remembrance-night-cullercoats-free-buses-for-veterans",
+   "score": 89,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.21,
+    "reliability": 6.78,
+    "confidence": 0.64,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "facebook.com",
+     "gonortheast.co.uk",
+     "northtyneside.gov.uk",
+     "whitleybay.live"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/remembrance-events-north-tyneside-2026": "official",
+     "https://whitleybay.live/events/wor-vera-remembrance-night-cullercoats-crescent-club-2026-11-11": "secondary",
+     "https://www.gonortheast.co.uk/remembrance-free-travel": "secondary",
+     "https://www.facebook.com/NTCouncilTeam/posts/remembrance-day-across-north-tyneside-%EF%B8%8Fyesterday-we-came-together-to-honour-and-/1629180635912684": "social"
+    },
+    "directness_points": 12.0,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "local-plan-consultation-closes-tomorrow-thursday-12-november-tynemouth-station-homes-causeway-decision",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.74,
+    "reliability": 6.37,
+    "confidence": 0.71,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://haveyoursay.northtyneside.gov.uk/publication-draft-local-plan/widgets/159410/key_dates": "official",
+     "https://www.northtyneside.gov.uk/residents/planning/planning-policy/planning-policy-timetable-and-consultation-guidance": "official",
+     "https://whitleybaynews.co.uk/tynemouth-station-46-homes-plan": "secondary"
+    },
+    "directness_points": 11.2,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "alwinton-avenue-preston-grange-house-fire-one-taken-to-hospital-cause-under-investigation",
+   "score": 61,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.14,
+    "reliability": 4.1,
+    "confidence": 0.13,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-shields-home-damaged-fire-34887390": "established"
+    },
+    "directness_points": 6.9,
+    "overall_points": 6.8
+   }
+  },
+  {
+   "slug": "preston-grange-primary-parents-crowdfund-school-trip-rising-sun-transport-costs",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.3,
+    "reliability": 6.12,
+    "confidence": 0.54,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "http://www.bbc.co.uk/news/articles/cx4g1gn76l10o": "established"
+    },
+    "directness_points": 7.2,
+    "overall_points": 10.2
+   }
+  },
+  {
+   "slug": "the-little-fishy-north-shields-mobile-chippy-national-fish-and-chip-awards-2027-top-three",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.36,
+    "reliability": 6.11,
+    "confidence": 0.6,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "facebook.com",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/lifestyle/food-and-drink/north-shields-mobile-chippy-on-highway-to-success-at-this-years-national-fish-chip-awards-9342118": "established",
+     "https://www.facebook.com/Nfffleeds/posts/-three-mobile-chippies-on-the-road-to-success-the-national-fish-chip-awards-2027/2030695611708821/": "social"
+    },
+    "directness_points": 8.9,
+    "overall_points": 10.2
+   }
+  },
+  {
+   "slug": "coach-lane-quaker-cemetery-north-shields-teeth-study-volcanic-eruptions-rickets-vitamin-d",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.81,
+    "reliability": 7.65,
+    "confidence": 0.73,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "frontiersin.org"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.frontiersin.org/news/2026/11/05/centuries-old-cemetery-scientists-identify-climate-shocks-industrial-revolution-disease": "official",
+     "https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2026.1909791/full": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/teeth-buried-north-shields-cemetery-34879278": "established"
+    },
+    "directness_points": 11.3,
+    "overall_points": 12.8
+   }
+  },
+  {
+   "slug": "metro-severe-delays-tuesday-failed-train-depot-nexus-apology-frosty-nights-road-safety-week",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.16,
+    "reliability": 6.66,
+    "confidence": 0.77,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "metoffice.gov.uk",
+     "whitleybaynews.co.uk",
+     "x.com"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/nexus-issues-statement-after-metro-34889916": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/tyne-wear-metro-severe-delays-34887968": "established",
+     "https://x.com/My_Metro/status/2120379010022531440": "social",
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official",
+     "https://weather.metoffice.gov.uk/forecast/gcycp60td": "official",
+     "https://whitleybaynews.co.uk/neas-road-collisions-october-rise/": "secondary"
+    },
+    "directness_points": 10.3,
+    "overall_points": 11.1
+   }
+  },
+  {
+   "slug": "whats-on-this-week-madonna-show-free-convention-cullercoats-alternative-market-spanish-city-tree-switch-on-northburn-pop-up",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.96,
+    "reliability": 6.14,
+    "confidence": 0.57,
+    "task": "task_Tdy502YnldZhJRUUWIW8XghBE1kUI1hw"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "blyth.live",
+     "eventslist.co.uk",
+     "facebook.com",
+     "playhousewhitleybay.co.uk",
+     "whitleybay.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.playhousewhitleybay.co.uk/events/event-timings": "organisation",
+     "https://whitleybaynews.co.uk/whats-on": "secondary",
+     "https://blyth.live/events/free-convention-40th-anniversary-cullercoats-crescent-club-2026-11-13": "secondary",
+     "https://eventslist.co.uk/sunderland/events/alternative-market-masonic-hall-north-shields-2026-11-15": "secondary",
+     "https://whitleybay.live/events/christmas-tree-switch-on-spanish-city-2026-11-15": "secondary",
+     "https://www.facebook.com/NorthburnHF/posts/-the-countdown-is-on-next-tuesday-17th-november-we-will-be-opening-the-doors-to-/1127861263189703/": "social"
+    },
+    "directness_points": 9.9,
+    "overall_points": 10.2
+   }
+  }
+ ]
+}

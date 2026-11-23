@@ -1,0 +1,239 @@
+{
+ "edition": "2026-11-13",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-locals-fear-outsiders-joined-bonfire-night-disorder-heron-foods-opening-delayed-sub-committee-tuesday",
+   "score": 64,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.38,
+    "reliability": 5.94,
+    "confidence": 0.72,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/fears-yobs-travelled-across-tyneside-34902781": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-council-34892629": "established"
+    },
+    "directness_points": 7.3,
+    "overall_points": 9.9
+   }
+  },
+  {
+   "slug": "whitley-bay-promenade-ramp-closed-for-foreseeable-future-no-repair-timescale-councillor-calls-it-top-priority",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.85,
+    "reliability": 6.79,
+    "confidence": 0.69,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-promenade-collpase-council-34904393": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-promenade-council-damage-34858313": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-st-marys-island-34831302": "established"
+    },
+    "directness_points": 8.1,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "a19-southbound-closed-nearly-12-hours-after-lorry-fire-and-fuel-spill-near-moor-farm",
+   "score": 72,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.17,
+    "reliability": 6.88,
+    "confidence": 0.8,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/a19-reopens-nearly-12-hours-34899253": "established",
+     "https://www.northumberlandgazette.co.uk/news/transport/lorry-fire-and-fuel-spillage-in-north-tyneside-cause-a19-closure-and-traffic-delays-9345077": "established"
+    },
+    "directness_points": 7.0,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "council-awaits-specialist-advice-on-dbs-checks-for-north-tyneside-councillors",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.21,
+    "reliability": 6.44,
+    "confidence": 0.56,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/dbs-north-tyneside-council-councillors-34897762": "established"
+    },
+    "directness_points": 7.0,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "mayor-visits-3t-north-shields-training-centre-apprenticeships-skills-bootcamps-offshore-wind",
+   "score": 68,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.73,
+    "reliability": 3.82,
+    "confidence": 0.46,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "3tglobal.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.3tglobal.com/news/general/elected-mayor-of-north-tyneside-visits-3t-to-discuss-skills-and-employment-opportunities/": "organisation",
+     "https://www.3tglobal.com/training-services/courses/": "organisation"
+    },
+    "directness_points": 12.9,
+    "overall_points": 6.4
+   }
+  },
+  {
+   "slug": "cold-crisp-friday-frost-tonight-rain-sunday-afternoon-north-east-not-under-cold-health-alert",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.86,
+    "reliability": 7.31,
+    "confidence": 0.52,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "metoffice.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/forecast/gcybzn3us?new-design=false": "official",
+     "https://www.chroniclelive.co.uk/news/uk-news/uk-cold-snap-arrives-week-34901645": "established"
+    },
+    "directness_points": 11.4,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "this-weekend-abba-twice-tonight-tynemouth-station-market-showaddywaddy-spanish-city-tree-switch-on-sunday",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.82,
+    "reliability": 6.6,
+    "confidence": 0.49,
+    "task": "task_YbzWyJej4l3Vub14J6OiVXj3Oq23Za55"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "playhousewhitleybay.co.uk",
+     "spanishcity.co.uk",
+     "whitleybay.live",
+     "whitleybayfc.com"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://spanishcity.co.uk/christmas-tree-switch-on/": "organisation",
+     "https://whitleybay.live/whats-on-this-weekend": "secondary",
+     "https://whitleybay.live/events/tynemouth-station-market-2026-11-14": "secondary",
+     "https://whitleybay.live/events/gimme-gimme-gimme-exchange-2026-11-13": "secondary",
+     "https://www.playhousewhitleybay.co.uk/events/showaddywaddy-2026/": "organisation",
+     "https://whitleybayfc.com/page/115/": "organisation"
+    },
+    "directness_points": 9.7,
+    "overall_points": 11.0
+   }
+  }
+ ]
+}

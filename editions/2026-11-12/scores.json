@@ -1,0 +1,319 @@
+{
+ "edition": "2026-11-12",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "local-plan-consultation-closes-today-tynemouth-station-homes-register-shows-comments-to-23-november",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 7.61,
+    "reliability": 7.74,
+    "confidence": 0.83,
+    "input_tokens": 1329,
+    "task": "task_vuonE7hHI6ivRPE6QFXR1YOIr4XS9HrS"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://haveyoursay.northtyneside.gov.uk/publication-draft-local-plan/widgets/159410/key_dates": "official",
+     "https://www.northtyneside.gov.uk/residents/planning/planning-policy/planning-policy-timetable-and-consultation-guidance": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=details&keyVal=TMHTJWBHIV800": "official",
+     "https://whitleybaynews.co.uk/tynemouth-station-46-homes-plan": "secondary"
+    },
+    "directness_points": 12.7,
+    "overall_points": 12.9
+   }
+  },
+  {
+   "slug": "seven-arrested-dawn-drug-raids-north-shields-tynemouth-whitley-bay-class-a-supply",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.89,
+    "reliability": 6.19,
+    "confidence": 0.75,
+    "input_tokens": 927,
+    "task": "task_34rVgGAQ6VLq7s2prn6KGcmVb5i9JvIR"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/seven-people-arrested-north-tyneside-34896158": "established"
+    },
+    "directness_points": 8.2,
+    "overall_points": 10.3
+   }
+  },
+  {
+   "slug": "high-borrans-mayor-points-to-100000-outdoor-education-fund-after-preston-grange-trip-crowdfund",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.61,
+    "reliability": 6.35,
+    "confidence": 0.71,
+    "input_tokens": 1154,
+    "task": "task_IjrRU95t6QhndBCLfGI8hpmojQQAg5E3"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/high-borrans-school-trips-fund-34896891": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/school-trips-crowd-fund-tyneside-34892525": "established"
+    },
+    "directness_points": 7.7,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "hinnies-whitley-bay-north-tyneside-business-awards-finalist-enterprise-week-16-20-november-free-sessions",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.89,
+    "reliability": 7,
+    "confidence": 0.72,
+    "input_tokens": 1199,
+    "task": "task_QOvzLePC2D4lNdTvi4CkSLIpDual1cKz"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "businessnorthtyneside.co.uk",
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/hinnies-north-tyneside-business-awards-finalist/": "secondary",
+     "https://www.northtyneside.gov.uk/news/2026/enterprise-week-returns-north-tyneside": "official",
+     "https://businessnorthtyneside.co.uk/": "organisation"
+    },
+    "directness_points": 9.8,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "northumbria-police-and-crime-plan-refresh-e-bikes-street-drinking-coastal-seasonal-operations",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.88,
+    "reliability": 7.52,
+    "confidence": 0.61,
+    "input_tokens": 1178,
+    "task": "task_p5UAeXUA5AAESmOaGKmM5lV0pqzDWgsV"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumbria-pcc.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://northumbria-pcc.gov.uk/v3/wp-content/uploads/2026/11/7144-Plan-Refresh-2026-WEBSITE.pdf": "official",
+     "https://whitleybaynews.co.uk/northumbria-police-crime-plan-refresh/": "secondary",
+     "https://www.chroniclelive.co.uk/news/north-east-news/helping-women-not-reoffend-one-34898390": "established"
+    },
+    "directness_points": 11.5,
+    "overall_points": 12.5
+   }
+  },
+  {
+   "slug": "senior-cup-exits-whitley-bay-lose-2-0-to-blyth-town-north-shields-out-on-penalties-to-morpeth-saturday-fixtures",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 7.32,
+    "reliability": 6.75,
+    "confidence": 0.66,
+    "input_tokens": 1234,
+    "task": "task_QeuKbd8T17s4lKHkwYgrjYV4v6dBXJbh"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "footballwebpages.co.uk",
+     "northshieldsfc.co.uk",
+     "whitleybayfc.com",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.footballwebpages.co.uk/match/2026-2027/northumberland-senior-cup/whitley-bay/blyth-town/596756": "secondary",
+     "https://whitleybayfc.com/fixtures/": "organisation",
+     "https://northshieldsfc.co.uk/ten-man-shields-exit-northumberland-senior-cup-on-penalties/": "organisation",
+     "https://whitleywarriors.net/fixtures/2026-11-08-paisley-pirates/": "organisation"
+    },
+    "directness_points": 12.2,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "royal-northern-sinfonia-candlelit-nordic-strings-st-georges-church-cullercoats-3-december",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.16,
+    "reliability": 6.92,
+    "confidence": 0.61,
+    "input_tokens": 1042,
+    "task": "task_N9NHjQBaiWO3wuAOr2q4gDzFyUOuxEG6"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "theglasshouseicm.org",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/cullercoats-royal-northern-sinfonia-winter-tour/": "secondary",
+     "https://theglasshouseicm.org/whats-on/royal-northern-sinfonia-winter-tour-2026/": "organisation"
+    },
+    "directness_points": 10.3,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "this-weekend-free-convention-abba-kaiser-chiefs-tickets-parkrun-spanish-city-tree-switch-on-sunny-then-rain-sunday",
+   "score": 89,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.17,
+    "reliability": 6.51,
+    "confidence": 0.39,
+    "input_tokens": 1453,
+    "task": "task_vhTOsWc6URzb3tgO7Z4vKOrMUdcKIzQ3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "blyth.live",
+     "eventslist.co.uk",
+     "metoffice.gov.uk",
+     "whitleybay.live",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/whats-on-whitley-bay-this-month/": "secondary",
+     "https://blyth.live/events/free-convention-40th-anniversary-cullercoats-crescent-club-2026-11-13": "secondary",
+     "https://eventslist.co.uk/sunderland/events/alternative-market-masonic-hall-north-shields-2026-11-15": "secondary",
+     "https://whitleybay.live/events/christmas-tree-switch-on-spanish-city-2026-11-15": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official"
+    },
+    "directness_points": 8.6,
+    "overall_points": 10.8
+   }
+  },
+  {
+   "slug": "follow-ups-meadow-well-sub-committee-tuesday-no-new-arrests-reported-causeway-decision-promenade-closure",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.13,
+    "reliability": 6.78,
+    "confidence": 0.59,
+    "input_tokens": 1290,
+    "task": "task_LWa5m9KSiNqgFdM6ZrlYgVb2eulnzLQX"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumbria.police.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/four-more-suspects-held-over-34890313": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-council-34892629": "established",
+     "https://www.northumbria.police.uk/news/northumbria/news/north-and-south-tyneside/investigation-into-disorder-on-bonfire-night-in-the-meadow-well": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-st-marys-island-34831302": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-promenade-council-damage-34858313": "established"
+    },
+    "directness_points": 8.5,
+    "overall_points": 11.3
+   }
+  }
+ ]
+}

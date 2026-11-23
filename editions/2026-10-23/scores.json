@@ -1,0 +1,337 @@
+{
+ "edition": "2026-10-23",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "storm-boelo-yellow-wind-warning-coast",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.92,
+    "reliability": 7.21,
+    "confidence": 0.77,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "facebook.com",
+     "gov.uk",
+     "metoffice.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings/gcybzn3us": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/storm-boelo-hit-north-east-34801127": "established",
+     "https://www.chroniclelive.co.uk/news/uk-news/uk-storms-live-updates-events-34801842": "established",
+     "https://www.facebook.com/STynesideCouncil/posts/yellow-weather-waring-for-north-east-england-expected-between-1800-on-saturday-2/1423134456665985/": "social",
+     "https://www.gov.uk/when-do-the-clocks-change": "official"
+    },
+    "directness_points": 11.5,
+    "overall_points": 12.0
+   }
+  },
+  {
+   "slug": "tyne-bridge-closure-metro-coast-line-weekend",
+   "score": 93,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.39,
+    "reliability": 7.23,
+    "confidence": 0.65,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "newcastle.gov.uk",
+     "nexus.org.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://new.newcastle.gov.uk/news/2026/people-advised-plan-ahead-10-day-tyne-bridge-full-closure": "official",
+     "https://www.bbc.co.uk/news/articles/cqzjxp3v9rpmo": "established",
+     "https://whitleybaynews.co.uk/whitley-bay-metro-closure-24-october-1-november/": "secondary",
+     "https://nexus.org.uk/news-media-hub/news/metros-yellow-line-to-undergo-major-renewal-work/": "official"
+    },
+    "directness_points": 10.6,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "nurdles-wash-up-again-fish-quay-sands-whitley-bay",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.54,
+    "reliability": 4.57,
+    "confidence": 0.3,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "instagram.com",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.instagram.com/p/DeyoKwFiNsK/": "social",
+     "https://www.northtyneside.gov.uk/plastic-pellets-beaches-nurdles": "official"
+    },
+    "directness_points": 10.9,
+    "overall_points": 7.6
+   }
+  },
+  {
+   "slug": "north-tyneside-claimant-count-september-coast-wards",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.94,
+    "reliability": 6.76,
+    "confidence": 0.67,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "nomisweb.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/north-tyneside-claimant-count-september-2026/": "secondary",
+     "https://www.nomisweb.co.uk/sources/cc": "official"
+    },
+    "directness_points": 9.9,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "vicarage-street-fire-meter-bypass-sentence",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.51,
+    "reliability": 6.08,
+    "confidence": 0.7,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-shields-man-sentenced-bypassing-34800637": "established"
+    },
+    "directness_points": 7.5,
+    "overall_points": 10.1
+   }
+  },
+  {
+   "slug": "geordie-buoy-fish-quay-opening-4-december",
+   "score": 41,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.07,
+    "reliability": 3.29,
+    "confidence": 0,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "social",
+    "type_label": "social media only",
+    "type_points": 6,
+    "publishers": [
+     "facebook.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.facebook.com/Cath4Preston/posts/the-geordie-buoy-has-an-opening-date-a-new-addition-to-the-fish-quay-is-coming-s/1747973260669643/": "social"
+    },
+    "directness_points": 8.5,
+    "overall_points": 5.5
+   }
+  },
+  {
+   "slug": "veterans-at-ease-whitley-bay-reopens-31-october",
+   "score": 49,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.91,
+    "reliability": 5.06,
+    "confidence": 0.5,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "social",
+    "type_label": "social media only",
+    "type_points": 6,
+    "publishers": [
+     "facebook.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.facebook.com/veteransateasesouthshields/posts/whitley-bay-is-back-the-rumours-are-true-we-are-reopening-soon-in-whitley-bay-wi/1135604288995702/": "social"
+    },
+    "directness_points": 13.2,
+    "overall_points": 8.4
+   }
+  },
+  {
+   "slug": "fishermens-heritage-project-auction-low-lights-tavern",
+   "score": 71,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.28,
+    "reliability": 5.88,
+    "confidence": 0.51,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "facebook.com",
+     "nsfhp.org"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.facebook.com/thelowlightstavern/posts/please-share-if-you-are-able-to-in-support-of-nsfhp-auction-28th-october-wed-7-p/1720713496327566/": "social",
+     "https://nsfhp.org/projects": "organisation"
+    },
+    "directness_points": 12.1,
+    "overall_points": 9.8
+   }
+  },
+  {
+   "slug": "tynemouth-vlb-halloween-quiz-family-bingo",
+   "score": 50,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.29,
+    "reliability": 5.62,
+    "confidence": 0.65,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "social",
+    "type_label": "social media only",
+    "type_points": 6,
+    "publishers": [
+     "facebook.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.facebook.com/TynemouthVLB/posts/fundraising-quiz-and-bingo-nights-at-tynemouth-social-clubwed-like-to-extend-our/1433251932307842/": "social"
+    },
+    "directness_points": 13.8,
+    "overall_points": 9.4
+   }
+  },
+  {
+   "slug": "whitley-bay-fc-late-defeat-newton-aycliffe",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.84,
+    "reliability": 6.97,
+    "confidence": 0.64,
+    "task": "task_Cq4aGzpDQW2sZxBXt3r7zJwQMIcRplrM"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "facebook.com",
+     "whitleybayfc.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybayfc.com/bay-beaten-by-last-minute-goal-at-aycliffe/": "organisation",
+     "https://www.facebook.com/whitleybayfc/posts/%F0%9D%97%A5%F0%9D%97%98%F0%9D%97%A6%F0%9D%97%98%F0%9D%97%A5%F0%9D%97%A9%F0%9D%97%98%F0%9D%97%A6-%F0%9D%97%94%F0%9D%97%A7-%F0%9D%97%9B%F0%9D%97%9C%F0%9D%97%9F%F0%9D%97%9F%F0%9D%97%9B%F0%9D%97%98%F0%9D%97%94%F0%9D%97%97%F0%9D%97%A6-with-no-game-for-the-first-team-this-weekend-we-have-somet/1736006641858702": "social"
+    },
+    "directness_points": 13.1,
+    "overall_points": 11.6
+   }
+  }
+ ]
+}

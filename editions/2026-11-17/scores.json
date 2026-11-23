@@ -1,0 +1,257 @@
+{
+ "edition": "2026-11-17",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "meadow-well-arrests-reach-24-two-face-no-further-action-secure-sub-committee-meets-tonight",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.74,
+    "reliability": 6.89,
+    "confidence": 0.8,
+    "input_tokens": 1400,
+    "task": "task_qXeZJFJ56uGDTMTeRXGoyBqeUYL7X6ug"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-violent-34917220": "established",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?CId=272&MId=1924&Ver=4": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/meadow-well-bonfire-night-council-34892629": "established",
+     "https://www.bbc.com/news/articles/cq5y133rn9p4o": "established"
+    },
+    "directness_points": 9.6,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "wet-wintry-tuesday-heavy-rain-on-the-coast-snow-warning-inland-hills-road-safety-week",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.92,
+    "reliability": 7.29,
+    "confidence": 0.71,
+    "input_tokens": 1369,
+    "task": "task_bMEBBzTeOlrVMzaWvGDSkk4ox0Zl6ZrA"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "metoffice.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/forecast/gcybzn3us": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/full-list-north-east-areas-34916759": "established",
+     "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/snow-warning-in-force-as-unsettled-weather-continues-": "official",
+     "https://www.whitleybaynews.co.uk/road-safety-week-winter-driving-advice/": "secondary"
+    },
+    "directness_points": 11.5,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "tynemouth-priory-monks-stone-pigs-head-legend-headless-monk-christmas-eve",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.4,
+    "reliability": 6.97,
+    "confidence": 0.7,
+    "input_tokens": 1383,
+    "task": "task_P0dZVeyfV7VjU1ZjyOYUl5B58M2X0NXq"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "english-heritage.org.uk",
+     "ncl.ac.uk",
+     "newcastle.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://sitelines.newcastle.gov.uk/SMR/102": "official",
+     "https://co-curate.ncl.ac.uk/story-of-the-monks-stone/": "secondary",
+     "https://www.whitleybaynews.co.uk/monks-stone-christmas-eve-ghost/": "secondary",
+     "https://www.english-heritage.org.uk/visit/places/tynemouth-priory-and-castle/prices-and-opening-times/": "official"
+    },
+    "directness_points": 10.7,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "weekend-sport-whitley-bay-1-2-penrith-warriors-edge-aberdeen-2-1-kirkcaldy-saturday",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 7.73,
+    "reliability": 6.31,
+    "confidence": 0.75,
+    "input_tokens": 1247,
+    "task": "task_QMhEzXXz66pMSs7JnwUOcvfXEqsFMwPw"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "instagram.com",
+     "whitleybayfc.com",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://whitleybayfc.com/bay-pay-the-price-for-another-bad-start/": "organisation",
+     "https://whitleybayfc.com/barry-rizza-we-cant-be-giving-teams-2-0-starts/": "organisation",
+     "https://www.instagram.com/p/DfvAN-Onzmo": "social",
+     "https://www.whitleywarriors.net/": "organisation"
+    },
+    "directness_points": 12.9,
+    "overall_points": 10.5
+   }
+  },
+  {
+   "slug": "north-tyneside-has-45-percent-of-council-art-collection-on-display-bbc-figures-show",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 4.91,
+    "reliability": 6.8,
+    "confidence": 0.63,
+    "input_tokens": 970,
+    "task": "task_CJ3yQ6izdOomMdJSzhRtCTIMJXUjosjh"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.com/news/articles/c6wy4lv32r70o": "established"
+    },
+    "directness_points": 8.2,
+    "overall_points": 11.3
+   }
+  },
+  {
+   "slug": "real-christmas-trees-for-the-coast-2026-prices-delivery-broomhall-opens-26-november",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 5.7,
+    "reliability": 5.71,
+    "confidence": 0.37,
+    "input_tokens": 1226,
+    "task": "task_yIr9PPuqKJFPqDoMKsYW5wIfNl4HrpaX"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "broomhallchristmastrees.com",
+     "cowellsgc.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/christmas-trees-near-whitley-bay/": "secondary",
+     "https://www.cowellsgc.co.uk/christmas/fresh-christmas-trees": "organisation",
+     "https://broomhallchristmastrees.com/": "organisation"
+    },
+    "directness_points": 9.5,
+    "overall_points": 9.5
+   }
+  },
+  {
+   "slug": "this-week-ghost-nightclub-comments-close-today-keegans-entertainers-business-awards-caffreys-at-the-greenhouse",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "directness": 6.2,
+    "reliability": 6.08,
+    "confidence": 0.57,
+    "input_tokens": 1439,
+    "task": "task_RzlJjGYZsQ6Wht7QUEkzutUyF7FinlO5"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "playhousewhitleybay.co.uk",
+     "publicnoticeportal.uk",
+     "tynemouthpark.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/sites/default/files/2026-10/Ghost%20Nightclub%20Public%20Notice.odt": "official",
+     "https://www.northtyneside.gov.uk/news/2026/enterprise-week-returns-north-tyneside": "official",
+     "https://publicnoticeportal.uk/notice/alcohol-and-licensing/6ae9abb7d25d0ec9591dab9f": "official",
+     "https://www.playhousewhitleybay.co.uk/events/all": "organisation",
+     "https://www.tynemouthpark.com/events/an-evening-with-paul-phil-caffrey/": "organisation",
+     "https://whitleybaynews.co.uk/whats-on/": "secondary"
+    },
+    "directness_points": 10.3,
+    "overall_points": 10.1
+   }
+  }
+ ]
+}
