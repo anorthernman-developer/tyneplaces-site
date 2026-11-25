@@ -1,0 +1,260 @@
+{
+ "edition": "2026-11-25",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "metro-every-10-minutes-on-the-coast-from-13-december-saturday-early-trains-cut-to-every-20",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.49,
+    "reliability": 7.24,
+    "confidence": 0.58,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "nexus.org.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/metro-10-minute-weekday-frequency-arrives-from-december-as-part-of-timetable-improvements/": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/tyne-wear-metro-timetable-cut-34955687": "established",
+     "https://nexus.org.uk/news-media-hub/news/all-46-new-metro-trains-now-officially-handed-over-for-service/": "official"
+    },
+    "directness_points": 10.8,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "cabinet-backs-finance-resilience-plan-14m-deficit-warning-budget-proposals-and-4-5-percent-rent-rise-30-november",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.37,
+    "reliability": 7.01,
+    "confidence": 0.76,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/hopes-new-plan-safeguard-north-34960733": "established",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=1892": "official",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=2162": "official"
+    },
+    "directness_points": 10.6,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "havana-six-flats-comments-close-thursday-longsands-lifeguard-buildings-demolition-saville-street-west-10-flats",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.44,
+    "reliability": 5.81,
+    "confidence": 0.64,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "planningsignal.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/cqy7r03n38zlo": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/iconic-nightclub-burger-king-transformations-34942786": "established",
+     "https://www.planningsignal.co.uk/planning-application/north-tyneside/26-01518-ful": "secondary",
+     "https://www.planningsignal.co.uk/planning-application/north-tyneside/26-01584-fuldem": "secondary",
+     "https://whitleybaynews.co.uk/north-tyneside-planning-applications-week-16-november/": "secondary"
+    },
+    "directness_points": 10.7,
+    "overall_points": 9.7
+   }
+  },
+  {
+   "slug": "nurdles-very-high-at-whitley-bay-and-fish-quay-volunteers-say-response-group-denies-clean-up-scaled-back",
+   "score": 70,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.31,
+    "reliability": 4.96,
+    "confidence": 0.52,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "inyourarea.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/nurdle-volunteers-warn-north-east-34959928": "established",
+     "https://communities.inyourarea.co.uk/thejournal/nurdles-return-angers-beach-voluteers/": "organisation"
+    },
+    "directness_points": 7.2,
+    "overall_points": 8.3
+   }
+  },
+  {
+   "slug": "whitley-bay-man-jailed-27-months-for-vinted-messages-breaching-restraining-order",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.59,
+    "reliability": 7.5,
+    "confidence": 0.63,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk",
+     "northumbria.police.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumbria.police.uk/news/northumbria/news/convictions-and-sentencings/man-jailed-for-breaching-restraining-order-using-vinted/": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-man-who-harassed-34953269": "established",
+     "https://www.northumberlandgazette.co.uk/news/harassment-9368652": "established"
+    },
+    "directness_points": 9.3,
+    "overall_points": 12.5
+   }
+  },
+  {
+   "slug": "weekend-sport-penrith-1-1-north-shields-whitley-bay-frozen-off-warriors-12-5-kilmarnock",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.11,
+    "reliability": 6.06,
+    "confidence": 0.71,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "cumbriacrack.com",
+     "siha-uk.co.uk",
+     "thefa.com",
+     "whitleybayfc.com"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://cumbriacrack.com/2026/11/23/danny-grainger-praises-north-shields-test-after-penrith-share-points/": "secondary",
+     "https://siha-uk.co.uk/event/20483/": "organisation",
+     "https://whitleybayfc.com/": "organisation",
+     "https://www.thefa.com/news/2026/nov/02/fa-vase-third-round-proper-draw-20260211": "official"
+    },
+    "directness_points": 10.2,
+    "overall_points": 10.1
+   }
+  },
+  {
+   "slug": "week-ahead-full-council-thursday-something-sweet-opens-mouth-of-the-tyne-tickets-sleet-showers-friday",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.35,
+    "reliability": 5.96,
+    "confidence": 0.72,
+    "task": "task_zLdnyjUTslI5qlt2vHtJjmXqnw1R2j5t"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bdaily.co.uk",
+     "chroniclelive.co.uk",
+     "linkedin.com",
+     "metoffice.gov.uk",
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 6,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=1880": "official",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=2169": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/green-party-calls-third-north-34887192": "established",
+     "https://www.linkedin.com/posts/shop-something-sweet_we-finally-have-an-opening-date-261126-activity-7527032578952830976-41lB": "organisation",
+     "https://bdaily.co.uk/articles/2026/11/23/sweet-new-venture-set-to-treat-whitley-bay": "organisation",
+     "https://www.chroniclelive.co.uk/whats-on/music-nightlife-news/mouth-tyne-confirm-incredible-friday-34959123": "established",
+     "https://whitleybaynews.co.uk/whats-on/": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/gcybzn3us": "official"
+    },
+    "directness_points": 10.6,
+    "overall_points": 9.9
+   }
+  }
+ ]
+}
