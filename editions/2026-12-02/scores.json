@@ -1,0 +1,288 @@
+{
+ "edition": "2026-12-02",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "st-marys-island-causeway-revised-plans-boulders-dropped-comments-to-15-december",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": null,
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TL74K6BHI3Q00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TL74K6BHI3Q00": "official",
+     "https://whitleybaynews.co.uk/st-marys-island-causeway-natural-england-more-information/": "secondary"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "cabinet-backs-4-99-percent-council-tax-proposal-26-1m-savings-budget-consultation-to-5-january",
+   "score": 81,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": null,
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MeetingId=2162": "official",
+     "https://haveyoursay.northtyneside.gov.uk/your-views-on-our-budget": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/council-tax-hike-needed-protect-34990654": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-council-warns-29m-34977484": "established",
+     "https://whitleybaynews.co.uk/north-tyneside-council-tax-499-rise-budget-2027/": "secondary"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "metro-suspended-wallsend-to-monkseaton-after-overnight-cable-theft-near-meadow-well",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": null,
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/metro-disruption-live-updates-services-34989238": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/nexus-warning-thieves-after-north-34990636": "established"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "andy-taylor-duran-duran-guitarist-raised-in-cullercoats-dies-aged-65",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": null,
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "bmg.com",
+     "culturednortheast.co.uk",
+     "duranduran.com",
+     "theguardian.com",
+     "thenorthernecho.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 5,
+    "recency_points": 11,
+    "source_types": {
+     "https://duranduran.com/2026/andy-taylor-1961-2026/": "organisation",
+     "https://www.bmg.com/news/remembering-andy-taylor": "organisation",
+     "https://www.theguardian.com/music/2026/nov/25/andy-taylor-duran-duran-guitarist-dead": "established",
+     "https://www.thenorthernecho.co.uk/news/26763991.tributes-duran-duran-guitarist-andy-taylor-north-east/": "established",
+     "https://www.culturednortheast.co.uk/p/remembering-andy-taylor-1961-2026": "organisation"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "north-tyneside-to-hold-referendum-on-elected-mayor-in-may-2028",
+   "score": 73,
+   "band": "B",
+   "band_label": "Good",
+   "jev": null,
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 5,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/north-tyneside-council-agrees-referendum-future-governance-arrangements": "official",
+     "https://whitleybaynews.co.uk/news/": "secondary"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "barca-tynemouth-seeks-8am-licence-for-breakfast-widdrington-terrace-holiday-let-tynemouth-station-sycamores",
+   "score": 71,
+   "band": "B",
+   "band_label": "Good",
+   "jev": null,
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/licensing/alcohol-and-entertainment/current-alcohol-and-entertainment-applications/barca": "official",
+     "https://www.northtyneside.gov.uk/sites/default/files/2026-11/Barca%20Advert%20-%20Variation.odt": "official",
+     "https://www.northtyneside.gov.uk/sites/default/files/2026-11/Barca%20-%20Cumulative%20Impact%20Statement.odt": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP5G6FBHKLS00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPDFOSBHKPQ00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPD0EWBHKP400": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TM8E7WBHIQR00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=T3PJPSBH0QG00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TI99FUBHGBG00": "official"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "whitley-bay-masterplan-four-town-centre-areas-winters-fleet-north-shields-march-nature-and-small-venues-funds-open",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": null,
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "communityfoundation.org.uk",
+     "culturednortheast.co.uk",
+     "northtyneside.gov.uk",
+     "nscq.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?CId=269&MId=1929": "official",
+     "https://whitleybaynews.co.uk/whitley-bay-town-centre-masterplan/": "secondary",
+     "https://www.nscq.co.uk/news/casting-call-winters-fleet": "organisation",
+     "https://www.communityfoundation.org.uk/grants/the-mayors-nature-fund/": "organisation",
+     "https://www.culturednortheast.co.uk/p/applications-open-for-22m-grassroots": "organisation"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "week-ahead-snow-white-panto-opens-friday-north-shields-christmas-market-free-weekend-parking-geordie-buoy-frost",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": null,
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk",
+     "playhousewhitleybay.co.uk",
+     "sundayforsammy.org",
+     "visitnorthtyneside.com",
+     "whats-on-newcastle.co.uk"
+    ],
+    "independent_publishers": 7,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official",
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings": "official",
+     "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/": "organisation",
+     "https://www.visitnorthtyneside.com/events/event/north-shields-christmas-market/": "organisation",
+     "https://www.northumberlandgazette.co.uk/news/free-weekend-car-parking-in-north-tyneside-during-december-9382405": "established",
+     "https://whats-on-newcastle.co.uk/geordie-buoy-north-shields-opening/": "organisation",
+     "https://sundayforsammy.org/alfie-joey-presents-a-christmas-carol": "organisation",
+     "https://democracy.northtyneside.gov.uk/mgCalendarMonthView.aspx?M=12&Y=2026": "official"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  },
+  {
+   "slug": "weekend-sport-whitley-bay-2-1-redcar-rockcliff-70-0-ashington-warriors-into-scottish-cup-semis-north-shields-vase-tie-washed-out",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": null,
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "cumbriacrack.com",
+     "northumberlandgazette.co.uk",
+     "whitleybayfc.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybayfc.com/bay-beat-the-weather-as-1st-half-goals-see-off-redcar/": "organisation",
+     "https://whitleybayfc.com/": "organisation",
+     "https://www.northumberlandgazette.co.uk/sport/whitley-bay-ashington-9386013": "established",
+     "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-rockcliff-70-0-warriors-13-1/": "secondary",
+     "https://cumbriacrack.com/2026/11/29/holker-old-boys-set-for-fa-vase-replay-attempt/": "secondary",
+     "https://cumbriacrack.com/2026/11/30/holker-old-boys-handed-potential-mansfield-trip-in-fa-vase/": "secondary"
+    },
+    "directness_points": 7.5,
+    "overall_points": 7.5,
+    "jev_missing": true
+   }
+  }
+ ]
+}
