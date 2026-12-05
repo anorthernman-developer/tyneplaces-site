@@ -1,0 +1,286 @@
+{
+ "edition": "2026-12-05",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "cullercoats-bathing-water-off-poor-list-rated-sufficient-after-nine-years",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.11,
+    "reliability": 6.88,
+    "confidence": 0.7,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk",
+     "thenorthernecho.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/cullercoats-bathing-water-quality-improves-sufficient": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/cullercoats-beach-on-path-blue-35012816": "established",
+     "https://www.thenorthernecho.co.uk/news/26782313.cullercoats-water-quality-sufficient-five-years/": "established",
+     "https://whitleybaynews.co.uk/cullercoats-bay-off-englands-poor-bathing-water-list/": "secondary"
+    },
+    "directness_points": 10.2,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "fire-at-tyde-pop-up-sauna-on-whitley-bay-promenade-no-one-hurt",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.72,
+    "reliability": 4.09,
+    "confidence": 0.41,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "twfire.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/blaze-breaks-out-whitley-bay-35008542": "established",
+     "https://www.twfire.gov.uk/news/": "official"
+    },
+    "directness_points": 6.2,
+    "overall_points": 6.8
+   }
+  },
+  {
+   "slug": "woman-in-her-80s-on-mobility-scooter-hit-by-car-on-marden-road-whitley-bay",
+   "score": 70,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.53,
+    "reliability": 3.85,
+    "confidence": 0.38,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northumbria.police.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/elderly-woman-mobility-scooter-hit-35001151": "established",
+     "https://www.northumbria.police.uk/news/news-search": "official"
+    },
+    "directness_points": 5.9,
+    "overall_points": 6.4
+   }
+  },
+  {
+   "slug": "nurdle-recovery-passes-seven-tonnes-39-percent-of-spill-recovered",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.59,
+    "reliability": 7.11,
+    "confidence": 0.67,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/nurdle-recovery-passes-seven-tonnes-operation-continues": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/more-seven-tonnes-plastic-nurdles-35008723": "established"
+    },
+    "directness_points": 11.0,
+    "overall_points": 11.9
+   }
+  },
+  {
+   "slug": "whitley-bay-masterplan-councillor-warns-against-return-to-1990s-wild-west-nightlife",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.83,
+    "reliability": 6.09,
+    "confidence": 0.75,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "github.io",
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-night-life-warns-35001097": "established",
+     "https://www.northumberlandgazette.co.uk/news/politics/council/whitley-bay-cannot-return-to-the-wild-west-of-the-1990s-warns-councillor-9434873": "established",
+     "https://democracy.northtyneside.gov.uk/mgCalendarMonthView.aspx?M=12&Y=2026": "official",
+     "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-02/whitley-bay-masterplan-four-town-centre-areas-winters-fleet-north-shields-march-nature-and-small-venues-funds-open.html": "organisation"
+    },
+    "directness_points": 9.7,
+    "overall_points": 10.2
+   }
+  },
+  {
+   "slug": "metro-report-it-whatsapp-line-893-reports-in-six-months-07345-222-710",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.95,
+    "reliability": 7.03,
+    "confidence": 0.58,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "nexus.org.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://nexus.org.uk/news-media-hub/news/message-report-system-proves-valuable-addition-to-making-metro-safer/": "official",
+     "https://whitleybaynews.co.uk/metro-whatsapp-report-line-893-reports/": "secondary",
+     "https://nexus.org.uk/news-media-hub/news/metro-10-minute-weekday-frequency-arrives-from-december-as-part-of-timetable-improvements/": "official"
+    },
+    "directness_points": 11.6,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "brandling-terrace-north-shields-no-entry-from-albion-road-except-cyclists-approved-to-advertise",
+   "score": 76,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.98,
+    "reliability": 6.55,
+    "confidence": 0.68,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=642": "official",
+     "https://democracy.northtyneside.gov.uk/mgIssueHistoryHome.aspx?IId=13631": "official"
+    },
+    "directness_points": 13.3,
+    "overall_points": 10.9
+   }
+  },
+  {
+   "slug": "weekend-and-week-ahead-north-shields-christmas-market-whitley-bay-v-shildon-north-shields-vase-replay-warriors-off",
+   "score": 93,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.73,
+    "reliability": 6.93,
+    "confidence": 0.54,
+    "task": "task_uxiXKu1ryOy3dkwgNBip2bQwCMPzyDTJ"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "cumbriacrack.com",
+     "metoffice.gov.uk",
+     "northtyneside.gov.uk",
+     "siha-uk.co.uk",
+     "whitleybayfc.com"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/north-shields-christmas-market-returns-weekend": "official",
+     "https://whitleybayfc.com/": "organisation",
+     "https://cumbriacrack.com/2026/11/29/holker-old-boys-set-for-fa-vase-replay-attempt/": "secondary",
+     "https://siha-uk.co.uk/snl-weekend-preview-capitals-chase-leaders-as-rivals-meet-in-dundee/": "organisation",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=1945": "official",
+     "https://www.metoffice.gov.uk/weather/forecast/gcwb3k6ux": "official",
+     "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ne": "official"
+    },
+    "directness_points": 11.2,
+    "overall_points": 11.6
+   }
+  }
+ ]
+}

@@ -57,7 +57,7 @@ How we checked: we read the CSS, ran a script over the three HTML files (no raw 
 ### Gates failed and fixed
 1. **Gate 48 (tokens) and the brief's font ban.** The catalog Newsprint `--font-label` stack begins with Inter. We removed it. Labels now use Crimson Pro small caps, and IBM Plex Mono is the outlier, used in two slots only (gates 37 and 38).
 2. **Gate 46 (honest copy).** The first draft of the voice-guide examples invented a dated observation ("Saturday 3 October, low tide…"), a future-dated visit cited as a source, and a "records to August 2026" Price Paid date. All three are now bracketed patterns or today's check date.
-3. **Gate 44 (hero fits the fold), assistant page.** The lede was the full identity paragraph, which ran past four lines. It is now one sentence, and the identity text has moved into its own "Who it is" section.
+3. **Gate 44 (hero fits the fold), system-prompt page.** The lede was the full identity paragraph, which ran past four lines. It is now one sentence, and the identity text has moved into its own "Who it is" section.
 4. **Mobile table (responsive floor, 49–50).** In stacked mode the revenue table's empty total-row cells showed orphan " · " labels. They are now hidden with `td:empty` below 40rem and restored as table cells above it.
 5. **Copy self-consistency.** The public brand page named the children, which broke our own voice rule that family details stay private. Their names now appear only in the internal system prompt and in `brand-guide.json` → `brand.first_reader`, which is flagged as private.
 

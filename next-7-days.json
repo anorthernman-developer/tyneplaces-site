@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-05",
   "timezone": "Europe/London",
-  "window_start": "2026-12-02",
-  "window_end": "2026-12-08",
-  "window_label": "Wednesday 2 to Tuesday 8 December 2026",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-11",
+  "window_label": "Saturday 5 to Friday 11 December 2026",
   "items": [
     {
       "date": "2026-12-02",
@@ -16,15 +16,6 @@
       "source": "North Tyneside Council statutory notice"
     },
     {
-      "date": "2026-12-03",
-      "title": "Royal Northern Sinfonia candlelit concert, St George’s, Cullercoats",
-      "place": "Cullercoats",
-      "category": "Events",
-      "summary": "7.30pm; £5 to £25.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-11-12/royal-northern-sinfonia-candlelit-nordic-strings-st-georges-church-cullercoats-3-december.html",
-      "source": "Whitley Bay News / The Glasshouse"
-    },
-    {
       "date": "2026-12-04",
       "end_date": "2027-01-03",
       "title": "Snow White and the Seven Dwarfs opens, Playhouse Whitley Bay, 6pm",
@@ -33,15 +24,6 @@
       "summary": "Pantomime with Michelle Heaton; runs to 3 January.",
       "url": "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/",
       "source": "Playhouse Whitley Bay"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "The Geordie Buoy opens on the Fish Quay",
-      "place": "North Shields",
-      "category": "Food and drink",
-      "summary": "Former Porky’s building; live music and Saturday brunches.",
-      "url": "https://whats-on-newcastle.co.uk/geordie-buoy-north-shields-opening/",
-      "source": "What’s On Newcastle / ChronicleLive, from the owners"
     },
     {
       "date": "2026-12-05",
@@ -67,9 +49,9 @@
       "title": "North Shields Christmas Market, Northumberland Square and Howard Street",
       "place": "North Shields",
       "category": "Events",
-      "summary": "About 70 stalls; opens 10am Saturday with a short service; stage acts both days. Free.",
-      "url": "https://www.visitnorthtyneside.com/events/event/north-shields-christmas-market/",
-      "source": "Visit North Tyneside"
+      "summary": "About 70 stalls; Sat 10am to 5pm, Sun 10am to 4pm; free children’s crafts at the library.",
+      "url": "https://www.northtyneside.gov.uk/news/2026/north-shields-christmas-market-returns-weekend",
+      "source": "North Tyneside Council"
     },
     {
       "date": "2026-12-05",
@@ -79,9 +61,16 @@
       "summary": "Northern League.",
       "url": "https://whitleybayfc.com/",
       "source": "Whitley Bay FC"
-    }
-  ],
-  "coming_soon": [
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Whitley Warriors at Kilmarnock Thunder: postponed",
+      "place": "Away (Kilmarnock)",
+      "category": "Sport",
+      "summary": "Thunder’s rink reopens 12 December; new date to be set.",
+      "url": "https://siha-uk.co.uk/snl-weekend-preview-capitals-chase-leaders-as-rivals-meet-in-dundee/",
+      "source": "Scottish Ice Hockey"
+    },
     {
       "date": "2026-12-09",
       "title": "Planning Committee, 6pm",
@@ -109,6 +98,17 @@
       "url": "https://sundayforsammy.org/alfie-joey-presents-a-christmas-carol",
       "source": "Sunday for Sammy"
     },
+    {
+      "date": "2026-12-11",
+      "title": "Call-in deadline on Brandling Terrace no-entry order",
+      "place": "North Shields",
+      "category": "Council",
+      "summary": "No entry from Albion Road except cyclists; order still to be advertised.",
+      "url": "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=642",
+      "source": "North Tyneside Council"
+    }
+  ],
+  "coming_soon": [
     {
       "date": "2026-12-13",
       "title": "New Metro timetable: coast trains every 10 minutes on weekdays",
