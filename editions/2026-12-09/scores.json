@@ -1,0 +1,277 @@
+{
+ "edition": "2026-12-09",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "murton-gap-2700-homes-recommended-for-approval-planning-committee-16-december",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.58,
+    "reliability": 8.05,
+    "confidence": 0.85,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=2175": "official",
+     "https://democracy.northtyneside.gov.uk/mgWhatsNew.aspx": "official"
+    },
+    "directness_points": 14.3,
+    "overall_points": 13.4
+   }
+  },
+  {
+   "slug": "ghost-nightclub-licence-review-hearing-14-december-now-greek-on-the-beach-police-object-to-transfer",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.38,
+    "reliability": 7.43,
+    "confidence": 0.77,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=2187": "official"
+    },
+    "directness_points": 14.0,
+    "overall_points": 12.4
+   }
+  },
+  {
+   "slug": "former-marden-social-club-bavington-gardens-demolished-for-14-affordable-homes",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.17,
+    "reliability": 6.92,
+    "confidence": 0.7,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/social-club-demolition-clears-way-new-homes": "official",
+     "https://www.northumberlandgazette.co.uk/news/new-affordable-homes-plan-for-former-social-club-site-9492477": "established"
+    },
+    "directness_points": 10.3,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "new-on-the-planning-register-master-mariners-meeting-room-claremont-crescent-restaurant-holy-saviours-windows",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.65,
+    "reliability": 7.55,
+    "confidence": 0.78,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPJ6MDBHKVH00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP5ZMDBHKML00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPIKF6BHKUD00": "official"
+    },
+    "directness_points": 14.4,
+    "overall_points": 12.6
+   }
+  },
+  {
+   "slug": "whitley-bay-awards-nicholsons-butchers-inspiring-woman-in-business-living-room-best-new-micropub",
+   "score": 79,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.1,
+    "reliability": 5.39,
+    "confidence": 0.68,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "bdaily.co.uk",
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://northumberlandgazette.co.uk/news/owner-of-historic-whitley-bay-butchers-named-inspiring-woman-in-business-9489560": "established",
+     "https://bdaily.co.uk/articles/2026/12/06/butcher-proves-a-cut-above-with-business-award": "organisation",
+     "https://whitleybaynews.co.uk/living-room-whitley-bay-best-new-micro-pub": "secondary",
+     "https://chroniclelive.co.uk/whats-on/food-drink-news/award-win-new-whitley-bay-35019642": "established"
+    },
+    "directness_points": 6.8,
+    "overall_points": 9.0
+   }
+  },
+  {
+   "slug": "masks-back-at-rake-lane-urgent-treatment-centre-and-northumbria-a-and-e",
+   "score": 72,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 2.37,
+    "reliability": 3.42,
+    "confidence": 0.62,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northumbria.nhs.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumbria.nhs.uk/media-centre/news-and-blogs/news-stories/mask-wearing-now-place": "official",
+     "https://www.northumbria.nhs.uk/our-services/urgent-care": "official",
+     "https://whitleybaynews.co.uk/northumbria-hospitals-masks-emergency-department": "secondary"
+    },
+    "directness_points": 4.0,
+    "overall_points": 5.7
+   }
+  },
+  {
+   "slug": "tynemouth-library-sale-delayed-again-councillor-says-substation-switchover-unlikely-before-2027",
+   "score": 40,
+   "band": "D",
+   "band_label": "Thin",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.05,
+    "reliability": 1.73,
+    "confidence": 0,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "social",
+    "type_label": "social media only",
+    "type_points": 6,
+    "publishers": [
+     "x.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://x.com/Lewis4Tynemouth/status/2130271010343579718": "social"
+    },
+    "directness_points": 10.1,
+    "overall_points": 2.9
+   }
+  },
+  {
+   "slug": "week-ahead-north-shields-v-horden-ghost-hearing-murton-decision-new-metro-timetable-weekend-sport",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.61,
+    "reliability": 6.35,
+    "confidence": 0.67,
+    "task": "task_cafWKwrv7CdnuNFbkuisLQSTpOqrW4zy"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "nexus.org.uk",
+     "northtyneside.gov.uk",
+     "whitleybayfc.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 5,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-ten-from-ten": "secondary",
+     "https://whitleybayfc.com/bay-narrowly-beaten-after-controversial-refereeing-decision/": "organisation",
+     "https://www.nexus.org.uk/news": "official",
+     "https://democracy.northtyneside.gov.uk/mgWhatsNew.aspx": "official",
+     "https://www.metoffice.gov.uk/weather/forecast/gcwb3k6ux": "official",
+     "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings": "official"
+    },
+    "directness_points": 9.4,
+    "overall_points": 10.6
+   }
+  }
+ ]
+}
