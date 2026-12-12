@@ -1,0 +1,292 @@
+{
+ "edition": "2026-12-12",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "preston-cemetery-garden-of-remembrance-pergola-comes-down-collect-memorial-items-by-28-december",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.76,
+    "reliability": 7.59,
+    "confidence": 0.52,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/new-shelter-planned-beloved-tynemouth-garden-remembrance": "official",
+     "https://whitleybaynews.co.uk/preston-cemetery-garden-of-remembrance-shelter": "secondary"
+    },
+    "directness_points": 11.3,
+    "overall_points": 12.6
+   }
+  },
+  {
+   "slug": "james-hall-blue-plaque-unveiled-at-9-priors-terrace-tynemouth-200-years-after-his-birth",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.75,
+    "reliability": 7.23,
+    "confidence": 0.75,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/news/blue-plaque-honour-for-victorian-philanthropist-in-tynemouth-9498435": "established",
+     "https://whitleybaynews.co.uk/james-hall-blue-plaque-priors-terrace-tynemouth": "secondary",
+     "https://www.northtyneside.gov.uk/culture-and-tourism/heritage/blue-plaque-sites": "official"
+    },
+    "directness_points": 9.6,
+    "overall_points": 12.1
+   }
+  },
+  {
+   "slug": "whitley-bay-shoplifting-reports-more-than-double-police-uk-october-figures",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.97,
+    "reliability": 6.66,
+    "confidence": 0.63,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "data.police.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://data.police.uk/docs/method/crime-street/": "official",
+     "https://whitleybaynews.co.uk/whitley-bay-crime-figures-october-2026": "secondary"
+    },
+    "directness_points": 11.6,
+    "overall_points": 11.1
+   }
+  },
+  {
+   "slug": "bus-franchising-consultation-71-5-percent-of-north-tyneside-respondents-back-public-control",
+   "score": 73,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.99,
+    "reliability": 6,
+    "confidence": 0.61,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "publicsectorexecutive.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.publicsectorexecutive.com/articles/more-two-thirds-back-bus-franchising-plans-north-east-consultation": "organisation",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-east-mayor-bus-reform-35027526": "established",
+     "https://whitleybaynews.co.uk/north-east-bus-franchising-consultation-results": "secondary"
+    },
+    "directness_points": 8.3,
+    "overall_points": 10.0
+   }
+  },
+  {
+   "slug": "cooke-and-co-whitley-bay-estate-agent-since-1992-merges-into-casa-group",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.09,
+    "reliability": 5.24,
+    "confidence": 0.6,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "thenorthernecho.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.thenorthernecho.co.uk/news/26762005.casa-group-merges-whitley-bay-firm-cooke-co": "established"
+    },
+    "directness_points": 6.8,
+    "overall_points": 8.7
+   }
+  },
+  {
+   "slug": "new-on-the-planning-register-st-albans-place-windows-tynemouth-scout-hut-monkseaton-middle-school-spring-terrace",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.6,
+    "reliability": 7.99,
+    "confidence": 0.83,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/search.do?action=weeklyList": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPTOE2BHL0I00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPQH44BHKYE00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPIKERBHKUB00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOMYVMBHK8000": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPRSC0BHKYW00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPOJODBHKWN00": "official"
+    },
+    "directness_points": 14.3,
+    "overall_points": 13.3
+   }
+  },
+  {
+   "slug": "borough-in-brief-youth-matters-grant-157584-tip-christmas-hours-tommys-place-addison-street",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.22,
+    "reliability": 7.61,
+    "confidence": 0.65,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=641": "official",
+     "https://whitleybaynews.co.uk/north-tyneside-youth-matters-grant": "secondary",
+     "https://www.northtyneside.gov.uk/news/2026/hwrc-opening-arrangements-confirmed-christmas-and-new-year": "official",
+     "https://www.northtyneside.gov.uk/news/2026/tommys-den-opens-thanks-fundraising-efforts-families-businesses-and-community-supporters": "official"
+    },
+    "directness_points": 12.0,
+    "overall_points": 12.7
+   }
+  },
+  {
+   "slug": "weekend-and-week-ahead-north-shields-win-on-penalties-whickham-and-redcar-away-ghost-hearing-murton-gap",
+   "score": 93,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.75,
+    "reliability": 7.12,
+    "confidence": 0.68,
+    "task": "task_eaciGnFl4h57osmfnrwSJOQkfpS24lfr"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "footballwebpages.co.uk",
+     "metoffice.gov.uk",
+     "nexus.org.uk",
+     "northernfootballleague.org",
+     "northtyneside.gov.uk",
+     "service.gov.uk",
+     "siha-uk.co.uk",
+     "whitleybayfc.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 9,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northernfootballleague.org/match-results/": "official",
+     "https://www.footballwebpages.co.uk/north-shields/fixtures-results": "secondary",
+     "https://whitleybayfc.com/": "organisation",
+     "https://siha-uk.co.uk/event/20499/": "organisation",
+     "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-ten-from-ten": "secondary",
+     "https://nexus.org.uk/news-media-hub/news/metro-10-minute-weekday-frequency-arrives-from-december-as-part-of-timetable-improvements/": "official",
+     "https://democracy.northtyneside.gov.uk/mgCalendarMonthView.aspx?M=12&Y=2026&GL=1": "official",
+     "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings": "official",
+     "https://check-for-flooding.service.gov.uk/target-area/121WAC922": "official"
+    },
+    "directness_points": 11.2,
+    "overall_points": 11.9
+   }
+  }
+ ]
+}

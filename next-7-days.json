@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-12",
   "timezone": "Europe/London",
-  "window_start": "2026-12-09",
-  "window_end": "2026-12-15",
-  "window_label": "Wednesday 9 to Tuesday 15 December 2026",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18",
+  "window_label": "Saturday 12 to Friday 18 December 2026",
   "items": [
     {
       "date": "2026-12-04",
@@ -16,49 +16,13 @@
       "source": "Playhouse Whitley Bay"
     },
     {
-      "date": "2026-12-09",
-      "title": "North Shields v Horden, League Cup second round, 7.30pm",
-      "place": "North Shields",
-      "category": "Sport",
-      "summary": "At the Daren Persson Stadium, after North Shields reached the FA Vase fourth round on penalties at Holker.",
-      "url": "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-ten-from-ten",
-      "source": "Whitley Bay News"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Planning Committee, 6pm",
-      "place": "North Tyneside (Cobalt Business Park)",
-      "category": "Council",
-      "summary": "Agenda has 214 homes at Tyneview Park, Benton, and a tree preservation order; nothing on the coast.",
-      "url": "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=1945",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Comments close on 10 flats at 12A Saville Street West",
-      "place": "North Shields",
-      "category": "Planning",
-      "summary": "26/01611/PRIOTH, prior approval.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-11-25/havana-six-flats-comments-close-thursday-longsands-lifeguard-buildings-demolition-saville-street-west-10-flats.html",
-      "source": "Whitley Bay News planning round-up"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Alfie Joey’s A Christmas Carol, Tynemouth Watch House, 7pm",
-      "place": "Tynemouth",
+      "date": "2026-12-12",
+      "title": "Festive Lunch with the Grinch, Spanish City",
+      "place": "Whitley Bay",
       "category": "Events",
-      "summary": "£15; recommended 14+; for Sunday for Sammy and the Watch House museum.",
-      "url": "https://sundayforsammy.org/alfie-joey-presents-a-christmas-carol",
-      "source": "Sunday for Sammy"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Call-in deadline on Brandling Terrace no-entry order",
-      "place": "North Shields",
-      "category": "Council",
-      "summary": "No entry from Albion Road except cyclists; order still to be advertised.",
-      "url": "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=642",
-      "source": "North Tyneside Council"
+      "summary": "Grinch-themed family lunch; a breakfast sitting runs the same morning. Times and prices on the booking page.",
+      "url": "https://tynemouth.live/events/festive-lunch-with-the-grinch-spanish-city-dec-2026",
+      "source": "Tynemouth.live"
     },
     {
       "date": "2026-12-12",
@@ -85,8 +49,8 @@
       "place": "Away",
       "category": "Sport",
       "summary": "Northern League Division One; both coast clubs are away.",
-      "url": "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-ten-from-ten",
-      "source": "Whitley Bay News"
+      "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
+      "source": "Football Web Pages"
     },
     {
       "date": "2026-12-13",
@@ -132,35 +96,42 @@
       "summary": "Variation to start licensable activities daily from 8am.",
       "url": "https://www.northtyneside.gov.uk/licensing/alcohol-and-entertainment/current-alcohol-and-entertainment-applications/barca",
       "source": "North Tyneside Council licensing"
-    }
-  ],
-  "coming_soon": [
+    },
     {
       "date": "2026-12-16",
       "title": "Planning Committee decides Murton Gap, up to 2,700 homes, 4pm",
-      "place": "Monkseaton, Shiremoor",
+      "place": "Monkseaton, Whitley Bay, Shiremoor",
       "category": "Planning",
-      "summary": "Officers recommend ‘minded to grant’ subject to a Section 106 agreement (23/00241/FULES).",
+      "summary": "23/00241/FULES; officers recommend ‘minded to grant’. Quadrant, Cobalt Business Park.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-09/murton-gap-2700-homes-recommended-for-approval-planning-committee-16-december.html",
       "source": "North Tyneside Council agenda"
     },
     {
       "date": "2026-12-17",
-      "title": "Comments close on Longsands lifeguard buildings demolition",
+      "title": "Comments close on demolishing the old Longsands lifeguard buildings",
       "place": "Tynemouth",
       "category": "Planning",
-      "summary": "26/01584/FULDEM, council application.",
+      "summary": "26/01584/FULDEM, the council’s own application.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-11-25/havana-six-flats-comments-close-thursday-longsands-lifeguard-buildings-demolition-saville-street-west-10-flats.html",
-      "source": "Whitley Bay News planning round-up"
+      "source": "North Tyneside Council planning register"
     },
     {
       "date": "2026-12-18",
-      "title": "Mayor’s Nature Fund: expressions of interest close at midnight",
+      "title": "Expressions of interest close for the Mayor’s Nature Fund",
       "place": "North East",
-      "category": "Funding",
-      "summary": "Up to £50,000 for community green and blue space projects.",
+      "category": "Community",
+      "summary": "Grants of up to £50,000.",
       "url": "https://www.communityfoundation.org.uk/grants/the-mayors-nature-fund/",
       "source": "Community Foundation"
+    }
+  ],
+  "coming_soon": [
+    {
+      "date": "2026-12-19",
+      "title": "North Shields v Whickham, Northern League, 3pm",
+      "place": "North Shields",
+      "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
+      "source": "Football Web Pages"
     },
     {
       "date": "2026-12-22",
@@ -170,6 +141,20 @@
       "summary": "26/01652/FUL, retrospective.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-02/barca-tynemouth-seeks-8am-licence-for-breakfast-widdrington-terrace-holiday-let-tynemouth-station-sycamores.html",
       "source": "North Tyneside Council planning register"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "North Shields v Whitley Bay, Boxing Day derby, 12pm",
+      "place": "North Shields",
+      "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
+      "source": "Football Web Pages"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Collect memorial items at Preston Cemetery Garden of Remembrance",
+      "place": "North Shields",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-12/preston-cemetery-garden-of-remembrance-pergola-comes-down-collect-memorial-items-by-28-december.html",
+      "source": "North Tyneside Council"
     },
     {
       "date": "2026-12-30",
