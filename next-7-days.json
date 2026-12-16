@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-16",
   "timezone": "Europe/London",
-  "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
-  "window_label": "Saturday 12 to Friday 18 December 2026",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22",
+  "window_label": "Wednesday 16 to Tuesday 22 December 2026",
   "items": [
     {
       "date": "2026-12-04",
@@ -14,88 +14,6 @@
       "summary": "Pantomime with Michelle Heaton; runs to 3 January.",
       "url": "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/",
       "source": "Playhouse Whitley Bay"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Festive Lunch with the Grinch, Spanish City",
-      "place": "Whitley Bay",
-      "category": "Events",
-      "summary": "Grinch-themed family lunch; a breakfast sitting runs the same morning. Times and prices on the booking page.",
-      "url": "https://tynemouth.live/events/festive-lunch-with-the-grinch-spanish-city-dec-2026",
-      "source": "Tynemouth.live"
-    },
-    {
-      "date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "title": "Free weekend on-street parking in town centres continues",
-      "place": "North Shields, Whitley Bay, Tynemouth",
-      "category": "Transport",
-      "summary": "Saturdays and Sundays through December; Tynemouth Front Street keeps its 2-hour limit.",
-      "url": "https://www.northtyneside.gov.uk/news/2026/free-parking-returns-north-tynesides-festive-season",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Percy Park v Novocastrians, Preston Avenue",
-      "place": "North Shields",
-      "category": "Sport",
-      "summary": "Leaders Percy Park, ten wins from ten, host third-placed Novocastrians in Regional 2 North.",
-      "url": "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-ten-from-ten",
-      "source": "Whitley Bay News"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Whickham v Whitley Bay FC and Redcar Town v North Shields, 3pm",
-      "place": "Away",
-      "category": "Sport",
-      "summary": "Northern League Division One; both coast clubs are away.",
-      "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
-      "source": "Football Web Pages"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "New Metro timetable: coast trains every 10 minutes on weekdays",
-      "place": "Whitley Bay, Tynemouth, North Shields, Cullercoats",
-      "category": "Transport",
-      "summary": "Early Saturday trains drop to every 20 minutes.",
-      "url": "https://nexus.org.uk/news-media-hub/news/metro-10-minute-weekday-frequency-arrives-from-december-as-part-of-timetable-improvements/",
-      "source": "Nexus"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Whitley Warriors v Dundee Rockets, Whitley Bay Ice Rink, 5pm",
-      "place": "Whitley Bay",
-      "category": "Sport",
-      "summary": "Top against second in the Scottish National League; the Warriors are at Edinburgh Capitals on Saturday at 6.30pm.",
-      "url": "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-ten-from-ten",
-      "source": "Whitley Bay News"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Licensing Sub-Committee: Ghost Nightclub licence review, 10am",
-      "place": "Whitley Bay",
-      "category": "Licensing",
-      "summary": "56–58 South Parade, now called Greek on the Beach; police and Environmental Health back the review.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-09/ghost-nightclub-licence-review-hearing-14-december-now-greek-on-the-beach-police-object-to-transfer.html",
-      "source": "North Tyneside Council agenda"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Consultation date on revised St Mary’s Island causeway plans",
-      "place": "Whitley Bay",
-      "category": "Planning",
-      "summary": "26/01282/FUL; revised documents uploaded 1 December.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-02/st-marys-island-causeway-revised-plans-boulders-dropped-comments-to-15-december.html",
-      "source": "North Tyneside Council planning register"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Representations close on Barca’s 8am licence, 2 The Arcade",
-      "place": "Tynemouth",
-      "category": "Licensing",
-      "summary": "Variation to start licensable activities daily from 8am.",
-      "url": "https://www.northtyneside.gov.uk/licensing/alcohol-and-entertainment/current-alcohol-and-entertainment-applications/barca",
-      "source": "North Tyneside Council licensing"
     },
     {
       "date": "2026-12-16",
@@ -123,15 +41,61 @@
       "summary": "Grants of up to £50,000.",
       "url": "https://www.communityfoundation.org.uk/grants/the-mayors-nature-fund/",
       "source": "Community Foundation"
-    }
-  ],
-  "coming_soon": [
+    },
+    {
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "title": "Free weekend on-street parking in town centres continues",
+      "place": "North Shields, Whitley Bay, Tynemouth",
+      "category": "Transport",
+      "summary": "Saturdays and Sundays through December; Tynemouth Front Street keeps its 2-hour limit.",
+      "url": "https://www.northtyneside.gov.uk/news/2026/free-weekend-parking-returns-north-tynesides-festive-season",
+      "source": "North Tyneside Council"
+    },
     {
       "date": "2026-12-19",
       "title": "North Shields v Whickham, Northern League, 3pm",
       "place": "North Shields",
+      "category": "Sport",
+      "summary": "Division One, at the Daren Persson Stadium.",
       "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
       "source": "Football Web Pages"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Percy Park v Morpeth, Preston Avenue, 2pm",
+      "place": "North Shields",
+      "category": "Sport",
+      "summary": "Leaders, 11 wins from 11, host second-placed Morpeth in Regional 2 North.",
+      "url": "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-rockcliff-95-percy-park-11-from-11",
+      "source": "Whitley Bay News"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Whitley Bay v Blyth Town, Northern League, 3pm",
+      "place": "Whitley Bay",
+      "category": "Sport",
+      "summary": "Division One, at Hillheads Park.",
+      "url": "https://www.footballwebpages.co.uk/whitley-bay/fixtures-results",
+      "source": "Football Web Pages"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "North Shields Christmas Vintage and Antique Market, Salt Market Social, 10am to 4pm",
+      "place": "North Shields",
+      "category": "Events",
+      "summary": "More than 50 traders on two floors on the Fish Quay, live music; free, with booked tickets.",
+      "url": "https://ilovenorthshields.com/north-shields-christmas-vintage-market-2026/",
+      "source": "I Love North Shields"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Winter Solstice Sauna at Steam & Salt, 3.45pm to 5pm",
+      "place": "Tynemouth",
+      "category": "Events",
+      "summary": "Sunset session in the wood-fired beach saunas with the North East Folklore Society; booking needed.",
+      "url": "https://highlifenorth.com/events/winter-solstice-sauna-at-steam-salt-tynemouth",
+      "source": "High Life North"
     },
     {
       "date": "2026-12-22",
@@ -141,6 +105,17 @@
       "summary": "26/01652/FUL, retrospective.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-02/barca-tynemouth-seeks-8am-licence-for-breakfast-widdrington-terrace-holiday-let-tynemouth-station-sycamores.html",
       "source": "North Tyneside Council planning register"
+    }
+  ],
+  "coming_soon": [
+    {
+      "date": "2026-12-25",
+      "title": "Christmas Day bin collections move to Sunday 27 and Monday 28 December",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Green bin Sunday 27, grey bin Monday 28; food waste with both.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
+      "source": "North Tyneside Council"
     },
     {
       "date": "2026-12-26",
@@ -164,6 +139,15 @@
       "summary": "26/01685/FUL and 26/01655/FUL on the council’s planning register.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-09/new-on-the-planning-register-master-mariners-meeting-room-claremont-crescent-restaurant-holy-saviours-windows.html",
       "source": "North Tyneside planning register"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "New Year’s Day bin collections move to Saturday 2 and Monday 4 January",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Green bin Saturday 2, grey bin Monday 4; food waste with both.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
+      "source": "North Tyneside Council"
     },
     {
       "date": "2027-01-05",

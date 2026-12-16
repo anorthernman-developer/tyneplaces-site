@@ -1,0 +1,295 @@
+{
+ "edition": "2026-12-16",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "greek-on-the-beach-keeps-licence-after-ghost-nightclub-review-11pm-close-alcohol-to-10-30pm",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.1,
+    "reliability": 7.04,
+    "confidence": 0.75,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-greek-restaurant-spared-35055133": "established",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?CId=159&MId=2187": "official"
+    },
+    "directness_points": 10.2,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "facial-recognition-cameras-council-does-not-know-how-many-faces-scanned-214-cameras-whitley-bay-fish-quay",
+   "score": 88,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.1,
+    "reliability": 7.3,
+    "confidence": 0.77,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "libertyinvestigates.org.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/c9x2ez6kvyydo": "established",
+     "https://www.northtyneside.gov.uk/freedom-information/disclosure-log": "official",
+     "https://www.northtyneside.gov.uk/sites/default/files/2026-09/FOI-8627%20-%20SCC__ICO_DPIA%20CCTV_Redacted.pdf": "official",
+     "https://libertyinvestigates.org.uk/articles/facial-recognition-cameras-preston-tyneside-cctv/": "organisation"
+    },
+    "directness_points": 10.2,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "claimant-count-november-under-25s-highest-since-2021-coast-wards-lowest-in-borough",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.45,
+    "reliability": 7.63,
+    "confidence": 0.71,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "nomisweb.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.nomisweb.co.uk/api/v01/dataset/NM_162_1.data.csv?geography=E08000022&date=latest,latestMINUS12&gender=0&measure=1&measures=20100&select=date_name,age_name,obs_value": "official",
+     "https://www.nomisweb.co.uk/api/v01/dataset/NM_162_1.data.csv?geography=E08000022TYPE183&date=latest&gender=0&age=0&measure=1,2&measures=20100&select=geography_name,measure_name,obs_value": "official",
+     "https://whitleybaynews.co.uk/north-tyneside-claimant-count-november-2026": "secondary"
+    },
+    "directness_points": 12.4,
+    "overall_points": 12.7
+   }
+  },
+  {
+   "slug": "jubilee-gardens-lovell-images-47-homes-former-queen-alexandra-college-north-shields-on-sale-spring-2027",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.12,
+    "reliability": 6.61,
+    "confidence": 0.58,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "lovell.co.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/news/building-firm-releases-images-of-new-homes-on-former-college-site-9508421": "established",
+     "https://newhomes.lovell.co.uk/developments/jubilee-gardens-north-shields/": "organisation"
+    },
+    "directness_points": 11.9,
+    "overall_points": 11.0
+   }
+  },
+  {
+   "slug": "planning-register-union-stairs-fire-remediation-grey-street-shop-to-flat-approved-newsteads-holiday-let-refused",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.4,
+    "reliability": 7.95,
+    "confidence": 0.78,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/search.do?action=weeklyList": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOFIUQBHK3Y00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPS5CABH0QG00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPS7YRBH0QG00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPNYU6BHKVV00": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TND0QLBHJG200": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TNKQJZBHJK000": "official",
+     "https://idoxpublicaccess.northtyneside.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TJPAPLBH0QG00": "official"
+    },
+    "directness_points": 14.0,
+    "overall_points": 13.2
+   }
+  },
+  {
+   "slug": "christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene",
+   "score": 83,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.48,
+    "reliability": 7.72,
+    "confidence": 0.83,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/christmas-and-new-year-waste-services-information-north-tyneside-residents": "official",
+     "https://www.northtyneside.gov.uk/news/2026/hwrc-opening-arrangements-confirmed-christmas-and-new-year": "official"
+    },
+    "directness_points": 14.1,
+    "overall_points": 12.9
+   }
+  },
+  {
+   "slug": "neas-new-community-first-responder-for-whitley-bay-volunteers-answer-999-calls-before-ambulance",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.74,
+    "reliability": 7.46,
+    "confidence": 0.48,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "neas.nhs.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://media.neas.nhs.uk/news/new-life-saving-volunteers-ready-to-respond-in-their-communities": "official",
+     "https://whitleybaynews.co.uk/neas-community-first-responders-whitley-bay": "secondary",
+     "https://www.neas.nhs.uk/join-team-neas/volunteers/community-first-responders": "official"
+    },
+    "directness_points": 11.2,
+    "overall_points": 12.4
+   }
+  },
+  {
+   "slug": "weekend-and-week-ahead-north-shields-draw-at-redcar-warriors-stay-top-murton-gap-decision-tonight-metro-yellow-line",
+   "score": 93,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.13,
+    "reliability": 6.63,
+    "confidence": 0.62,
+    "task": "task_l63G8qrnpXM6k3BOMwz2jqRuDroUs7Z3"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "footballwebpages.co.uk",
+     "highlifenorth.com",
+     "ilovenorthshields.com",
+     "metoffice.gov.uk",
+     "northernfootballleague.org",
+     "northtyneside.gov.uk",
+     "siha-uk.co.uk",
+     "whitleybaynews.co.uk",
+     "x.com"
+    ],
+    "independent_publishers": 8,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northernfootballleague.org/match-results/": "official",
+     "https://www.footballwebpages.co.uk/north-shields/fixtures-results": "secondary",
+     "https://www.footballwebpages.co.uk/whitley-bay/fixtures-results": "secondary",
+     "https://siha-uk.co.uk/event/20501/": "organisation",
+     "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-rockcliff-95-percy-park-11-from-11": "secondary",
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=2175": "official",
+     "https://x.com/My_Metro/status/2133060690831139014": "social",
+     "https://x.com/My_Metro/status/2133075797875343845": "social",
+     "https://ilovenorthshields.com/north-shields-christmas-vintage-market-2026/": "secondary",
+     "https://highlifenorth.com/events/winter-solstice-sauna-at-steam-salt-tynemouth": "secondary",
+     "https://weather.metoffice.gov.uk/forecast/regional/ne": "official"
+    },
+    "directness_points": 11.9,
+    "overall_points": 11.1
+   }
+  }
+ ]
+}
