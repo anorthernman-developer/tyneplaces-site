@@ -1,0 +1,266 @@
+{
+ "edition": "2026-12-19",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "murton-gap-2700-homes-approved-six-votes-to-one-affordable-housing-cut-to-ten-percent",
+   "score": 87,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.9,
+    "reliability": 8.01,
+    "confidence": 0.74,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=2175": "official",
+     "https://www.bbc.co.uk/news/articles/cqr7gyk0yxrlo": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/controversial-housing-development-up-2700-35066638": "established"
+    },
+    "directness_points": 11.5,
+    "overall_points": 13.3
+   }
+  },
+  {
+   "slug": "tyne-nurdle-spill-volunteers-accuse-clean-up-group-of-secrecy-tynemouth-councillor",
+   "score": 63,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.16,
+    "reliability": 5.27,
+    "confidence": 0.54,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo": "established"
+    },
+    "directness_points": 6.9,
+    "overall_points": 8.8
+   }
+  },
+  {
+   "slug": "go-north-east-proposes-cutting-309-whitley-bay-to-blyth-bus-to-hourly-in-march-2027",
+   "score": 63,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.74,
+    "reliability": 7.18,
+    "confidence": 0.68,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "gonortheast.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.gonortheast.co.uk/share-your-feedback-proposed-service-changes-march-2027": "secondary"
+    },
+    "directness_points": 14.6,
+    "overall_points": 12.0
+   }
+  },
+  {
+   "slug": "new-metro-timetable-brings-ten-minute-weekday-trains-on-coast-yellow-line",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.22,
+    "reliability": 7.5,
+    "confidence": 0.7,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "nexus.org.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.nexus.org.uk/news-media-hub/news/new-metro-timetable-brings-improved-frequency-and-increased-weekday-service": "official"
+    },
+    "directness_points": 13.7,
+    "overall_points": 12.5
+   }
+  },
+  {
+   "slug": "north-tyneside-house-prices-fall-third-month-in-a-row-to-201740-flats-down-2-1-percent",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.27,
+    "reliability": 8.11,
+    "confidence": 0.71,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "data.gov.uk",
+     "gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://landregistry.data.gov.uk/data/ukhpi/region/north-tyneside/month/2026-10.json": "official",
+     "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-summary-october-2026": "official"
+    },
+    "directness_points": 13.8,
+    "overall_points": 13.5
+   }
+  },
+  {
+   "slug": "operation-coastwatch-part-of-northumbria-winter-push-reaching-6500-people",
+   "score": 80,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.19,
+    "reliability": 6.37,
+    "confidence": 0.65,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northumbria-pcc.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://northumbria-pcc.gov.uk/thousands-reached-through-winter-programme-to-tackle-serious-violence-and-create-safer-stronger-communities/": "official"
+    },
+    "directness_points": 13.6,
+    "overall_points": 10.6
+   }
+  },
+  {
+   "slug": "forbes-finishings-opens-pop-up-gift-wrapping-shop-on-park-view-whitley-bay-until-sunday",
+   "score": 62,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.37,
+    "reliability": 5.65,
+    "confidence": 0.55,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/whats-on-news/business-owner-known-the-irish-35066593": "established"
+    },
+    "directness_points": 5.6,
+    "overall_points": 9.4
+   }
+  },
+  {
+   "slug": "weekend-and-week-ahead-double-home-football-salt-market-vintage-fair-solstice-sauna-christmas-bins",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.22,
+    "reliability": 5.93,
+    "confidence": 0.45,
+    "task": "task_nWntOiH4LJfRkCrRhoOy6GWWYFPfHSmE"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northernfootballleague.org",
+     "northtyneside.gov.uk",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northernfootballleague.org/scheduled-fixtures/": "official",
+     "https://www.whitleywarriors.net/fixtures/": "organisation",
+     "https://weather.metoffice.gov.uk/forecast/gcycphb7g": "official",
+     "https://www.northtyneside.gov.uk/news": "official"
+    },
+    "directness_points": 10.4,
+    "overall_points": 9.9
+   }
+  }
+ ]
+}

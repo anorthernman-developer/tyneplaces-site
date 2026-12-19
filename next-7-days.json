@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-19",
   "timezone": "Europe/London",
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-22",
-  "window_label": "Wednesday 16 to Tuesday 22 December 2026",
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-25",
+  "window_label": "Saturday 19 to Friday 25 December 2026",
   "items": [
     {
       "date": "2026-12-04",
       "end_date": "2027-01-03",
-      "title": "Snow White and the Seven Dwarfs opens, Playhouse Whitley Bay, 6pm",
+      "title": "Snow White and the Seven Dwarfs, Playhouse Whitley Bay",
       "place": "Whitley Bay",
       "category": "Events",
       "summary": "Pantomime with Michelle Heaton; runs to 3 January.",
@@ -16,36 +16,28 @@
       "source": "Playhouse Whitley Bay"
     },
     {
-      "date": "2026-12-16",
-      "title": "Planning Committee decides Murton Gap, up to 2,700 homes, 4pm",
-      "place": "Monkseaton, Whitley Bay, Shiremoor",
-      "category": "Planning",
-      "summary": "23/00241/FULES; officers recommend ‘minded to grant’. Quadrant, Cobalt Business Park.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-09/murton-gap-2700-homes-recommended-for-approval-planning-committee-16-december.html",
-      "source": "North Tyneside Council agenda"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Comments close on demolishing the old Longsands lifeguard buildings",
-      "place": "Tynemouth",
-      "category": "Planning",
-      "summary": "26/01584/FULDEM, the council’s own application.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-11-25/havana-six-flats-comments-close-thursday-longsands-lifeguard-buildings-demolition-saville-street-west-10-flats.html",
-      "source": "North Tyneside Council planning register"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Expressions of interest close for the Mayor’s Nature Fund",
-      "place": "North East",
+      "date": "2026-12-15",
+      "end_date": "2026-12-20",
+      "title": "Forbes Finishings gift-wrapping pop-up, At.193 Park View",
+      "place": "Whitley Bay",
       "category": "Community",
-      "summary": "Grants of up to £50,000.",
-      "url": "https://www.communityfoundation.org.uk/grants/the-mayors-nature-fund/",
-      "source": "Community Foundation"
+      "summary": "Christmas gift wrapping from £3 with local-shop discounts; final day Sunday 20 December.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-19/forbes-finishings-opens-pop-up-gift-wrapping-shop-on-park-view-whitley-bay-until-sunday.html",
+      "source": "TynePlaces / Chronicle Live"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Bootleg Eagles, Cullercoats Crescent Club",
+      "place": "Cullercoats",
+      "category": "Events",
+      "summary": "Second December date at Cullercoats Crescent Club.",
+      "url": "https://whitleybay.live/events/bootleg-eagles-at-cullercoats-crescent-club-whitleybay-2026-12-19",
+      "source": "WhitleyBay.live"
     },
     {
       "date": "2026-12-19",
       "end_date": "2026-12-20",
-      "title": "Free weekend on-street parking in town centres continues",
+      "title": "Free weekend on-street parking in town centres",
       "place": "North Shields, Whitley Bay, Tynemouth",
       "category": "Transport",
       "summary": "Saturdays and Sundays through December; Tynemouth Front Street keeps its 2-hour limit.",
@@ -58,8 +50,8 @@
       "place": "North Shields",
       "category": "Sport",
       "summary": "Division One, at the Daren Persson Stadium.",
-      "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
-      "source": "Football Web Pages"
+      "url": "https://www.northernfootballleague.org/scheduled-fixtures/",
+      "source": "Northern Football League"
     },
     {
       "date": "2026-12-19",
@@ -76,8 +68,8 @@
       "place": "Whitley Bay",
       "category": "Sport",
       "summary": "Division One, at Hillheads Park.",
-      "url": "https://www.footballwebpages.co.uk/whitley-bay/fixtures-results",
-      "source": "Football Web Pages"
+      "url": "https://www.northernfootballleague.org/scheduled-fixtures/",
+      "source": "Northern Football League"
     },
     {
       "date": "2026-12-20",
@@ -105,9 +97,16 @@
       "summary": "26/01652/FUL, retrospective.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-02/barca-tynemouth-seeks-8am-licence-for-breakfast-widdrington-terrace-holiday-let-tynemouth-station-sycamores.html",
       "source": "North Tyneside Council planning register"
-    }
-  ],
-  "coming_soon": [
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Wallsend Road household waste recycling centre closes at 4pm",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Early Christmas Eve close; shut on Christmas Day.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
+      "source": "North Tyneside Council"
+    },
     {
       "date": "2026-12-25",
       "title": "Christmas Day bin collections move to Sunday 27 and Monday 28 December",
@@ -116,20 +115,35 @@
       "summary": "Green bin Sunday 27, grey bin Monday 28; food waste with both.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
       "source": "North Tyneside Council"
-    },
+    }
+  ],
+  "coming_soon": [
     {
       "date": "2026-12-26",
       "title": "North Shields v Whitley Bay, Boxing Day derby, 12pm",
       "place": "North Shields",
-      "url": "https://www.footballwebpages.co.uk/north-shields/fixtures-results",
-      "source": "Football Web Pages"
+      "category": "Sport",
+      "summary": "Northern League Division One coastal derby at the Daren Persson Stadium.",
+      "url": "https://www.northernfootballleague.org/scheduled-fixtures/",
+      "source": "Northern Football League"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Whitley Warriors v Leeds Knights 2, Christmas Cup, 5pm",
+      "place": "Whitley Bay",
+      "category": "Sport",
+      "summary": "Home ice at Whitley Bay Ice Rink.",
+      "url": "https://www.whitleywarriors.net/fixtures/",
+      "source": "Whitley Warriors"
     },
     {
       "date": "2026-12-28",
       "title": "Collect memorial items at Preston Cemetery Garden of Remembrance",
       "place": "North Shields",
+      "category": "Council",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-12/preston-cemetery-garden-of-remembrance-pergola-comes-down-collect-memorial-items-by-28-december.html",
-      "source": "North Tyneside Council"
+      "source": "North Tyneside Council",
+      "summary": "Remove memorial items from around the pillars before the pergola comes down on 4 January."
     },
     {
       "date": "2026-12-30",
@@ -168,5 +182,5 @@
       "source": "Cultured North East"
     }
   ],
-  "notes": "Beat: North Shields, Tynemouth, Whitley Bay, Cullercoats; borough items only when they matter to the coast. Items must come from a verified daily edition or a primary source. Borough Local Plan drop-ins on 10 October (John Willie Sams Centre, Oxford Centre) are off-beat and left out."
+  "notes": "Beat: North Shields, Tynemouth, Whitley Bay, Cullercoats; borough items only when they matter to the coast. Items must come from a verified daily edition or a primary source."
 }
