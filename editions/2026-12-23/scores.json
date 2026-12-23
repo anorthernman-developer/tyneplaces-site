@@ -1,0 +1,287 @@
+{
+ "edition": "2026-12-23",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "wellfield-whitley-bay-christmas-trail-on-field-in-draft-local-plan-for-up-to-35-homes",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.51,
+    "reliability": 6.73,
+    "confidence": 0.74,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/cqrmgmzew3r1o": "established",
+     "https://haveyoursay.northtyneside.gov.uk/local-plan-consultation-feedback": "official"
+    },
+    "directness_points": 9.2,
+    "overall_points": 11.2
+   }
+  },
+  {
+   "slug": "tynemouth-sailing-club-radio-dropped-in-tyne-found-on-norway-beach-still-working",
+   "score": 72,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.25,
+    "reliability": 7.19,
+    "confidence": 0.77,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/crq55d1ej549o": "established",
+     "https://whitleybaynews.co.uk/tynemouth-sailing-club-radio-found-norway/": "secondary"
+    },
+    "directness_points": 7.1,
+    "overall_points": 12.0
+   }
+  },
+  {
+   "slug": "north-shields-traffic-orders-kielder-terrace-school-keep-clear-albion-road-ns3-permits-published",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.69,
+    "reliability": 7.73,
+    "confidence": 0.76,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=648": "official",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=650": "official",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=649": "official",
+     "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=596": "official"
+    },
+    "directness_points": 12.8,
+    "overall_points": 12.9
+   }
+  },
+  {
+   "slug": "nurdle-recovery-year-end-708-tonnes-recovered-mayor-calls-for-maritime-rule-changes",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.71,
+    "reliability": 6.56,
+    "confidence": 0.44,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "github.io",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/north-east-spirit-shines-through-extraordinary-river-and-coastal-recovery-effort": "official",
+     "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-19/tyne-nurdle-spill-volunteers-accuse-clean-up-group-of-secrecy-tynemouth-councillor.html": "organisation"
+    },
+    "directness_points": 11.2,
+    "overall_points": 10.9
+   }
+  },
+  {
+   "slug": "cullercoats-elf-swim-seventh-year-hundreds-brave-north-sea-for-rnli",
+   "score": 60,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.52,
+    "reliability": 5.78,
+    "confidence": 0.56,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/gallery/27-pictures-hardy-sea-swimmers-35081510": "established"
+    },
+    "directness_points": 7.5,
+    "overall_points": 9.6
+   }
+  },
+  {
+   "slug": "christmas-and-new-year-metro-and-shields-ferry-festive-timetable-no-service-christmas-day",
+   "score": 85,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.79,
+    "reliability": 7.09,
+    "confidence": 0.34,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "nexus.org.uk",
+     "travelnortheast.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://travelnortheast.uk/christmas-and-new-year-services/": "organisation",
+     "https://www.nexus.org.uk/news": "official"
+    },
+    "directness_points": 11.3,
+    "overall_points": 11.8
+   }
+  },
+  {
+   "slug": "feast-by-the-sea-returns-to-spanish-city-plaza-whitley-bay-three-weekends-2027",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.79,
+    "reliability": 6.92,
+    "confidence": 0.66,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "properfoodanddrinkfestivals.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.properfoodanddrinkfestivals.co.uk/": "organisation",
+     "https://whitleybaynews.co.uk/feast-by-the-sea-whitley-bay-2027/": "secondary"
+    },
+    "directness_points": 11.3,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "christmas-week-ahead-north-shields-5-2-whickham-bay-3-0-blyth-percy-park-draw-boxing-day-derby-pudding-run",
+   "score": 95,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.42,
+    "reliability": 7.42,
+    "confidence": 0.73,
+    "task": "task_AgOaODCzIBIdv4949S9EzgQ2JqfWC128"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northernfootballleague.org",
+     "northshieldsfc.co.uk",
+     "northtyneside.gov.uk",
+     "playhousewhitleybay.co.uk",
+     "racebest.com",
+     "whitleybayfc.com",
+     "whitleybaynews.co.uk",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 9,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northernfootballleague.org/match-results/": "official",
+     "https://www.northernfootballleague.org/scheduled-fixtures/": "official",
+     "https://whitleybayfc.com/bay-hit-top-form-to-defeat-local-rivals/": "organisation",
+     "https://northshieldsfc.co.uk/": "organisation",
+     "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-draw-bay-win": "secondary",
+     "https://racebest.com/races/gzkr6": "organisation",
+     "https://www.whitleywarriors.net/fixtures/": "organisation",
+     "https://www.northtyneside.gov.uk/news/2026/christmas-and-new-year-waste-services-information-north-tyneside-residents": "official",
+     "https://www.northtyneside.gov.uk/news/2026/hwrc-opening-arrangements-confirmed-christmas-and-new-year": "official",
+     "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/": "organisation",
+     "https://www.northtyneside.gov.uk/news/2026/free-weekend-parking-returns-north-tynesides-festive-season": "official",
+     "https://weather.metoffice.gov.uk/forecast/gcycphb7g": "official",
+     "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ne": "official"
+    },
+    "directness_points": 12.4,
+    "overall_points": 12.4
+   }
+  }
+ ]
+}
