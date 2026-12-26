@@ -1,0 +1,241 @@
+{
+ "edition": "2026-12-26",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "whitley-bay-promenade-beach-ramp-needs-specialist-design-work-before-storm-repairs",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.51,
+    "reliability": 7.67,
+    "confidence": 0.74,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com",
+     "chroniclelive.co.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/cv988dn1k5wlo": "established",
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-promenade-requires-specialist-35098159": "established",
+     "https://www.northumberlandgazette.co.uk/news/politics/council/specialist-work-needed-for-whitley-bay-promenade-repair-9525443": "established"
+    },
+    "directness_points": 7.5,
+    "overall_points": 12.8
+   }
+  },
+  {
+   "slug": "north-tyneside-3700-families-christmas-food-vouchers-bay-foodbank-january-warning",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.39,
+    "reliability": 5.77,
+    "confidence": 0.43,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "bbc.com",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/cxr554yl58nzo": "established",
+     "https://www.northtyneside.gov.uk/news/2026/christmas-food-voucher-support-eligible-families": "official"
+    },
+    "directness_points": 5.7,
+    "overall_points": 9.6
+   }
+  },
+  {
+   "slug": "stagecoach-north-east-joins-dft-2-pound-bus-fare-cap-from-1-january-2027",
+   "score": 74,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.91,
+    "reliability": 7.12,
+    "confidence": 0.51,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "stagecoachgroup.com",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://media.stagecoachgroup.com/news/stagecoach-north-east-backs-gbp-2-bus-fare-cap-to-help-customers-save-on-everyday-journeys": "organisation",
+     "https://whitleybaynews.co.uk/stagecoach-north-east-2-bus-fare-cap": "secondary"
+    },
+    "directness_points": 11.5,
+    "overall_points": 11.9
+   }
+  },
+  {
+   "slug": "backlash-over-go-north-east-plans-to-cut-309-whitley-bay-blyth-and-307-north-shields-buses",
+   "score": 70,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.32,
+    "reliability": 5.92,
+    "confidence": 0.69,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "whitleybaynews.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-blyth-bus-route-35102007": "established",
+     "https://whitleybaynews.co.uk/go-north-east-309-whitley-bay-blyth-cut-consultation": "secondary"
+    },
+    "directness_points": 7.2,
+    "overall_points": 9.9
+   }
+  },
+  {
+   "slug": "northumbria-police-operation-border-two-in-one-burglaries-expands-force-wide",
+   "score": 78,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.37,
+    "reliability": 7.44,
+    "confidence": 0.76,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northumbria.police.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.northumbria.police.uk/news/northumbria/news/dedicated-operation-to-tackle-two-in-one-burglaries-goes-force-wide": "official"
+    },
+    "directness_points": 13.9,
+    "overall_points": 12.4
+   }
+  },
+  {
+   "slug": "two-new-coastal-openings-geordie-buoy-fish-quay-khob-khun-tynemouth-front-street",
+   "score": 71,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.89,
+    "reliability": 5.72,
+    "confidence": 0.7,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "highlifenorth.com",
+     "thehospo.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://highlifenorth.com/2026/12/25/new-openings-north-east": "secondary",
+     "https://thehospo.co.uk/read/daily/2026-12-26/the-geordie-buoy-north-shields-fish-quay": "organisation"
+    },
+    "directness_points": 6.5,
+    "overall_points": 9.5
+   }
+  },
+  {
+   "slug": "boxing-day-and-new-year-week-ahead-whitley-bay-parkrun-rockcliff-win-derby-warriors-weather",
+   "score": 90,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 5.4,
+    "reliability": 6.52,
+    "confidence": 0.64,
+    "task": "task_vvyUAkDMl3Bs25jBbk7KUJKm5tnqROC0"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "metoffice.gov.uk",
+     "northumberlandgazette.co.uk",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 4,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/whats-on-news/gallery/hundreds-joggers-festive-outfits-christmas-35104595": "established",
+     "https://www.northumberlandgazette.co.uk/sport/whitley-bay-rugby-9524021": "established",
+     "https://weather.metoffice.gov.uk/forecast/gcybzxyhc": "official",
+     "https://www.whitleywarriors.net/fixtures/": "organisation"
+    },
+    "directness_points": 9.0,
+    "overall_points": 10.9
+   }
+  }
+ ]
+}

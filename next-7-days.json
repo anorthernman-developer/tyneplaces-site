@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-26",
   "timezone": "Europe/London",
-  "window_start": "2026-12-23",
-  "window_end": "2026-12-29",
-  "window_label": "Wednesday 23 to Tuesday 29 December 2026",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-01",
+  "window_label": "Saturday 26 December 2026 to Friday 1 January 2027",
   "items": [
     {
       "date": "2026-12-04",
@@ -14,51 +14,6 @@
       "summary": "Pantomime with Michelle Heaton; runs to 3 January.",
       "url": "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/",
       "source": "Playhouse Whitley Bay"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Boxing Day Pudding Run entries close, 6pm",
-      "place": "Whitley Bay",
-      "category": "Events",
-      "summary": "Online entries only for the 40th Boxing Day Pudding Run on The Links; no entry on the day.",
-      "url": "https://racebest.com/races/gzkr6",
-      "source": "North Shields Polytechnic Club / RaceBest"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Christmas Eve: Metro weekday service until about 6pm, then hourly; last Shields Ferry from North Shields 6pm",
-      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
-      "category": "Transport",
-      "summary": "Festive timetable from Travel North East; check times before travelling.",
-      "url": "https://travelnortheast.uk/christmas-and-new-year-services/",
-      "source": "Travel North East"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Wallsend Road household waste recycling centre closes at 4pm",
-      "place": "North Tyneside",
-      "category": "Council",
-      "summary": "Early Christmas Eve close; shut on Christmas Day.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Christmas Day bin collections move to Sunday 27 and Monday 28 December",
-      "place": "North Tyneside",
-      "category": "Council",
-      "summary": "Green bin Sunday 27, grey bin Monday 28; food waste with both.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "No Metro or Shields Ferry service on Christmas Day",
-      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
-      "category": "Transport",
-      "summary": "No Metro, ferry or bus services on Christmas Day.",
-      "url": "https://travelnortheast.uk/christmas-and-new-year-services/",
-      "source": "Travel North East"
     },
     {
       "date": "2026-12-26",
@@ -81,6 +36,15 @@
     },
     {
       "date": "2026-12-26",
+      "title": "Whitley Bay Boxing Day Pudding Run, 10.30am, The Links",
+      "place": "Whitley Bay",
+      "category": "Events",
+      "summary": "40th running of the 5k seafront fun run for North Shields Polytechnic Club and The BAY Foodbank; pre-entered runners only.",
+      "url": "https://racebest.com/races/gzkr6",
+      "source": "North Shields Polytechnic Club / RaceBest"
+    },
+    {
+      "date": "2026-12-26",
       "title": "North Shields v Whitley Bay, Boxing Day derby, 12pm",
       "place": "North Shields",
       "category": "Sport",
@@ -93,18 +57,18 @@
       "title": "Percy Park v Whitley Bay Rockcliff, Preston Avenue, 2pm (friendly)",
       "place": "North Shields",
       "category": "Sport",
-      "summary": "Boxing Day friendly on Percy Park’s fixture list.",
+      "summary": "Boxing Day rugby friendly at Preston Avenue.",
       "url": "https://whitleybaynews.co.uk/whitley-bay-weekend-sport-percy-park-draw-bay-win",
       "source": "Whitley Bay News"
     },
     {
-      "date": "2026-12-26",
-      "title": "Whitley Bay Boxing Day Pudding Run, 10.30am, The Links",
-      "place": "Whitley Bay",
-      "category": "Events",
-      "summary": "40th running of the 5k seafront fun run for North Shields Polytechnic Club and The BAY Foodbank; £10 to £15, pre-entry only.",
-      "url": "https://racebest.com/races/gzkr6",
-      "source": "North Shields Polytechnic Club / RaceBest"
+      "date": "2026-12-27",
+      "title": "Christmas Day green bin collections move to today (grey bins Monday 28 December)",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Food waste collected with both rearranged collections.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
+      "source": "North Tyneside Council"
     },
     {
       "date": "2026-12-27",
@@ -120,12 +84,10 @@
       "title": "Collect memorial items at Preston Cemetery Garden of Remembrance",
       "place": "North Shields",
       "category": "Council",
+      "summary": "Remove memorial items from around the pillars before the pergola comes down on 4 January.",
       "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-12/preston-cemetery-garden-of-remembrance-pergola-comes-down-collect-memorial-items-by-28-december.html",
-      "source": "North Tyneside Council",
-      "summary": "Remove memorial items from around the pillars before the pergola comes down on 4 January."
-    }
-  ],
-  "coming_soon": [
+      "source": "North Tyneside Council"
+    },
     {
       "date": "2026-12-30",
       "title": "Neighbour comments due: Master Mariners meeting room; 11 Claremont Crescent restaurant",
@@ -149,18 +111,18 @@
       "title": "Wallsend Road household waste recycling centre closes at 4pm on New Year’s Eve",
       "place": "North Tyneside",
       "category": "Council",
-      "summary": "Open 8am to 8pm otherwise; booking needed.",
-      "url": "https://www.northtyneside.gov.uk/news/2026/hwrc-opening-arrangements-confirmed-christmas-and-new-year",
+      "summary": "Early New Year’s Eve close; booking needed.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
       "source": "North Tyneside Council"
     },
     {
       "date": "2027-01-01",
-      "title": "New Year’s Day bin collections move to Saturday 2 and Monday 4 January",
-      "place": "North Tyneside",
-      "category": "Council",
-      "summary": "Green bin Saturday 2, grey bin Monday 4; food waste with both.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
-      "source": "North Tyneside Council"
+      "title": "Stagecoach North East joins £2 bus fare cap",
+      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
+      "category": "Transport",
+      "summary": "DfT £2 bus fare cap begins on eligible Stagecoach North East routes.",
+      "url": "https://media.stagecoachgroup.com/news/stagecoach-north-east-backs-gbp-2-bus-fare-cap-to-help-customers-save-on-everyday-journeys",
+      "source": "Stagecoach North East"
     },
     {
       "date": "2027-01-01",
@@ -171,6 +133,17 @@
       "url": "https://travelnortheast.uk/christmas-and-new-year-services/",
       "source": "Travel North East"
     },
+    {
+      "date": "2027-01-01",
+      "title": "New Year’s Day bin collections move to Saturday 2 and Monday 4 January",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Green bin Saturday 2, grey bin Monday 4; food waste with both.",
+      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
+      "source": "North Tyneside Council"
+    }
+  ],
+  "coming_soon": [
     {
       "date": "2027-01-04",
       "title": "Preston Cemetery Garden of Remembrance: pergola removal work from 4 January",
