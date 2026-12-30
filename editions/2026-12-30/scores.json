@@ -1,0 +1,312 @@
+{
+ "edition": "2026-12-30",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "north-tyneside-local-plan-18000-homes-council-vote-28-january-submission-by-february",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.75,
+    "reliability": 7.61,
+    "confidence": 0.8,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/mgIssueHistoryHome.aspx?IId=13660&Opt=0": "official",
+     "https://democracy.northtyneside.gov.uk/ieListMeetings.aspx?CId=136&Year=0": "official",
+     "https://www.chroniclelive.co.uk/news/north-east-news/north-tyneside-20-000-homes-35115956": "established"
+    },
+    "directness_points": 11.2,
+    "overall_points": 12.7
+   }
+  },
+  {
+   "slug": "tynemouth-coastguard-rescue-helicopter-diverts-to-newcastle-airport-after-boxing-day-light-show",
+   "score": 66,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.75,
+    "reliability": 6.44,
+    "confidence": 0.7,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/tynemouth-light-show-forces-coastguard-35110169": "established"
+    },
+    "directness_points": 7.9,
+    "overall_points": 10.7
+   }
+  },
+  {
+   "slug": "our-north-tyneside-voice-council-still-advises-registered-users-not-to-log-in-before-budget-deadline",
+   "score": 77,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.04,
+    "reliability": 7.19,
+    "confidence": 0.73,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 6,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.northtyneside.gov.uk/news/2026/security-update-our-north-tyneside-voice-website": "official",
+     "https://haveyoursay.northtyneside.gov.uk/your-views-on-our-budget": "official"
+    },
+    "directness_points": 13.4,
+    "overall_points": 12.0
+   }
+  },
+  {
+   "slug": "north-shields-beat-whitley-bay-3-2-boxing-day-derby-daren-persson-stadium",
+   "score": 80,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.13,
+    "reliability": 7,
+    "confidence": 0.71,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "northshieldsfc.co.uk",
+     "whitleybayfc.com",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 3,
+    "corroboration_points": 16,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://northshieldsfc.co.uk/derby-delight-for-the-robins-on-boxing-day/": "organisation",
+     "https://whitleybayfc.com/bay-hearts-broken-by-late-shields-derby-winner/": "organisation",
+     "https://www.whitleywarriors.net/fixtures/": "organisation"
+    },
+    "directness_points": 13.6,
+    "overall_points": 11.7
+   }
+  },
+  {
+   "slug": "whitley-bay-40th-pudding-run-fills-1500-places-tynemouth-boxing-day-dip",
+   "score": 63,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.69,
+    "reliability": 7.29,
+    "confidence": 0.67,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "bbc.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 4,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.bbc.co.uk/news/articles/cx7vveqpz99lo": "established",
+     "https://www.bbc.co.uk/news/articles/c9n77r1jnr67o": "established"
+    },
+    "directness_points": 7.8,
+    "overall_points": 12.2
+   }
+  },
+  {
+   "slug": "cedarwood-trust-meadow-well-250-pound-donation-replace-broken-bistro-equipment",
+   "score": 61,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.1,
+    "reliability": 5.39,
+    "confidence": 0.6,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "newcastlemagazine.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://newcastlemagazine.com/north-shields-community-charity-receives-vital-funding-to-keep-affordable-food-services-running": "organisation"
+    },
+    "directness_points": 6.8,
+    "overall_points": 9.0
+   }
+  },
+  {
+   "slug": "angels-share-wine-bar-plans-tynemouth-opening-spring-2027-bricks-and-brews-whitley-bay-evening-sessions",
+   "score": 80,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.07,
+    "reliability": 4.66,
+    "confidence": 0.57,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "chroniclelive.co.uk",
+     "publicnoticeportal.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/food-drink-news/excitement-north-east-new-self-35106019": "established",
+     "https://www.chroniclelive.co.uk/whats-on/whats-on-news/whitley-bay-lego-inspired-cafe-35086040": "established",
+     "https://publicnoticeportal.uk/notice/alcohol-and-licensing/6aeae1eb9a39c2e4495d202f": "official"
+    },
+    "directness_points": 10.1,
+    "overall_points": 7.8
+   }
+  },
+  {
+   "slug": "tynemouth-councillor-tom-bailey-calls-for-more-neurodiverse-people-in-politics",
+   "score": 84,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 6.25,
+    "reliability": 6.92,
+    "confidence": 0.73,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk",
+     "northumberlandgazette.co.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.northumberlandgazette.co.uk/news/politics/tynemouth-councillors-mission-to-get-more-neurodiverse-people-into-politics-9530714": "established",
+     "https://democracy.northtyneside.gov.uk/mgUserInfo.aspx?UID=670": "official"
+    },
+    "directness_points": 10.4,
+    "overall_points": 11.5
+   }
+  },
+  {
+   "slug": "new-year-week-ahead-reduced-metro-no-service-1-january-tynemouth-events-cold-weather",
+   "score": 96,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.87,
+    "reliability": 7.59,
+    "confidence": 0.76,
+    "task": "task_WRLtFnA0VEwonTRkSsBNJBnbEdOIl3Ic"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northeastmuseums.org.uk",
+     "northtyneside.gov.uk",
+     "playhousewhitleybay.co.uk",
+     "theexchange1856.com",
+     "travelnortheast.uk",
+     "tynemouthaquarium.co.uk"
+    ],
+    "independent_publishers": 7,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://travelnortheast.uk/christmas-and-new-year-services/": "organisation",
+     "https://weather.metoffice.gov.uk/forecast/gcybzxyhc": "official",
+     "https://www.northeastmuseums.org.uk/stephensonsteamrailway/whats-on/winter-warmers": "organisation",
+     "https://www.theexchange1856.com/event-details-registration/new-years-eve-2026": "organisation",
+     "https://www.tynemouthaquarium.co.uk/events-experiences/upcoming-events/": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/": "organisation",
+     "https://www.northtyneside.gov.uk/news/2026/christmas-and-new-year-waste-services-information-north-tyneside-residents": "official",
+     "https://haveyoursay.northtyneside.gov.uk/your-views-on-our-budget": "official"
+    },
+    "directness_points": 13.1,
+    "overall_points": 12.6
+   }
+  }
+ ]
+}
