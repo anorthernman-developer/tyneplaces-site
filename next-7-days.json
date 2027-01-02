@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-02",
   "timezone": "Europe/London",
-  "window_start": "2026-12-30",
-  "window_end": "2027-01-06",
-  "window_label": "Wednesday 30 December 2026 to Wednesday 6 January 2027",
+  "window_start": "2027-01-02",
+  "window_end": "2027-01-09",
+  "window_label": "Saturday 2 January 2027 to Saturday 9 January 2027",
   "items": [
     {
       "date": "2026-12-04",
@@ -11,109 +11,9 @@
       "title": "Snow White and the Seven Dwarfs, Playhouse Whitley Bay",
       "place": "Whitley Bay",
       "category": "Events",
-      "summary": "Pantomime with Michelle Heaton; runs to 3 January.",
+      "summary": "Pantomime with Michelle Heaton; final performances at 1pm and 4.30pm on 2 and 3 January.",
       "url": "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/",
       "source": "Playhouse Whitley Bay"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Neighbour comments due: Master Mariners meeting room; 11 Claremont Crescent restaurant",
-      "place": "North Shields, Whitley Bay",
-      "category": "Planning",
-      "summary": "26/01685/FUL and 26/01655/FUL on the council’s planning register.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-09/new-on-the-planning-register-master-mariners-meeting-room-claremont-crescent-restaurant-holy-saviours-windows.html",
-      "source": "North Tyneside planning register"
-    },
-    {
-      "date": "2026-12-30",
-      "end_date": "2026-12-31",
-      "title": "Winter Warmers heritage trains, Stephenson Steam Railway",
-      "place": "North Shields",
-      "category": "Events",
-      "summary": "Trains at 11.30am, 12.30pm, 2pm and 3pm from Middle Engine Lane; pre-booking recommended.",
-      "url": "https://www.northeastmuseums.org.uk/stephensonsteamrailway/whats-on/winter-warmers",
-      "source": "North East Museums"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Call-in deadline: Kielder Terrace waiting restrictions and Blyth Road no-entry decisions",
-      "place": "North Shields, Whitley Bay",
-      "category": "Council",
-      "summary": "Delegated decisions published 21 December come into force on 1 January 2027 if not called in.",
-      "url": "https://democracy.northtyneside.gov.uk/ieDecisionDetails.aspx?Id=648",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "New Year’s Eve Special: Tony as Robbie Williams",
-      "place": "Tynemouth",
-      "category": "Events",
-      "summary": "The Greenhouse, Tynemouth Park; doors 7pm, late licence until 1am, tickets £30.",
-      "url": "https://www.tynemouthpark.com/events/new-years-eve-special-tony-as-robbie-williams/",
-      "source": "Tynemouth Park"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "New Year’s Eve at The Exchange 1856",
-      "place": "Tynemouth",
-      "category": "Events",
-      "summary": "9pm to 1am in The Auditorium, Howard Street; general admission listed at £8, upper balcony £25.",
-      "url": "https://www.theexchange1856.com/event-details-registration/new-years-eve-2026",
-      "source": "The Exchange 1856"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "New Year’s Eve reduced Metro and early last Shields Ferry",
-      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
-      "category": "Transport",
-      "summary": "Metro every 30 minutes from about 8pm, except between South Gosforth and Pelaw; last ferry from North Shields at 6pm.",
-      "url": "https://travelnortheast.uk/christmas-and-new-year-services/",
-      "source": "Travel North East"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Wallsend Road household waste recycling centre closes at 4pm on New Year’s Eve",
-      "place": "North Tyneside",
-      "category": "Council",
-      "summary": "Early New Year’s Eve close; booking needed.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "New Year’s Day bin collections move to Saturday 2 and Monday 4 January",
-      "place": "North Tyneside",
-      "category": "Council",
-      "summary": "Green bin Saturday 2, grey bin Monday 4; food waste with both.",
-      "url": "https://anorthernman-developer.github.io/tyneplaces-site/editions/2026-12-16/christmas-bin-collections-move-25-december-and-1-january-tree-recycling-at-briardene.html",
-      "source": "North Tyneside Council"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "New Year’s Day brunch at The Exchange 1856",
-      "place": "Tynemouth",
-      "category": "Events",
-      "summary": "2pm to 6pm on Howard Street; brunch buffet and DJ, £46 per person.",
-      "url": "https://www.theexchange1856.com/event-details-registration/new-years-day-2027-brunch",
-      "source": "The Exchange 1856"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "No Metro or Shields Ferry service on New Year’s Day",
-      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
-      "category": "Transport",
-      "summary": "Festive timetable from Travel North East.",
-      "url": "https://travelnortheast.uk/christmas-and-new-year-services/",
-      "source": "Travel North East"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Stagecoach North East joins £2 bus fare cap",
-      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
-      "category": "Transport",
-      "summary": "DfT £2 bus fare cap begins on eligible Stagecoach North East routes.",
-      "url": "https://media.stagecoachgroup.com/news/stagecoach-north-east-backs-gbp-2-bus-fare-cap-to-help-customers-save-on-everyday-journeys",
-      "source": "Stagecoach North East"
     },
     {
       "date": "2027-01-02",
@@ -137,7 +37,7 @@
     {
       "date": "2027-01-02",
       "title": "The Marty Craggs Band at The Exchange 1856",
-      "place": "Tynemouth",
+      "place": "North Shields",
       "category": "Events",
       "summary": "8.30pm to 10.30pm on Howard Street; tickets £18.",
       "url": "https://www.theexchange1856.com/event-details-registration/the-marty-craggs-band-2",
@@ -145,12 +45,39 @@
     },
     {
       "date": "2027-01-02",
-      "title": "Whitley Bay parkrun",
-      "place": "Whitley Bay",
+      "title": "Met Office yellow ice warning until 11am",
+      "place": "North Shields, Tynemouth, Cullercoats, Whitley Bay",
+      "category": "Weather",
+      "summary": "Ice warning includes North Tyneside; icy patches possible on untreated roads, pavements and cycle paths. Whitley Bay parkrun is cancelled today because of weather.",
+      "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "source": "Met Office"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Rescheduled green bin collection for New Year’s Day",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Green bins normally collected on Friday 1 January; food waste collected alongside.",
+      "url": "https://www.northtyneside.gov.uk/news/2026/christmas-and-new-year-waste-services-information-north-tyneside-residents",
+      "source": "North Tyneside Council"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Yarm & Eaglescliffe v Whitley Bay",
+      "place": "Billingham",
       "category": "Sport",
-      "summary": "Free 5km run at 9am on Whitley Bay Links Common; register before your first visit.",
-      "url": "https://www.parkrun.org.uk/whitleybay/",
-      "source": "parkrun"
+      "summary": "Whitley Bay away in the Northern League; 3pm kick-off.",
+      "url": "https://whitleybayfc.com/",
+      "source": "Whitley Bay FC"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Blyth Town v North Shields",
+      "place": "Blyth",
+      "category": "Sport",
+      "summary": "Northern League Division One at Gateway Park; 3pm kick-off.",
+      "url": "https://www.northernfootballleague.org/event/28030/",
+      "source": "Northern Football League"
     },
     {
       "date": "2027-01-04",
@@ -162,16 +89,52 @@
       "source": "North Tyneside Council"
     },
     {
+      "date": "2027-01-04",
+      "title": "Rescheduled grey bin collection for New Year’s Day",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Grey recycling bins normally collected on Friday 1 January; food waste collected alongside.",
+      "url": "https://www.northtyneside.gov.uk/news/2026/christmas-and-new-year-waste-services-information-north-tyneside-residents",
+      "source": "North Tyneside Council"
+    },
+    {
       "date": "2027-01-05",
       "title": "Budget consultation closes",
       "place": "North Tyneside",
       "category": "Council",
-      "summary": "Your views on our budget; proposals assume 4.99% council tax rise.",
+      "summary": "The council asks residents to share their views on the budget by Tuesday 5 January 2027.",
       "url": "https://haveyoursay.northtyneside.gov.uk/your-views-on-our-budget",
       "source": "North Tyneside Council"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Katzeye: The Tribute Experience, Playhouse Whitley Bay",
+      "place": "Whitley Bay",
+      "category": "Events",
+      "summary": "Tribute concert at Playhouse Whitley Bay; under-14s must be accompanied by an adult.",
+      "url": "https://www.playhousewhitleybay.co.uk/events/katzeye-the-tribute-experience/",
+      "source": "Playhouse Whitley Bay"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Whitley Bay parkrun",
+      "place": "Whitley Bay",
+      "category": "Sport",
+      "summary": "Free 5km run at 9am on Whitley Bay Links Common; register before your first visit.",
+      "url": "https://www.parkrun.org.uk/whitleybay/",
+      "source": "parkrun"
     }
   ],
   "coming_soon": [
+    {
+      "date": "2027-01-11",
+      "title": "Cabinet: waste and recycling policy and council tax base",
+      "place": "North Tyneside",
+      "category": "Council",
+      "summary": "Cabinet meeting at 6pm in the Quadrant chamber, The Silverlink North, Cobalt Business Park.",
+      "url": "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=1893",
+      "source": "North Tyneside Council"
+    },
     {
       "date": "2027-01-18",
       "title": "Small Venues Fund first round closes",

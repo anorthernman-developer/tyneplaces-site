@@ -1,0 +1,308 @@
+{
+ "edition": "2027-01-02",
+ "rubric": "https://anorthernman-developer.github.io/tyneplaces-site/about/scoring.html",
+ "scores": [
+  {
+   "slug": "steph-mcgovern-mbe-six-north-tyneside-people-new-year-honours-2027",
+   "score": 86,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.76,
+    "reliability": 8.25,
+    "confidence": 0.75,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "gov.uk",
+     "service.gov.uk"
+    ],
+    "independent_publishers": 2,
+    "corroboration_points": 12,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://www.gov.uk/government/publications/new-year-honours-list-2027": "official",
+     "https://assets.publishing.service.gov.uk/media/6b3559f41825cd19aaf71014/New_Year_Honours_List_2027.csv": "official"
+    },
+    "directness_points": 14.6,
+    "overall_points": 13.8
+   }
+  },
+  {
+   "slug": "north-tyneside-cabinet-11-january-waste-recycling-policy-budget-council-tax-base",
+   "score": 82,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.25,
+    "reliability": 7.62,
+    "confidence": 0.78,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "northtyneside.gov.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://democracy.northtyneside.gov.uk/ieListDocuments.aspx?MId=1893": "official",
+     "https://haveyoursay.northtyneside.gov.uk/your-views-on-our-budget": "official",
+     "https://www.northtyneside.gov.uk/news/2026/security-update-our-north-tyneside-voice-website": "official"
+    },
+    "directness_points": 13.8,
+    "overall_points": 12.7
+   }
+  },
+  {
+   "slug": "whitley-bay-waves-leisure-centre-power-cut-new-years-eve",
+   "score": 61,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.01,
+    "reliability": 4.38,
+    "confidence": 0.57,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/whitley-bay-leisure-centre-evacuated-35123871": "established"
+    },
+    "directness_points": 6.7,
+    "overall_points": 7.3
+   }
+  },
+  {
+   "slug": "billy-mill-north-shields-traffic-lights-delays-councils-investigate",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.78,
+    "reliability": 5.89,
+    "confidence": 0.71,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 2,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/faulty-tyneside-traffic-lights-causing-35053851": "established"
+    },
+    "directness_points": 8.0,
+    "overall_points": 9.8
+   }
+  },
+  {
+   "slug": "tynemouth-volunteer-life-brigade-159-callouts-2026",
+   "score": 75,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8.68,
+    "reliability": 6.97,
+    "confidence": 0.68,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "organisation",
+    "type_label": "organisation's own statement",
+    "type_points": 28,
+    "publishers": [
+     "tvlb.org"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://tvlb.org/": "organisation"
+    },
+    "directness_points": 14.5,
+    "overall_points": 11.6
+   }
+  },
+  {
+   "slug": "hundreds-take-new-years-day-dip-whitley-bay-2027",
+   "score": 63,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 3.51,
+    "reliability": 6.22,
+    "confidence": 0.61,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/whats-on/gallery/amazing-pictures-show-hardy-souls-35126232": "established"
+    },
+    "directness_points": 5.8,
+    "overall_points": 10.4
+   }
+  },
+  {
+   "slug": "mayor-promises-metro-upgrades-next-generation-pop-card-2027",
+   "score": 65,
+   "band": "B",
+   "band_label": "Good",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 4.91,
+    "reliability": 6.11,
+    "confidence": 0.67,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "established",
+    "type_label": "established news outlet",
+    "type_points": 26,
+    "publishers": [
+     "chroniclelive.co.uk"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 1,
+    "recency_points": 15,
+    "source_types": {
+     "https://www.chroniclelive.co.uk/news/north-east-news/mayors-promise-more-tyne-wear-35124206": "established"
+    },
+    "directness_points": 8.2,
+    "overall_points": 10.2
+   }
+  },
+  {
+   "slug": "velvet-and-rose-vintage-new-trader-common-ground-beacon-centre-north-shields",
+   "score": 54,
+   "band": "C",
+   "band_label": "Fair",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 7.85,
+    "reliability": 5.6,
+    "confidence": 0.56,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "secondary",
+    "type_label": "secondary or listing site",
+    "type_points": 15,
+    "publishers": [
+     "ilovenorthshields.com"
+    ],
+    "independent_publishers": 1,
+    "corroboration_points": 6,
+    "source_age_days": 3,
+    "recency_points": 11,
+    "source_types": {
+     "https://ilovenorthshields.com/velvet-rose-vintage-common-ground-north-shields/": "secondary"
+    },
+    "directness_points": 13.1,
+    "overall_points": 9.3
+   }
+  },
+  {
+   "slug": "week-ahead-2-9-january-ice-warning-whitley-bay-parkrun-cancelled-away-football",
+   "score": 95,
+   "band": "A",
+   "band_label": "Strong",
+   "jev": {
+    "model": "jev-1.14",
+    "mode": "edition batch",
+    "directness": 8,
+    "reliability": 7.16,
+    "confidence": 0.74,
+    "task": "task_xtpQpus28732PQJN0cwvQy56aZagIEeG"
+   },
+   "parts": {
+    "type": "official",
+    "type_label": "official or primary record",
+    "type_points": 35,
+    "publishers": [
+     "metoffice.gov.uk",
+     "northernfootballleague.org",
+     "northtyneside.gov.uk",
+     "parkrun.org.uk",
+     "playhousewhitleybay.co.uk",
+     "theexchange1856.com",
+     "tynemouthaquarium.co.uk",
+     "whitleybayfc.com",
+     "whitleywarriors.net"
+    ],
+    "independent_publishers": 9,
+    "corroboration_points": 20,
+    "source_age_days": 0,
+    "recency_points": 15,
+    "source_types": {
+     "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings": "official",
+     "https://weather.metoffice.gov.uk/forecast/gcybzxyhc": "official",
+     "https://www.parkrun.org.uk/whitleybay/": "organisation",
+     "https://whitleybayfc.com/": "organisation",
+     "https://www.northernfootballleague.org/event/28030/": "official",
+     "https://www.whitleywarriors.net/fixtures/": "organisation",
+     "https://www.tynemouthaquarium.co.uk/events-experiences/upcoming-events/": "organisation",
+     "https://www.theexchange1856.com/event-details-registration/the-marty-craggs-band-2": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/snow-white-and-the-seven-dwarfs/": "organisation",
+     "https://www.playhousewhitleybay.co.uk/events/": "organisation",
+     "https://www.northtyneside.gov.uk/news/2026/christmas-and-new-year-waste-services-information-north-tyneside-residents": "official",
+     "https://haveyoursay.northtyneside.gov.uk/your-views-on-our-budget": "official"
+    },
+    "directness_points": 13.3,
+    "overall_points": 11.9
+   }
+  }
+ ]
+}
